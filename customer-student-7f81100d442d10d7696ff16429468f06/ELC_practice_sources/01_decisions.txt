@@ -1,0 +1,18 @@
+Practice source: Color and care learning kit
+My role: Mara Quinn, learning launch coordinator.
+Audience: The internal learning team. Purpose: Confirm the current decision and outstanding actions.
+Read in the order shown. Message IDs are references, not links to a mailbox.
+E1 | Outlook email | November 27, 2026 | Rowan Vale, program lead
+I propose a December 9, 2026 release for the color and care learning kit. Please check whether the shade cards and care notes will be ready. This is a proposal, not approval.
+T1 | Teams chat | November 30, 2026 | Lila Moss, content editor
+Shade cards are ready. Care notes still need accessibility review. I can deliver reviewed care notes by December 3, 2026.
+E2 | Outlook email | November 30, 2026 | Rowan Vale, program lead
+Decision: Move the release to December 10, 2026. Release only after the accessibility review is complete. Mara will send the internal readiness brief by December 4, 2026.
+T2 | Teams chat | November 30, 2026 | Lila Moss, content editor
+Confirmed: I own the accessibility review and the December 3, 2026 care-notes delivery.
+T3 | Teams chat | November 30, 2026 | Devon Hart, operations partner
+Printed sample delivery has not been confirmed. I will check delivery and report back by December 2, 2026.
+T4 | Teams chat | November 30, 2026 | Mara Quinn, learning launch coordinator
+I will use the December 10, 2026 release decision in the readiness brief. We have no confirmed date for printed sample delivery yet.
+Scope: Internal readiness only. No approval to publish externally or place an order.
+After you receive this source, reply only: "Got it. I'll use this as the source."

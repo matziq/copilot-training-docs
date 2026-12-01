@@ -1,0 +1,19 @@
+Practice source: Advisor learning completion
+My role: Avery Lane, learning operations analyst.
+Snapshot: November 30, 2026.
+Purpose: Identify module rows that need a follow-up, not rank employee performance.
+Unit: Module enrollments. The same person may be enrolled in more than one module; totals are not unique people.
+Rule: Completion rate = Completed / Enrolled. A row is Below target only when its rate is strictly below 80%. Exactly 80% meets target.
+Zero rule: If Enrolled is 0, rate and status are Not applicable; do not divide by zero.
+Missing information: Reasons for noncompletion, employee identities, earlier snapshots, and business outcomes.
+Data starts below. Tab-separated columns:
+Team	Module	Enrolled	Completed
+Harbor	Shade	20	16
+Harbor	Care	10	6
+Cedar	Shade	15	12
+Cedar	Care	15	9
+Vale	Shade	0	0
+Vale	Care	20	18
+Data ends above.
+Do not change the supplied Enrolled or Completed values. Report rates to one decimal place and overall rate as total Completed divided by total Enrolled.
+After you receive this source, reply only: "Got it. I'll use this as the source."
