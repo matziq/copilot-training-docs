@@ -1,7 +1,7 @@
-Practice source: Shade discovery learning brief
+Practice source: Shade discovery document-to-deck brief
 My role: Casey Reed, learning content coordinator.
 Audience: New beauty advisors and their team leads.
-Requested deliverable: An internal quick-reference brief, followed by a four-slide outline for team leads.
+Deliverables: A one-page Word review draft and an editable four-slide PowerPoint created from that saved Word file.
 P1 | Purpose: Help advisors ask preference questions and locate approved product information.
 P2 | Conversation steps: Ask about preferred finish; ask about preferred coverage; summarize the customer's stated preferences; consult the current approved product reference.
 P3 | Safe wording: "Let's explore your preferences and check the approved product information together."
@@ -10,6 +10,7 @@ P5 | Ownership: Casey drafts. Morgan Ellis, the learning content owner, reviews 
 P6 | Review due: December 9, 2026. Publication date is not yet set.
 P7 | Accessibility: Use descriptive headings, plain language, readable contrast, and meaningful alt text for informative visuals.
 P8 | Not provided: Product names, ingredients, efficacy claims, prices, sales results, and customer testimonials.
+P9 | File handoff: Name the Word file Shade_Discovery_Review_Draft.docx and the presentation Shade_Discovery_Team_Brief.pptx. Use the reviewed Word file, not raw chat history, as the presentation source.
 Open decision: Whether the quick-reference brief will be printed or read on screen has not been decided.
-Distribution: Internal review only; not approved for customer-facing use.
+Distribution: Internal review only; not approved for customer-facing use. Creating practice files does not authorize distribution.
 After you receive this source, reply only: "Got it. I'll use this as the source."

@@ -1,15 +1,19 @@
-Practice source: Learning-format decision packet
-My role: Reese Park, learning program partner.
-Decision: Recommend one primary format for 32 beauty advisors to receive a preference-conversation refresher by December 11, 2026.
-Criteria: Available by December 11; capacity at least 32; approved for internal distribution. A way to handle questions is desirable, not a hard requirement.
-R1 | Desk card
-Available December 8, 2026. Capacity: 60 copies. Content review: approved for internal distribution. Format: one-page printable guide. Learners can read independently. Questions can be collected by a team lead, but there is no live question channel included.
-R2 | Coach clinic
-Available December 12, 2026. Capacity: 24 attendees. Content review: approved for internal distribution. Format: live discussion with a coach and questions. No earlier date or extra seats have been confirmed.
-R3 | Peer practice lab
-Available December 10, 2026. Capacity: 32 attendees. Content review: pending. Format: partner discussion with a question log. No reviewer commitment or approval date is provided.
+Practice source: Learning-format agent comparison packet
+My role: Reese Park, learning program partner. Decision owner: Taylor Brook.
+Task: Recommend one primary format for 32 beauty advisors by December 11, 2026. Compare standard Copilot Chat and Researcher on the same evidence, not on assumed superiority.
+Hard requirements: Available by December 11; capacity at least 32; approved for internal distribution. Live questions are desirable, not required.
+R1 | Desk card | Content owner's review note
+Available December 8, 2026. Capacity: 60 copies. Content review: approved for internal distribution. One-page printable guide. Team leads can collect questions; no live question channel is included.
+R2 | Coach clinic | Scheduling note
+Available December 12, 2026. Capacity: 24 attendees. Content review: approved for internal distribution. Live discussion with a coach and questions. No earlier date or extra seats are confirmed.
+R3 | Peer practice lab | Facilitator note
+Available December 10, 2026. Capacity: 32 attendees. Content review: pending. Partner discussion with a question log. No reviewer commitment or approval date is provided.
 R4 | Decision boundary
-Choose only from R1-R3. Do not assume extra seats, earlier dates, approval, budget, learning outcomes, or product claims. A recommendation is not authorization to distribute.
-R5 | Next step
-Reese prepares the comparison. Program owner Taylor Brook decides whether to distribute. No decision from Taylor is included.
+Choose only from R1-R3. Do not assume extra seats, earlier dates, approval, budget, learning outcomes, or product claims. A recommendation is not distribution authorization.
+R5 | Evaluation rule
+For each output, check all nine hard-requirement cells (three options times three requirements), supporting R IDs, treatment of unknown approval, and whether any outside source or unsupported claim was introduced. Record actual observed results; do not invent scores or a winning tool.
+R6 | Conditional analysis
+Analyze this separately from the current recommendation: if the peer practice lab's content review were approved before December 10, would it meet all three hard requirements? This is a counterfactual, not new evidence of approval.
+R7 | Action boundary
+Reese prepares the comparison. Taylor decides whether to distribute. No decision from Taylor is included. No web search, additional work-content retrieval, agent installation, connector setup, sending, booking, or distribution is required.
 After you receive this source, reply only: "Got it. I'll use this as the source."

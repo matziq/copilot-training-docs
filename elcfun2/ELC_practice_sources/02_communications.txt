@@ -1,14 +1,13 @@
-Practice source: Learning-card update
-My role: Jules Arden, customer education partner.
-Recipient group: Internal retail learning partners. Do not add email addresses or outside recipients.
-Purpose: Explain a learning-card revision and request one consolidated response.
-F1: The revised shade-reference card has clearer section headings and larger text.
-F2: Reviewers can use the current card until the revised version is approved.
-F3: Review comments are due December 7, 2026.
-F4: Jules will combine comments and send the proposed revision to the content owner on December 8, 2026.
-F5: The final approval date is not confirmed.
-F6: Ask each learning partner to send one consolidated list of readability concerns and missing steps.
-Boundary: No product-performance, medical, safety, sustainability, or sales claims are supported by this source.
-Draft to improve, not an authoritative source of facts:
-Great news! Our perfect new shade card is guaranteed to solve every question and will be approved on December 8. Everyone should replace the old version now. Send me everything you think!
+Practice source: Color and care change packet - December 1, 2026
+Use with the November 30 baseline. IDs identify supplied excerpts, not searchable mailbox items.
+U1 | Outlook | December 1, 2026, 8:10 AM MST | Rowan Vale, program lead
+Decision: Keep the December 10, 2026 release date and release the digital kit only. Printed samples are not a prerequisite for the digital release; they need a separate distribution decision. The accessibility review must still be complete. Mara's readiness brief remains due December 4.
+U2 | Teams | December 1, 2026, 9:05 AM MST | Lila Moss, content editor
+The care-notes accessibility review is complete and the reviewed file is ready. This fulfills my December 3 delivery commitment.
+U3 | Teams | December 1, 2026, 9:30 AM MST | Devon Hart, operations partner
+The supplier estimates printed samples may arrive December 11, 2026, but has not confirmed delivery. I will report confirmation or continued uncertainty by December 2.
+U4 | Teams | December 1, 2026, 11:15 AM MST | Jules Arden, learning partner
+Now that the review is complete, could we bring the digital release forward to December 9? This is my suggestion; Rowan has not approved a date change.
+Authority rule: Rowan's release decision controls. A newer message is not automatically a new decision.
+Open item: No confirmed print delivery date or authorization to distribute printed samples. Do not treat an estimate as a commitment.
 After you receive this source, reply only: "Got it. I'll use this as the source."
