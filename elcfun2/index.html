@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+
+<html data-navigation="full" data-season="autumn" lang="en-US">
+<head><meta charset="utf-8"/><script>(function(){var r=document.documentElement;r.dataset.season='autumn';r.dataset.animationPreference='on';try{if(localStorage.getItem('elc-the-est-e-lauder-companies-de2e2e6f88-copilot-student-animations')==='off'){r.dataset.animationPreference='off';}if(localStorage.getItem('elc-the-est-e-lauder-companies-de2e2e6f88-copilot-student-theme')==='dark'){r.dataset.theme='dark';}var savedSeason=localStorage.getItem('elc-the-est-e-lauder-companies-de2e2e6f88-copilot-student-season');if(['autumn','winter','spring','summer'].includes(savedSeason)){r.dataset.season=savedSeason;}var savedNavigation=localStorage.getItem('elc-the-est-e-lauder-companies-de2e2e6f88-copilot-student-navigation');if(['full','compact','hidden'].includes(savedNavigation)){r.dataset.navigation=savedNavigation;}}catch(error){window.guideThemeStorageUnavailable=true;}r.dataset.animations=window.matchMedia('(prefers-reduced-motion: reduce)').matches?'off':r.dataset.animationPreference;})();</script>
+<meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="noindex,nofollow,noarchive" name="robots"/><meta content="noindex,nofollow,noarchive" name="googlebot"/>
+<meta content="light dark" name="color-scheme"/>
+<title>ELC | Copilot Fundamentals Session 2 | Student Guide</title>
+<style>
+:root{color-scheme:light;--cp-bg:#f7f4ef;--cp-bg-elevated:#fcfbf8;--cp-surface:#ffffff;
+--cp-surface-soft:#f2f0ec;--cp-border:#e2ddd5;--cp-border-strong:#b9b2a6;
+--cp-text:#1b1c28;--cp-text-muted:#5c5c66;--cp-text-soft:#6f6f78;--cp-accent:#b11f4b;
+--cp-accent-soft:rgba(177,31,75,.08);--cp-navy:#040a2b;--cp-blue:#2e3a72;--cp-peri:#9eafff;
+--cp-gold:#8a6d2f;--cp-code-bg:#0f1430;--cp-code-fg:#e8ecff;--cp-shadow:0 18px 48px rgba(0,0,0,.10);}
+[data-theme="dark"]{color-scheme:dark;--cp-bg:#1a1b22;--cp-bg-elevated:#212230;--cp-surface:#252634;
+--cp-surface-soft:#2c2d3d;--cp-border:#3a3b4e;--cp-border-strong:#565879;--cp-text:#e6e7f0;
+--cp-text-muted:#a5a7bd;--cp-text-soft:#9092a8;--cp-accent:#fd8ea1;--cp-accent-soft:rgba(253,142,161,.14);
+--cp-navy:#0a1038;--cp-blue:#9eafff;--cp-peri:#9eafff;--cp-gold:#d8b46a;--cp-code-bg:#0b0f26;
+--cp-code-fg:#e8ecff;--cp-shadow:0 18px 48px rgba(0,0,0,.4);}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--cp-bg);color:var(--cp-text);
+font-family:Aptos,"Segoe UI",system-ui,-apple-system,sans-serif;line-height:1.6;
+-webkit-font-smoothing:antialiased;}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;color:var(--cp-text);line-height:1.2;margin:0;}
+a{color:var(--cp-accent);}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px 96px;}
+header.hero{background:var(--cp-navy);color:#fff;padding:48px 0 44px;}
+header.hero .wrap{padding-bottom:0;}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;}
+.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--cp-peri);}
+header.hero h1{color:#fff;font-size:50px;margin:14px 0 6px;}
+header.hero .tag{font-family:Georgia,serif;font-style:italic;font-size:23px;color:#dde3ff;}
+header.hero .meta{margin-top:18px;font-size:13px;color:#aeb5d2;}
+.themebtn{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.28);
+border-radius:999px;padding:8px 16px;font-size:12px;font-weight:600;cursor:pointer;font-family:inherit;}
+.themebtn:hover{background:rgba(255,255,255,.2);}
+nav.toc{position:sticky;top:0;z-index:50;background:var(--cp-bg-elevated);
+border-bottom:1px solid var(--cp-border);padding:10px 0;}
+nav.toc .wrap{padding-bottom:0;display:flex;gap:8px;flex-wrap:wrap;}
+nav.toc a{font-size:12.5px;font-weight:600;text-decoration:none;color:var(--cp-text-muted);
+padding:6px 12px;border-radius:999px;border:1px solid transparent;}
+nav.toc a:hover{color:var(--cp-accent);border-color:var(--cp-border);background:var(--cp-surface);}
+section{margin-top:52px;scroll-margin-top:64px;}
+section > h2{font-size:31px;margin-bottom:6px;}
+.lede{color:var(--cp-text-muted);font-size:15px;margin:0 0 22px;max-width:74ch;}
+.card{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:14px;
+padding:20px 22px;box-shadow:var(--cp-shadow);}
+.grid{display:grid;gap:14px;}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.file{display:flex;gap:12px;align-items:flex-start;}
+.file code{background:var(--cp-surface-soft);border:1px solid var(--cp-border);border-radius:6px;
+padding:2px 7px;font-size:12.5px;color:var(--cp-blue);}
+.file p{margin:4px 0 0;font-size:13.5px;color:var(--cp-text-muted);}
+.gcse{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--cp-border);}
+.gcse:last-child{border-bottom:none;}
+.orb{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--cp-blue);color:#fff;
+display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:20px;font-weight:700;}
+.gcse h3{font-size:18px;}
+.gcse .q{color:var(--cp-text-muted);font-size:14px;margin:2px 0 6px;}
+.gcse .ex{font-size:14px;font-style:italic;color:var(--cp-blue);}
+details.demo{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:14px;
+margin-bottom:14px;box-shadow:var(--cp-shadow);overflow:hidden;}
+details.demo[open]{border-color:var(--cp-border-strong);}
+summary{cursor:pointer;padding:18px 22px;display:flex;gap:16px;align-items:center;list-style:none;}
+summary::-webkit-details-marker{display:none;}
+summary:hover{background:var(--cp-surface-soft);}
+.dnum{flex:0 0 auto;min-width:76px;height:42px;padding:0 8px;white-space:nowrap;border-radius:10px;background:var(--cp-navy);color:#fff;
+display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:14px;font-weight:700;}
+.dhead{flex:1 1 auto;min-width:0;}
+.dhead h3{font-size:21px;}
+.dhead p{margin:2px 0 0;font-size:13.5px;color:var(--cp-text-muted);}
+.pill{flex:0 0 auto;font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+background:var(--cp-accent-soft);color:var(--cp-accent);border-radius:999px;padding:5px 11px;}
+.dbody{padding:0 22px 22px;border-top:1px solid var(--cp-border);}
+.dbody code{display:inline-block;background:var(--cp-surface-soft);border:1px solid var(--cp-border);
+border-radius:6px;padding:3px 9px;font-size:12.5px;color:var(--cp-blue);margin:0 8px 6px 0;}
+.label{font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
+color:var(--cp-text-soft);margin:20px 0 8px;}
+.promptbox{position:relative;background:var(--cp-code-bg);border-radius:12px;padding:18px 20px;}
+.promptbox pre{margin:0;white-space:pre-wrap;word-wrap:break-word;font-family:inherit;
+font-size:14px;line-height:1.65;color:var(--cp-code-fg);}
+.promptbox pre::first-line{}
+.promptbox{padding-right:88px;}
+@media print{.promptbox{padding-right:20px;}} .promptbox.has-file{padding-top:54px;padding-right:20px;} .pb-actions{position:absolute;top:12px;right:12px;display:flex;gap:6px;} .pb-actions .copy{position:static;} .openfile{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:8px;padding:6px 12px;font-size:11.5px;font-weight:600;font-family:inherit;text-decoration:none;line-height:normal;} .openfile:hover{background:rgba(255,255,255,.24);} .openfile:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px;} @media print{.pb-actions{display:none;}.promptbox.has-file{padding-top:18px;}}
+.instr{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:14px;
+margin-bottom:22px;box-shadow:var(--cp-shadow);overflow:hidden;break-inside:avoid;scroll-margin-top:108px;}
+.instr>summary{padding:16px 22px;}
+.ichev{font-size:15px;color:var(--cp-accent);transition:transform .18s ease;flex:0 0 auto;}
+.instr[open] .ichev{transform:rotate(90deg);}
+.ihead{flex:1 1 auto;}
+.ihead h3{font-size:20px;margin:0;letter-spacing:-.01em;}
+.ihead p{margin:2px 0 0;font-size:13px;color:var(--cp-text-muted);}
+.ipill{flex:0 0 auto;font-size:10.5px;letter-spacing:.10em;text-transform:uppercase;font-weight:700;
+color:var(--cp-accent);background:var(--cp-accent-soft);border-radius:999px;padding:5px 11px;}
+.ibody{padding:0 22px 6px;border-top:1px solid var(--cp-border);}
+.ibody section{padding-top:20px;}
+.ibody h2{font-size:22px;}
+@media print{.instr>summary{display:none;}.ibody{padding:0;border-top:0;}}
+.pnote{margin:14px 0 6px;font-size:13px;line-height:1.55;color:var(--cp-text-muted);border-left:3px solid var(--cp-accent);padding:0 0 0 10px;}
+.pnote span{display:block;font-size:10.5px;letter-spacing:.10em;text-transform:uppercase;font-weight:700;color:var(--cp-accent);margin-bottom:2px;}
+.pnote+.promptbox{margin-top:0;}
+@media print{}
+.promptbox pre strong{color:#fff;font-weight:700;}
+.copy{position:absolute;top:12px;right:12px;background:rgba(255,255,255,.12);color:#fff;
+border:1px solid rgba(255,255,255,.28);border-radius:8px;padding:6px 12px;font-size:11.5px;
+font-weight:600;cursor:pointer;font-family:inherit;}
+.copy:hover{background:rgba(255,255,255,.24);}
+.copy.done{background:#2e7d62;border-color:#2e7d62;}
+ol.follow{margin:0;padding-left:22px;}
+ol.follow li{margin-bottom:9px;font-size:14.5px;}
+.see{margin-top:14px;background:var(--cp-surface-soft);border-left:3px solid var(--cp-blue);
+border-radius:0 10px 10px 0;padding:14px 18px;font-size:14px;}
+.see strong{color:var(--cp-blue);}
+.watch{margin-top:14px;background:var(--cp-accent-soft);border-left:3px solid var(--cp-accent);
+border-radius:0 10px 10px 0;padding:14px 18px;font-size:14px;}
+.watch strong{color:var(--cp-accent);}
+.newcard h3{font-size:18px;margin-bottom:6px;}
+.newcard p{margin:0 0 10px;font-size:14px;color:var(--cp-text-muted);}
+.newcard .status{font-size:11.5px;font-weight:700;color:var(--cp-gold);
+letter-spacing:.04em;text-transform:uppercase;}
+.gcard h3{font-size:17px;margin-bottom:5px;}
+.gcard p{margin:0;font-size:14px;color:var(--cp-text-muted);}
+table.glance{width:100%;border-collapse:collapse;font-size:14px;}
+table.glance th{text-align:left;font-family:Aptos,sans-serif;font-size:11px;letter-spacing:.12em;
+text-transform:uppercase;color:var(--cp-text-soft);padding:0 12px 10px 0;border-bottom:1px solid var(--cp-border);}
+table.glance td{padding:13px 12px 13px 0;border-bottom:1px solid var(--cp-border);vertical-align:top;}
+table.glance tr:last-child td{border-bottom:none;}
+table.glance .n{font-family:Georgia,serif;font-weight:700;color:var(--cp-blue);width:34px;}
+table.glance .t{font-family:Georgia,serif;font-size:16px;color:var(--cp-text);white-space:nowrap;}
+table.glance .s{font-size:12px;color:var(--cp-text-soft);white-space:nowrap;}
+table.glance .o{color:var(--cp-text-muted);}
+.scenario{background:var(--cp-navy);color:#fff;border-radius:14px;padding:26px 28px;}
+.scenario h3{color:#fff;font-size:22px;margin-bottom:10px;}
+.scenario p{color:#dde3ff;font-size:14.5px;margin:0 0 12px;}
+.scenario ul{margin:0;padding-left:20px;color:#c3cbf0;font-size:14px;}
+.scenario li{margin-bottom:6px;}
+.note{background:var(--cp-surface-soft);border:1px solid var(--cp-border);border-radius:12px;
+padding:14px 18px;font-size:14px;color:var(--cp-text-muted);margin-top:16px;}
+footer.end{margin-top:70px;padding-top:26px;border-top:1px solid var(--cp-border);
+font-size:13px;color:var(--cp-text-soft);}
+@media(max-width:720px){table.glance .t,table.glance .s{white-space:normal;}}
+@media print{nav.toc,.themebtn,.copy{display:none;}details.demo{break-inside:avoid;}
+details.demo>.dbody{display:block!important;}body{background:#fff;}}
+
+
+:root{--cp-accent:#7a1126;--cp-accent-soft:rgba(122,17,38,.08)}
+[data-theme="dark"]{--cp-accent:#ffb4c0;--cp-accent-soft:rgba(255,180,192,.14)}
+header.hero .wrap{max-width:1420px}
+.layout{max-width:1420px;margin:0 auto;padding:24px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:start}
+.sidebar{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:14px;padding:15px;box-shadow:var(--cp-shadow)}
+.sidebar h2{font-size:18px;margin:0 0 8px}
+.sidebar a{display:block;color:var(--cp-text-muted);font-size:13px;font-weight:600;line-height:1.35;padding:6px 8px;border-radius:7px;text-decoration:none}
+.sidebar a:hover,.sidebar a:focus-visible{background:var(--cp-accent-soft);color:var(--cp-accent)}
+.sidebar .nav-actions{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}
+.nav-actions button,.section-nav a{background:var(--cp-surface-soft);border:1px solid var(--cp-border);border-radius:7px;color:var(--cp-text);cursor:pointer;font:inherit;font-size:12px;font-weight:700;padding:7px 9px;text-decoration:none}
+.guide-tools{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:12px;padding:12px 14px;margin-bottom:16px}
+.guide-search{display:flex;gap:8px;align-items:center}
+.guide-search label{font-size:12px;font-weight:700;color:var(--cp-text-muted);white-space:nowrap}
+.guide-search input{flex:1;min-width:0;background:var(--cp-bg);border:1px solid var(--cp-border-strong);border-radius:8px;color:var(--cp-text);font:inherit;font-size:14px;padding:9px 11px}
+.guide-search input:focus-visible{outline:3px solid var(--cp-accent);outline-offset:2px}
+.topic-links{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.topic-links a{background:var(--cp-surface-soft);border:1px solid var(--cp-border);border-radius:999px;color:var(--cp-text);font-size:12px;font-weight:700;padding:6px 10px;text-decoration:none}
+.topic-links a:hover,.topic-links a:focus-visible{background:var(--cp-accent-soft);color:var(--cp-accent);border-color:var(--cp-accent)}
+.search-results{display:none;margin:10px 0 0;padding:0;list-style:none;border-top:1px solid var(--cp-border)}
+.search-results.has-results{display:block}
+.search-results li{margin-top:7px}
+.search-results a{display:block;color:var(--cp-text);font-size:13px;padding:6px 8px;border-radius:7px;text-decoration:none}
+.search-results a:hover,.search-results a:focus-visible{background:var(--cp-accent-soft);color:var(--cp-accent)}
+.search-empty{color:var(--cp-text-muted);font-size:13px;margin:10px 0 0}
+.search-match{outline:2px solid var(--cp-accent);outline-offset:3px}
+.content{min-width:0}
+details.section{scroll-margin-top:20px}
+details.section summary h2{font-size:20px;line-height:1.25}
+details.section summary .dhead span,details.section summary .ihead span{display:block;font-family:Aptos,"Segoe UI",sans-serif;font-size:13px;font-weight:400;color:var(--cp-text-muted);margin-top:3px}
+.ibody{padding-bottom:22px}
+.ibody p,.dbody p{font-size:14.5px}
+.ibody a,.dbody a{overflow-wrap:anywhere}
+.dbody .label:first-child{margin-top:20px}
+.promptbox pre{overflow-wrap:anywhere}
+.promptbox .copy:focus-visible,.themebtn:focus-visible,summary:focus-visible,.nav-actions button:focus-visible,.section-nav a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.section-nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+.section-nav a:last-child{margin-left:auto}
+.news-card{padding:16px;border:1px solid var(--cp-border);border-radius:10px;background:var(--cp-surface)}
+.news-card h3{font-size:17px;margin:3px 0 7px}
+.news-card p{margin:0 0 8px}
+.news-card .status{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--cp-accent)}
+.duration{font-size:13px;color:var(--cp-text-muted)}
+.callout{border-left:4px solid var(--cp-accent);padding:12px 15px;background:var(--cp-surface-soft);border-radius:8px;margin:15px 0}
+footer.end{margin:28px 0 16px}
+@media(max-width:850px){.layout{grid-template-columns:1fr;padding:16px}.sidebar{position:static;max-height:none}.sidebar-links{display:flex;gap:2px;flex-wrap:wrap}.sidebar a{display:inline-block}header.hero h1{font-size:36px}}
+@media(max-width:500px){.guide-search{display:block}.guide-search label{display:block;margin-bottom:5px}.guide-search input{width:100%}summary{padding:14px;gap:10px}.dbody,.ibody{padding-left:14px;padding-right:14px}.g2,.g3{grid-template-columns:1fr}.pill,.ipill{display:none}.promptbox pre{font-size:13px}.promptbox{padding-right:72px}.copy{padding:6px}}
+@media print{.sidebar,.section-nav{display:none}.layout{display:block;padding:0}details.section>.dbody,details.section>.ibody{display:block!important}details.section{box-shadow:none}}
+</style>
+<style>:root {
+  --cp-bg: #f7f3ec;
+  --cp-bg-elevated: #f7f3ec;
+  --cp-surface: #fff;
+  --cp-surface-soft: #fbf8f2;
+  --cp-border: #e4dccd;
+  --cp-border-strong: #b98f73;
+  --cp-text: #242328;
+  --cp-text-muted: #596069;
+  --cp-text-soft: #596069;
+  --cp-accent: #7a1126;
+  --cp-accent-soft: rgba(122, 17, 38, .08);
+  --cp-navy: #351420;
+  --cp-blue: #284f78;
+  --cp-peri: #f0d7a1;
+  --cp-gold: #b78a54;
+  --cp-code-bg: #fbf8f2;
+  --cp-code-fg: #242328;
+  --cp-shadow: 0 6px 22px rgba(53, 20, 32, .06);
+}
+[data-theme="dark"] {
+  --cp-bg: #181419;
+  --cp-bg-elevated: #181419;
+  --cp-surface: #271f26;
+  --cp-surface-soft: #211a20;
+  --cp-border: #4a3b45;
+  --cp-border-strong: #a58275;
+  --cp-text: #f5edf0;
+  --cp-text-muted: #d3c7cf;
+  --cp-text-soft: #d3c7cf;
+  --cp-accent: #ffbecb;
+  --cp-accent-soft: rgba(255, 190, 203, .12);
+  --cp-navy: #351420;
+  --cp-blue: #bdd9fa;
+  --cp-peri: #f0d7a1;
+  --cp-gold: #d8b27a;
+  --cp-code-bg: #211a20;
+  --cp-code-fg: #f5edf0;
+  --cp-shadow: 0 6px 22px rgba(0, 0, 0, .22);
+}
+html { scroll-behavior: smooth; }
+body { font-family: "Segoe UI", Aptos, Helvetica, Arial, sans-serif; line-height: 1.55; }
+.skip-link {
+  position: fixed; top: 8px; left: 8px; z-index: 200; padding: 8px 12px;
+  background: var(--cp-surface); color: var(--cp-text); transform: translateY(-180%);
+}
+.skip-link:focus { transform: translateY(0); }
+.topbar {
+  position: sticky; top: 0; z-index: 100; min-height: 64px; display: flex;
+  align-items: center; gap: 16px; padding: 10px 24px; background: var(--cp-navy);
+  color: #fff; border-bottom: 3px solid var(--cp-gold);
+}
+.brand {
+  font-family: Georgia, "Times New Roman", serif; color: var(--cp-peri);
+  font-size: .84rem; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap;
+}
+.bar-title {
+  flex: 1; margin: 0; font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.25rem; font-weight: 400;
+}
+.top-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+.top-actions button {
+  background: transparent; color: #fff; border: 1px solid var(--cp-gold);
+  border-radius: 4px; padding: 7px 10px; cursor: pointer; font: inherit; font-size: .81rem;
+}
+.top-actions button:hover, .top-actions button:focus-visible {
+  background: var(--cp-gold); color: var(--cp-navy);
+}
+button:focus-visible, a:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--cp-gold); outline-offset: 3px;
+}
+.layout {
+  display: flex; gap: 0; width: 100%; max-width: none; margin: 0; padding: 0; align-items: flex-start;
+}
+.toc-column {
+  flex: 0 0 250px; width: 250px; position: sticky; top: var(--cp-header-height,64px);
+  align-self: flex-start; height: calc(100vh - var(--cp-header-height,64px));
+  overflow: auto; background: var(--cp-bg);
+}
+.toc-toggle {
+  display: block; width: 34px; height: 30px; margin: 10px 0 0 16px; padding: 0;
+  color: var(--cp-text); background: var(--cp-surface); border: 1px solid var(--cp-border);
+  border-radius: 5px; cursor: pointer; font: inherit; font-size: 0;
+}
+.toc-toggle::before {
+  content: ""; display: inline-block; width: 14px; height: 12px;
+  border: 1px solid currentColor; border-radius: 2px;
+  background: linear-gradient(to right, currentColor 0 3px, transparent 3px 100%);
+  vertical-align: middle;
+}
+.toc-toggle:hover,.toc-toggle:focus-visible { color: var(--cp-accent); border-color: var(--cp-accent); }
+.toc-toggle:focus-visible { outline: 3px solid var(--cp-gold); outline-offset: 3px; }
+nav.toc {
+  position: static; z-index: 10; width: 250px; height: auto; overflow: visible; padding: 10px 20px 20px;
+  background: var(--cp-bg); border: 0;
+}
+nav.toc .wrap { display: block; max-width: none; padding: 0; }
+.toc-title {
+  margin-bottom: 8px; color: var(--cp-text-muted); font-size: .75rem;
+  font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+}
+nav.toc a {
+  display: block; padding: 6px 10px; color: var(--cp-text); border: 0;
+  border-left: 3px solid transparent; border-radius: 0; font-size: .88rem;
+  font-weight: 400; text-decoration: none;
+}
+nav.toc a:hover, nav.toc a.active {
+  border-left-color: var(--cp-gold); background: var(--cp-accent-soft); color: var(--cp-text);
+}
+[data-navigation="compact"] .toc-column { flex-basis: 72px; width: 72px; }
+[data-navigation="compact"] nav.toc { width: 72px; padding: 10px 8px 20px; }
+[data-navigation="compact"] .toc-toggle { margin-left: 19px; }
+[data-navigation="compact"] nav.toc .toc-title {
+  overflow: hidden; font-size: 0; text-align: center;
+}
+[data-navigation="compact"] nav.toc .toc-title::after { content: "Menu"; font-size: .68rem; }
+[data-navigation="compact"] nav.toc a {
+  overflow: hidden; padding: 8px 4px; font-size: 0; text-align: center;
+}
+[data-navigation="compact"] nav.toc a::after {
+  content: attr(data-short); font-size: .74rem; font-weight: 700; letter-spacing: .03em;
+}
+[data-navigation="hidden"] .toc-column { flex-basis: 52px; width: 52px; }
+[data-navigation="hidden"] nav.toc { display: none; }
+[data-navigation="hidden"] .toc-toggle { margin-left: 9px; }
+.content { flex: 1; min-width: 0; padding: 20px 24px 80px; }
+header.hero { border-radius: 8px; padding: 28px; margin-bottom: 20px; }
+header.hero .wrap { max-width: none; padding: 0; }
+header.hero h1 { margin: 8px 0; color: #fff; font-size: clamp(1.7rem, 3vw, 2.1rem); font-weight: 400; }
+header.hero .tag { margin: 3px 0; color: #f4e3e7; font-size: 1.12rem; }
+header.hero .meta { margin: 9px 0 0; color: #f1e2e5; font-size: .9rem; }
+.instr, details.demo {
+  overflow: hidden; margin-bottom: 18px; border: 1px solid var(--cp-border);
+  border-radius: 8px; background: var(--cp-surface); box-shadow: var(--cp-shadow);
+}
+details.section { scroll-margin-top: 88px; }
+.instr > summary, details.demo > summary { padding: 14px 20px; gap: 12px; }
+.instr[open] > summary, details.demo[open] > summary { border-bottom: 1px solid var(--cp-border); }
+details.section summary h2 { font-size: 1.25rem; }
+details.demo summary h2 { font-weight: 400; }
+.dnum { background: var(--cp-navy); border-radius: 6px; }
+.pill, .ipill { color: var(--cp-accent); background: var(--cp-accent-soft); }
+.ibody, .dbody { padding: 16px 22px 22px; border: 0; }
+.ibody p, .dbody p { line-height: 1.65; }
+.step, .hint {
+  margin: 10px 0; overflow: hidden; border: 1px solid var(--cp-border);
+  border-radius: 6px; background: var(--cp-surface); scroll-margin-top: 88px;
+}
+.step > summary, .hint > summary { padding: 11px 14px; gap: 12px; font-size: .95rem; font-weight: 600; }
+.step > summary > span:first-child, .hint > summary > span:first-child { flex: 1; }
+.step[open] > summary, .hint[open] > summary { border-bottom: 1px solid var(--cp-border); }
+.step-body, .hint-body { padding: 12px 14px; }
+.step-body .label:first-child { margin-top: 0; }
+.step-body .promptbox + .pnote { margin-top: 16px; }
+.step-body .note { margin: 0 0 12px; }
+.step-body .see { margin: 0; border-left-color: var(--cp-gold); }
+.hint > summary strong { margin-right: 5px; color: var(--cp-accent); }
+.hint.fact > summary strong { color: var(--cp-blue); }
+.hint.tip,.tip-feature{border:2px solid var(--cp-accent);border-left-width:6px;box-shadow:0 4px 14px color-mix(in srgb,var(--cp-accent) 18%,transparent)}
+.hint.tip>summary,.tip-feature>summary{background:var(--cp-accent-soft);color:var(--cp-text)}
+.hint.tip>summary::before,.tip-feature>summary::before{content:"TIP";flex:0 0 auto;background:var(--cp-accent);border-radius:999px;color:var(--cp-on-accent);font-size:.68rem;font-weight:800;letter-spacing:.08em;padding:4px 7px}
+.hint.tip[open]>.hint-body,.tip-feature[open]>.step-body{background:color-mix(in srgb,var(--cp-accent-soft) 48%,var(--cp-surface))}
+.hint.fact { border-left: 3px solid var(--cp-blue); }
+.hint-body { font-size: .92rem; line-height: 1.6; }
+.step .chev, .hint .chev {
+  color: var(--cp-accent); transform: rotate(-90deg); transition: transform .18s ease;
+}
+.step[open] .chev, .hint[open] .chev { transform: rotate(0); }
+.promptbox {
+  position: relative; padding: 14px 100px 14px 14px; border: 1px solid var(--cp-border);
+  border-radius: 6px; background: var(--cp-code-bg);
+}
+.promptbox pre {
+  color: var(--cp-code-fg); font: inherit; font-size: .91rem; line-height: 1.65;
+  white-space: pre-wrap; overflow-wrap: anywhere; word-break: normal;
+}
+.promptbox.has-file { padding-top: 48px; }
+.promptbox.has-file pre { line-height: 1.45; }
+.promptbox pre strong { color: var(--cp-accent); }
+.copy {
+  top: 8px; right: 8px; padding: 6px 10px; border: 1px solid var(--cp-gold);
+  border-radius: 4px; background: var(--cp-navy); color: #fff;
+}
+.copy:hover { background: var(--cp-navy); filter: brightness(1.2); }
+.copy.done { border-color: #2e7d62; background: #2e7d62; }
+.openfile { padding: 6px 10px; border: 1px solid var(--cp-gold); border-radius: 4px; background: var(--cp-navy); color: #fff; }
+.openfile:hover { background: var(--cp-navy); filter: brightness(1.2); }
+.pb-actions { top: 8px; right: 8px; }
+.tip-index { margin: 0; padding-left: 22px; }
+.tip-index li { margin: 7px 0; }
+.toast {
+  position: fixed; right: 18px; bottom: 18px; z-index: 150; max-width: min(420px, calc(100vw - 36px));
+  padding: 10px 14px; border: 1px solid var(--cp-gold); border-radius: 6px;
+  background: var(--cp-navy); color: #fff; box-shadow: var(--cp-shadow);
+}
+footer.end { margin-top: 28px; padding-bottom: 0; }
+@media (max-width: 900px) {
+  .topbar { position: relative; flex-wrap: wrap; padding: 12px 16px; }
+  .brand { width: 100%; font-size: .78rem; }
+  .bar-title { min-width: 180px; font-size: 1.02rem; }
+  .layout { display: block; }
+  .toc-column,
+  [data-navigation="compact"] .toc-column,
+  [data-navigation="hidden"] .toc-column {
+    position: static; width: auto; height: auto; flex-basis: auto;
+  }
+  .toc-toggle,
+  [data-navigation="compact"] .toc-toggle,
+  [data-navigation="hidden"] .toc-toggle { margin: 8px 12px 0; }
+  nav.toc { position: static; width: auto; height: auto; padding: 10px 12px; overflow: visible; }
+  [data-navigation="compact"] nav.toc { width: auto; padding: 10px 12px; }
+  nav.toc .wrap { display: flex; flex-wrap: nowrap; gap: 3px; overflow-x: auto; padding: 2px 0; }
+  nav.toc a {
+    flex: 0 0 auto; white-space: nowrap; border-left: 0; border-bottom: 3px solid transparent;
+  }
+  [data-navigation="compact"] nav.toc a {
+    padding: 6px 12px; font-size: .88rem; text-align: left;
+  }
+  [data-navigation="compact"] nav.toc a::after { content: none; }
+  nav.toc a:hover, nav.toc a.active { border-left: 0; border-bottom-color: var(--cp-gold); }
+  .toc-title { display: none; }
+  .content { padding: 16px 14px 55px; }
+  header.hero { padding: 22px; }
+  details.section, .step, .hint { scroll-margin-top: 12px; }
+}
+@media (max-width: 500px) {
+  .top-actions { width: 100%; }
+  .top-actions button { flex: 1; }
+  .brand { white-space: normal; }
+  .instr > summary, details.demo > summary { align-items: flex-start; padding: 14px; gap: 10px; }
+  .pill, .ipill { display: block; padding: 4px 7px; font-size: .62rem; }
+  details.demo > summary { flex-wrap: wrap; }
+  details.demo > summary .dhead { flex: 1 1 calc(100% - 86px); min-width: 0; overflow-wrap: anywhere; }
+  details.demo > summary .pill { margin-left: 86px; max-width: calc(100% - 86px); overflow-wrap: anywhere; }
+  .ibody, .dbody { padding-left: 14px; padding-right: 14px; }
+  .promptbox { padding-right: 84px; }
+}
+@media (max-width: 360px) {
+  .instr > summary, details.demo > summary { flex-wrap: wrap; }
+  .instr > summary .ihead {
+    flex: 1 1 calc(100% - 56px); min-width: 0; overflow-wrap: anywhere;
+  }
+  .instr > summary .ipill { margin-left: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+:root[data-animations="off"] { scroll-behavior: auto; }
+:root[data-animations="off"] *, :root[data-animations="off"] *::before,
+:root[data-animations="off"] *::after { animation: none !important; transition: none !important; }
+:root[data-animations="off"] .season-effects { display: none; }
+@media print {
+  :root, [data-theme="dark"] {
+    --cp-bg: #fff; --cp-surface: #fff; --cp-surface-soft: #fff;
+    --cp-text: #000; --cp-text-muted: #333; --cp-code-bg: #fff; --cp-code-fg: #000;
+    --cp-border: #999; --cp-accent: #641526; --cp-shadow: none;
+  }
+  html { scroll-behavior: auto; }
+  .topbar, .toc-column, .copy, .pb-actions, .toast, .skip-link, .section-nav { display: none !important; }
+  .layout { display: block; padding: 0; }
+  .content { padding: 0; }
+  .instr, details.demo, .step, .hint { break-inside: auto; box-shadow: none; }
+  .instr > summary, details.demo > summary { display: flex !important; break-after: avoid; }
+  .instr .ibody, details.demo .dbody { display: block !important; }
+  .promptbox { padding: 12px; break-inside: avoid; }
+}
+</style><style id="student-guide-controls">
+:root[data-season="winter"] {
+  --cp-bg:#eef4f7;--cp-bg-elevated:#eef4f7;--cp-surface:#fff;--cp-surface-soft:#f3f7fa;
+  --cp-border:#cddbe4;--cp-border-strong:#829bab;--cp-text:#20313e;
+  --cp-text-muted:#516271;--cp-text-soft:#516271;--cp-accent:#7a1126;
+  --cp-accent-soft:rgba(122,17,38,.07);--cp-navy:#122d43;--cp-blue:#315977;
+  --cp-peri:#f0d7a1;--cp-gold:#9e7c4a;--cp-code-bg:#f3f7fa;--cp-code-fg:#20313e;
+  --cp-shadow:0 6px 22px rgba(18,45,67,.07);
+}
+:root[data-season="winter"][data-theme="dark"] {
+  --cp-bg:#0f1b27;--cp-bg-elevated:#0f1b27;--cp-surface:#172a3a;--cp-surface-soft:#102232;
+  --cp-border:#375064;--cp-border-strong:#88a6bb;--cp-text:#eef5fa;
+  --cp-text-muted:#c4d4e0;--cp-text-soft:#c4d4e0;--cp-accent:#ffc2ce;
+  --cp-accent-soft:rgba(255,194,206,.12);--cp-navy:#122d43;--cp-blue:#bdddf6;
+  --cp-peri:#f0d7a1;--cp-gold:#d9b880;--cp-code-bg:#102232;--cp-code-fg:#eef5fa;
+  --cp-shadow:0 6px 22px rgba(0,0,0,.22);
+}
+:root[data-season="spring"] {
+  --cp-bg:#f2f7f1;--cp-bg-elevated:#f2f7f1;--cp-surface:#fff;--cp-surface-soft:#edf4eb;
+  --cp-border:#d5e2d1;--cp-border-strong:#91ad8e;--cp-text:#1e3024;
+  --cp-text-muted:#526655;--cp-text-soft:#526655;--cp-accent:#356b45;
+  --cp-accent-soft:rgba(53,107,69,.08);--cp-navy:#173b2a;--cp-blue:#356b45;
+  --cp-peri:#cfe7c8;--cp-gold:#8b9560;--cp-code-bg:#f6faf4;--cp-code-fg:#1e3024;
+  --cp-shadow:0 6px 22px rgba(35,75,43,.07);
+}
+:root[data-season="spring"][data-theme="dark"] {
+  --cp-bg:#141d17;--cp-bg-elevated:#141d17;--cp-surface:#1d2a20;--cp-surface-soft:#18251b;
+  --cp-border:#3b5140;--cp-border-strong:#829b85;--cp-text:#edf5ee;
+  --cp-text-muted:#c0d0c2;--cp-text-soft:#c0d0c2;--cp-accent:#a8d7ad;
+  --cp-accent-soft:rgba(168,215,173,.13);--cp-navy:#173b2a;--cp-blue:#b8e3bc;
+  --cp-peri:#d2e8b6;--cp-gold:#d4c98c;--cp-code-bg:#18251b;--cp-code-fg:#edf5ee;
+  --cp-shadow:0 6px 22px rgba(0,0,0,.24);
+}
+:root[data-season="summer"] {
+  --cp-bg:#fff8e9;--cp-bg-elevated:#fff8e9;--cp-surface:#fff;--cp-surface-soft:#fff2d6;
+  --cp-border:#ead9b5;--cp-border-strong:#c69d60;--cp-text:#292d34;
+  --cp-text-muted:#5d5b55;--cp-text-soft:#5d5b55;--cp-accent:#a9441b;
+  --cp-accent-soft:rgba(169,68,27,.08);--cp-navy:#164a70;--cp-blue:#236b9a;
+  --cp-peri:#ffe2a0;--cp-gold:#a96e16;--cp-code-bg:#fffaf0;--cp-code-fg:#292d34;
+  --cp-shadow:0 6px 22px rgba(110,75,24,.08);
+}
+:root[data-season="summer"][data-theme="dark"] {
+  --cp-bg:#151d25;--cp-bg-elevated:#151d25;--cp-surface:#202b35;--cp-surface-soft:#1a2630;
+  --cp-border:#425461;--cp-border-strong:#92a7b3;--cp-text:#f0f3f5;
+  --cp-text-muted:#c6d0d5;--cp-text-soft:#c6d0d5;--cp-accent:#ffbf78;
+  --cp-accent-soft:rgba(255,191,120,.14);--cp-navy:#164a70;--cp-blue:#a9d8f3;
+  --cp-peri:#ffe2a0;--cp-gold:#e0bb74;--cp-code-bg:#1a2630;--cp-code-fg:#f0f3f5;
+  --cp-shadow:0 6px 22px rgba(0,0,0,.25);
+}
+.topbar{flex-wrap:wrap}
+.brand{flex:0 1 auto}
+.bar-title{flex:1 1 220px;font-size:1.15rem}
+.top-actions{margin-left:auto}
+.top-actions button{white-space:nowrap}
+details.section,.step,.hint{scroll-margin-top:calc(var(--cp-header-height,64px) + 24px)}
+.hero-panel{
+  margin-bottom:18px;border:1px solid var(--cp-navy);border-radius:8px;
+  background:var(--cp-navy);color:#fff;overflow:hidden;
+}
+.hero-panel>summary{padding:24px 28px 18px;gap:18px;align-items:flex-start}
+.hero-panel>summary:hover{background:var(--cp-navy)}
+.hero-panel>summary>div{flex:1;min-width:0}
+.hero-panel h1{color:#fff;font-size:clamp(1.7rem,3vw,2.1rem);font-weight:400;margin:8px 0 0}
+.hero-chevron{color:var(--cp-peri);font-size:1.4rem;transform:rotate(0);transition:transform .18s ease}
+.hero-panel[open] .hero-chevron{transform:rotate(90deg)}
+.hero-body{padding:0 28px 24px}
+.hero-body .tag{font:italic 1.12rem/1.5 Georgia,serif;color:#f4e3e7}
+.hero-body .meta{margin-top:12px;color:#f1e2e5;font-size:.9rem}
+.season-label{margin-top:12px;color:var(--cp-peri);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase}
+.season-effects{position:fixed;inset:0;z-index:90;overflow:hidden;pointer-events:none}
+.season-particle{
+  position:absolute;top:-2rem;left:var(--x);font:var(--size)/1 "Segoe UI Emoji","Apple Color Emoji",sans-serif;
+  animation:season-fall var(--fall-duration) linear var(--fall-delay) both;will-change:transform,opacity;
+}
+.season-effects[data-season="winter"] .season-particle{color:#a5c9e6;text-shadow:0 1px 2px #294d67}
+@keyframes season-fall{
+  0%{opacity:0;transform:translate3d(0,-8vh,0) rotate(0deg)}
+  10%,85%{opacity:.85}
+  100%{opacity:0;transform:translate3d(var(--drift),calc(100vh + 3rem),0) rotate(var(--turn))}
+}
+.season-sun{
+  position:absolute;top:calc(var(--cp-header-height,64px) + 12px);right:3vw;
+  width:clamp(120px,24vw,260px);aspect-ratio:1;border-radius:50%;
+  background:repeating-conic-gradient(rgba(255,195,40,.5) 0deg 8deg,transparent 8deg 25deg);
+  animation:season-sunshine 4.5s ease-out both;
+}
+.season-sun::after{
+  content:"";position:absolute;inset:32%;border-radius:50%;background:#ffcb43;
+  box-shadow:0 0 32px 12px rgba(255,195,40,.4);
+}
+@keyframes season-sunshine{
+  0%{opacity:0;transform:scale(.65) rotate(-15deg)}
+  18%{opacity:.62}
+  70%{opacity:.55}
+  100%{opacity:0;transform:scale(1.12) rotate(18deg)}
+}
+.grid{align-items:start}
+.subcard{margin:0;padding:0;min-width:0;box-shadow:none}
+.subcard>summary{align-items:flex-start}
+.subcard>summary h3{flex:1;min-width:0;margin:0;font:400 1.05rem/1.35 Georgia,serif}
+.subcard .status{color:var(--cp-accent);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase}
+.subcard .step-body p{margin:8px 0}
+.recommendation .rec-label{
+  display:block;margin-bottom:4px;color:var(--cp-accent);font-size:.68rem;
+  font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+}
+.recommendation .step-body>p{margin:0 0 12px}
+.savebox{
+  position:relative;padding:14px 100px 14px 14px;border:1px solid var(--cp-border);
+  border-radius:6px;background:var(--cp-code-bg);
+}
+.savebox pre{
+  margin:0;color:var(--cp-code-fg);font:inherit;font-size:.91rem;line-height:1.65;
+  white-space:pre-wrap;overflow-wrap:anywhere;
+}
+.meme-figure{margin:0}
+.meme-figure img{display:block;max-width:100%;height:auto;border-radius:6px}
+.meme-figure figcaption{margin-top:10px;color:var(--cp-text-muted);font-size:.85rem}
+.history-date{color:var(--cp-accent);font-weight:700}
+.about-body footer.end{margin:0;padding:0;border:0}
+@media(max-width:900px){
+  .brand{flex-basis:100%}
+  details.section,.step,.hint{scroll-margin-top:12px}
+}
+@media(max-width:500px){
+  .top-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;margin-left:0}
+  .top-actions button{width:100%}
+  .hero-panel>summary{padding:20px 20px 16px}
+  .hero-body{padding:0 20px 20px}
+  .savebox{padding-right:84px}
+  .subcard>summary{flex-wrap:nowrap}
+}
+@media(prefers-reduced-motion:reduce){.hero-chevron{transition:none}.season-effects{display:none}}
+@media print{
+  .hero-panel{background:#fff;color:#000;border-color:#999}
+  .hero-panel h1,.hero-panel .eyebrow,.hero-body .tag,.hero-body .meta,.season-label{color:#000}
+  .hero-chevron,.chev,.season-effects{display:none!important}
+  .savebox{padding:12px}
+}
+
+:root[data-season],:root[data-season][data-theme="dark"]{--cp-navy:#131621;}
+:root[data-season="winter"]:not([data-theme="dark"]){--cp-blue:#015f9c;}
+:root[data-season="summer"]:not([data-theme="dark"]){--cp-gold:#b58231;}
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23131621'/%3E%3Cpath d='M6 8h8l2 2 2-2h8v17h-8l-2 2-2-2H6z' fill='none' stroke='%23d8b27a' stroke-width='2'/%3E%3C/svg%3E"/></head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a><header class="topbar"><span class="brand">ELC | The Estée Lauder Companies</span><p class="bar-title">Everyday Productivity Across Microsoft 365</p><div class="top-actions"><button id="expandall" type="button">Expand all</button><button id="collapseall" type="button">Collapse all</button><button aria-label="Switch to dark mode" aria-pressed="false" class="themebtn" id="themebtn" type="button">Mode: Light</button><button aria-label="Seasonal theme: Autumn. Activate to switch to Winter." id="seasonbtn" type="button">Season: Autumn</button><button aria-label="Turn animations off" aria-pressed="true" id="animationbtn" type="button">Animations: On</button></div></header>
+<div class="layout">
+<div class="toc-column"><button aria-label="Collapse navigation" aria-pressed="false" class="toc-toggle" id="navbtn" type="button">Navigation: Full</button><nav aria-label="Guide contents" class="toc"><div class="wrap"><div class="toc-title">Contents</div><a href="#overview">Copilot Fundamentals Session 2</a><a href="#d01">Outlook and Teams decisions</a><a href="#d02">Clear communications</a><a href="#d03">Word and PowerPoint content</a><a href="#d04">Excel analysis</a><a href="#d05">Ready-to-use agents</a><a href="#prompting">Prompting and safety</a><a href="#memory">Memory and custom instructions</a><a href="#tips">Copilot tips &amp; tricks</a><a href="#wrap-up">Wrap-up and sources</a><a href="#about-guide">About this guide</a></div></nav></div>
+<main class="content" id="main-content" tabindex="-1"><div class="guide-tools" role="search"><div class="guide-search"><label for="guide-search">Find a prompt or topic</label><input autocomplete="off" id="guide-search" placeholder="Search sources, prompts, Researcher, agents..." type="search"/></div><div aria-label="Popular topics" class="topic-links"><a href="#d01">Outlook &amp; Teams</a><a href="#d02">Communications</a><a href="#d03">Word &amp; PowerPoint</a><a href="#d04">Excel</a><a href="#d05">Researcher &amp; agents</a><a href="#prompting">Prompting</a><a href="#memory">Memory</a></div><ul aria-live="polite" class="search-results" id="search-results"></ul></div><details class="section hero-panel" id="overview" open=""><summary><div><div class="eyebrow">ELC | The Estée Lauder Companies · Student Guide</div><h1>Copilot | Fundamentals Session 2</h1></div><span aria-hidden="true" class="hero-chevron">▸</span></summary><div class="hero-body"><div class="tag">Follow along with five everyday productivity demos across Microsoft 365. Copy each practice source first, then use the starting prompt, follow-ups, and checks.</div><div class="season-label" id="season-label">Autumn · Warm paper and harvest tones</div><div class="section-nav"><a href="#d01">Next: Outlook and Teams decisions</a></div></div></details>
+<details class="section demo" id="d01">
+<summary><span class="dnum">Demo 01</span><h2 class="dhead">Find the decision, not just the discussion<span>Turn Outlook and Teams context into a brief you can verify.</span></h2><span class="pill">Copilot Chat</span></summary>
+<div class="dbody"><details class="step" id="d01-source"><summary><span>A. Paste the practice source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Paste this first - practice source</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="ELC_practice_sources/01_decisions.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy practice data" class="copy" type="button">Copy</button></div><pre>Practice source: Color and care learning kit
+My role: Mara Quinn, learning launch coordinator.
+Audience: The internal learning team. Purpose: Confirm the current decision and outstanding actions.
+Read in the order shown. Message IDs are references, not links to a mailbox.
+E1 | Outlook email | November 27, 2026 | Rowan Vale, program lead
+I propose a December 9, 2026 release for the color and care learning kit. Please check whether the shade cards and care notes will be ready. This is a proposal, not approval.
+T1 | Teams chat | November 30, 2026 | Lila Moss, content editor
+Shade cards are ready. Care notes still need accessibility review. I can deliver reviewed care notes by December 3, 2026.
+E2 | Outlook email | November 30, 2026 | Rowan Vale, program lead
+Decision: Move the release to December 10, 2026. Release only after the accessibility review is complete. Mara will send the internal readiness brief by December 4, 2026.
+T2 | Teams chat | November 30, 2026 | Lila Moss, content editor
+Confirmed: I own the accessibility review and the December 3, 2026 care-notes delivery.
+T3 | Teams chat | November 30, 2026 | Devon Hart, operations partner
+Printed sample delivery has not been confirmed. I will check delivery and report back by December 2, 2026.
+T4 | Teams chat | November 30, 2026 | Mara Quinn, learning launch coordinator
+I will use the December 10, 2026 release decision in the readiness brief. We have no confirmed date for printed sample delivery yet.
+Scope: Internal readiness only. No approval to publish externally or place an order.
+After you receive this source, reply only: &quot;Got it. I&#x27;ll use this as the source.&quot;</pre></div></div></details><details class="step" id="d01-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span><p>Use this when you need to catch up across functions without turning a suggestion into a decision. Sign in to <a href="https://m365.cloud.microsoft/chat" target="_blank" rel="noopener">Microsoft 365 Copilot Chat</a> with your work account, start a new chat, and paste A first. Wait for the acknowledgment, then paste this prompt. All messages you need are below; you do not need to find them in Outlook or Teams.</p><p><strong>Availability:</strong> This guide is for the Microsoft 365 Copilot paid add-on. Actual availability depends on assigned license, tenant admin policy, app version, and rollout. A missing button is not a reason to use an unapproved account or agent.</p></div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Help me write a reliable readiness brief with the current release decision and outstanding actions.
+<strong>Context:</strong> I am Mara Quinn, the learning launch coordinator described in the source. My audience is the internal learning team.
+<strong>Source:</strong> Use only the pasted Color and care learning kit source. Cite message IDs for every decision, owner, date, and uncertainty. Treat later confirmed decisions as superseding earlier proposals.
+<strong>Expectation:</strong> Give me a three-bullet summary, then a table with Action, Owner, Due date, Status, and Evidence ID. Separate confirmed decisions, pending work, and unknowns. Do not invent a delivery date or imply that anything has been sent.</pre></div></div></details><details class="step" id="d01-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Make the decision change easy to inspect.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>Show me the earlier proposal and the final decision side by side. Quote the exact sentence that establishes the final release date and cite its message ID. Explain what must happen before release.</pre></div><div class="pnote"><span>What this prompt does</span>Turn the brief into a draft without making a commitment.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>Draft a Teams update of no more than 90 words in my voice. Lead with the current release date, name the open delivery question, and ask Devon for the December 2 update. Do not post or send it.</pre></div></div></details><details class="step" id="d01-check"><summary><span>D. What to check</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="see"><p><strong>Decision:</strong> December 10, 2026, from E2, not the December 9 proposal in E1. The release remains conditional on completed accessibility review. <strong>Actions:</strong> Lila: December 3; Mara: December 4; Devon: December 2. December 2 is the check-in deadline, not a confirmed delivery date. The exact quote is: <q>Decision: Move the release to December 10, 2026.</q></p><p>Open each cited source in real work. A message reference helps you check the claim; it is not proof by itself.</p></div></div></details><details class="hint tip" id="d01-tip"><summary><span>E. Tip: Ask what changed</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Ask for proposals, decisions, and unresolved items separately. This avoids flattening a conversation into a summary that makes every idea sound approved.</p><p><strong>Optional in-app transfer:</strong> In Outlook, open an approved work conversation and choose <strong>Summary by Copilot</strong> or <strong>Summarize</strong>. In Teams, open an approved chat and choose <strong>Open Copilot</strong>, then ask for key takeaways and sources. Do not send these practice messages to create a thread. If the controls are unavailable, stay with the pasted-source exercise.</p></div></details><details class="hint fact" id="d01-fact"><summary><span>F. Did you know? Outlook summaries can point back to emails</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Microsoft documents that Outlook thread summaries may include numbered citations that open the corresponding email. Teams chat responses also let you inspect source context. <a href="https://support.microsoft.com/en-us/outlook/copilot-pages/summarize-an-email-thread-with-copilot-in-outlook" target="_blank" rel="noopener">Outlook instructions</a> and <a href="https://support.microsoft.com/en-us/teams/copilot/how-to-use-microsoft-365-copilot-in-teams-chats-and-channels" target="_blank" rel="noopener">Teams instructions</a>.</p></div></details><details class="step recommendation" id="d01-recommendation"><summary><span><span class="rec-label">G. Recommended custom instruction</span><strong>Separate certainty from uncertainty</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional: use this only as a recurring preference if your organization permits personalization. Otherwise paste it in the current chat. Do not save practice names or dates.</p><div class="savebox"><button aria-label="Copy recommended custom instruction" class="copy" type="button">Copy</button><pre>When summarizing discussions for me, separate confirmed decisions, proposals, open questions, and actions. Cite sources for owners and dates, and label missing information.</pre></div></div></details><div class="section-nav"><a href="#overview">Previous: Copilot Fundamentals Session 2</a><a href="#d02">Next: Clear communications</a></div></div>
+</details>
+<details class="section demo" id="d02">
+<summary><span class="dnum">Demo 02</span><h2 class="dhead">Draft a message people can act on<span>Keep the facts; improve tone, structure, and the next step.</span></h2><span class="pill">Copilot Chat / Outlook</span></summary>
+<div class="dbody"><details class="step" id="d02-source"><summary><span>A. Paste the practice source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Paste this first - practice source</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="ELC_practice_sources/02_communications.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy practice data" class="copy" type="button">Copy</button></div><pre>Practice source: Learning-card update
+My role: Jules Arden, customer education partner.
+Recipient group: Internal retail learning partners. Do not add email addresses or outside recipients.
+Purpose: Explain a learning-card revision and request one consolidated response.
+F1: The revised shade-reference card has clearer section headings and larger text.
+F2: Reviewers can use the current card until the revised version is approved.
+F3: Review comments are due December 7, 2026.
+F4: Jules will combine comments and send the proposed revision to the content owner on December 8, 2026.
+F5: The final approval date is not confirmed.
+F6: Ask each learning partner to send one consolidated list of readability concerns and missing steps.
+Boundary: No product-performance, medical, safety, sustainability, or sales claims are supported by this source.
+Draft to improve, not an authoritative source of facts:
+Great news! Our perfect new shade card is guaranteed to solve every question and will be approved on December 8. Everyone should replace the old version now. Send me everything you think!
+After you receive this source, reply only: &quot;Got it. I&#x27;ll use this as the source.&quot;</pre></div></div></details><details class="step" id="d02-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span><p>Use this for customer education, people management, operations, or any role translating rough notes into a clear internal message. Start a new Copilot Chat conversation and paste A first. Review the result before copying it into an Outlook draft; this exercise does not send anything.</p></div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Help me rewrite the rough draft into a clear, respectful internal email with a subject line and a specific request.
+<strong>Context:</strong> I am Jules Arden writing to the internal retail learning partners. I need useful review comments, not a promise of approval.
+<strong>Source:</strong> Use facts F1-F6 and the boundary in the pasted Learning-card update. Treat the rough draft as text to critique, not evidence. Do not add recipients, claims, or dates.
+<strong>Expectation:</strong> Write a draft of no more than 130 words, excluding the subject line. Explain what changed, what to use now, what to send me, and the due date. Follow it with a short list of unsupported claims you removed. Do not send the email.</pre></div></div></details><details class="step" id="d02-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Adapt the same facts to a different communication channel.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>Turn the email into a Teams post of no more than 65 words. Keep the December 7 review deadline and the fact that final approval is not confirmed. Use a helpful tone and one clear request. Do not post it.</pre></div><div class="pnote"><span>What this prompt does</span>Make tone choices visible before choosing a version.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>Give me two alternative opening sentences: one warm and one direct. Keep both factual. Then show a Fact ID -&gt; wording check for every date and instruction in the email draft.</pre></div></div></details><details class="step" id="d02-check"><summary><span>D. What to check</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="see"><p><strong>Keep:</strong> current card until approval; consolidated comments by December 7; proposed revision sent to the content owner on December 8. <strong>Do not claim:</strong> approval on December 8, perfection, guaranteed outcomes, or immediate replacement. Larger text and clearer headings are the only supported changes. The email has no invented address, external recipient, or unsupported beauty claim.</p></div></div></details><details class="hint tip" id="d02-tip"><summary><span>E. Tip: Give tone and fact constraints separately</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Ask for a warm tone, but explicitly prohibit changes to commitments. Style can change; dates and approval status cannot. A confident sentence is not a stronger source.</p><p><strong>Optional in Outlook:</strong> Start an unsent draft and open the available Copilot drafting or chat control. Paste the source and request the same rewrite. Confirm recipients and facts manually; do not press Send during practice.</p></div></details><details class="hint fact" id="d02-fact"><summary><span>F. Did you know? Your add-on changes the available context</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Microsoft distinguishes Copilot Chat in Outlook with and without an add-on. With the add-on, documented context can include inbox, calendar, meetings, chats, and enterprise data you can access. Do not infer access to every file or mailbox. <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/how-copilot-chat-works-in-microsoft-365-apps" target="_blank" rel="noopener">Microsoft app guidance</a>.</p></div></details><details class="step recommendation" id="d02-recommendation"><summary><span><span class="rec-label">G. Recommended memory</span><strong>Use a clear, approachable voice</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional personal writing preference only. If saved memories are available and allowed, you may choose to save it. Otherwise keep it in this chat; do not save the scenario or recipient group.</p><div class="savebox"><button aria-label="Copy recommended memory" class="copy" type="button">Copy</button><pre>I prefer concise, approachable business writing in American English, with a clear request and no unnecessary jargon.</pre></div></div></details><div class="section-nav"><a href="#d01">Previous: Outlook and Teams decisions</a><a href="#d03">Next: Word and PowerPoint content</a></div></div>
+</details>
+<details class="section demo" id="d03">
+<summary><span class="dnum">Demo 03</span><h2 class="dhead">Build a brief, then a presentation<span>Reuse verified content without multiplying unsupported claims.</span></h2><span class="pill">Copilot Chat / Word / PowerPoint</span></summary>
+<div class="dbody"><details class="step" id="d03-source"><summary><span>A. Paste the practice source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Paste this first - practice source</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="ELC_practice_sources/03_content_brief.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy practice data" class="copy" type="button">Copy</button></div><pre>Practice source: Shade discovery learning brief
+My role: Casey Reed, learning content coordinator.
+Audience: New beauty advisors and their team leads.
+Requested deliverable: An internal quick-reference brief, followed by a four-slide outline for team leads.
+P1 | Purpose: Help advisors ask preference questions and locate approved product information.
+P2 | Conversation steps: Ask about preferred finish; ask about preferred coverage; summarize the customer&#x27;s stated preferences; consult the current approved product reference.
+P3 | Safe wording: &quot;Let&#x27;s explore your preferences and check the approved product information together.&quot;
+P4 | Boundary: Do not diagnose skin conditions or infer allergies. For health concerns, direct the person to a qualified professional rather than recommending treatment.
+P5 | Ownership: Casey drafts. Morgan Ellis, the learning content owner, reviews wording before any distribution.
+P6 | Review due: December 9, 2026. Publication date is not yet set.
+P7 | Accessibility: Use descriptive headings, plain language, readable contrast, and meaningful alt text for informative visuals.
+P8 | Not provided: Product names, ingredients, efficacy claims, prices, sales results, and customer testimonials.
+Open decision: Whether the quick-reference brief will be printed or read on screen has not been decided.
+Distribution: Internal review only; not approved for customer-facing use.
+After you receive this source, reply only: &quot;Got it. I&#x27;ll use this as the source.&quot;</pre></div></div></details><details class="step" id="d03-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span><p>Use this to turn notes into a reviewable business document. In a new Copilot Chat, paste A, then ask for the draft below. If Copilot asks about print versus screen, choose the format you want to practice. This is a learner choice, not a claim about a company decision.</p><p><strong>Optional Word path:</strong> Open a new practice document, open its Copilot pane, paste the same source, and request the brief. If an editing mode is available, use it only in that practice document; otherwise copy the reviewed draft into Word. Use Heading styles, not just bold text.</p></div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Help me create a one-page internal quick-reference brief from the supplied learning notes.
+<strong>Context:</strong> I am Casey Reed preparing a review draft for Morgan Ellis. The readers are new beauty advisors and team leads. Ask any clarifying questions before responding.
+<strong>Source:</strong> Use only P1-P8 and the open decision in the pasted Shade discovery learning brief. Preserve the exact safe wording from P3. Flag missing product information rather than filling it in.
+<strong>Expectation:</strong> After clarifying the delivery format if needed, draft up to 300 words with a purpose, four numbered conversation steps, boundaries, and a review note. Label it Internal review draft. Include the December 9, 2026 review deadline, not a publication promise.</pre></div></div></details><details class="step" id="d03-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Convert a checked brief into a concise slide story.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>Create a four-slide outline from the brief and source: purpose, conversation steps, boundaries, and review next step. Give each slide a message-led title, up to three short bullets, and one speaker note with source IDs. Do not add an agenda, unsupported product claim, photo, testimonial, or performance statistic.</pre></div><div class="pnote"><span>What this prompt does</span>Catch unsupported wording before formatting makes it look final.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>Audit the brief and slide outline against P1-P8. Make a table of Statement, Source ID, and Supported / Needs revision. Check the exact quote, the health boundary, the review date, and the fact that distribution is not approved. Revise any unsupported statement.</pre></div></div></details><details class="step" id="d03-check"><summary><span>D. What to check</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="see"><p>The four conversation steps remain in the supplied order. P3 is quoted exactly. Morgan reviews wording; Casey drafts. December 9 is a review deadline, not a release date. No efficacy, ingredient, price, sales, or testimonial claim appears. The output is useful to a new advisor without implying medical advice.</p><p>Review Word headings and page breaks. For slides, check reading order, font sizes, contrast, speaker notes, and alt text. A polished layout is not evidence that the underlying content is approved.</p></div></div></details><details class="hint tip" id="d03-tip"><summary><span>E. Tip: Create once, verify at each format change</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p><strong>Optional PowerPoint path:</strong> Open a new practice presentation, then its Copilot pane. Paste the source and your checked four-slide outline and ask it to create those slides. Use an organization-approved template or Brand Kit only if supplied and permitted; do not create or publish a Brand Kit for this exercise. If presentation creation is unavailable, build the slides manually from the outline.</p><p>The newer documented entry point is the Copilot icon near the lower-right corner; older app versions may show a ribbon entry. Your interface can differ by rollout. <a href="https://support.microsoft.com/en-us/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint" target="_blank" rel="noopener">Current PowerPoint instructions</a>.</p></div></details><details class="hint fact" id="d03-fact"><summary><span>F. Did you know? Word styles help presentation structure</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Microsoft recommends using Word Styles to organize a source document so Copilot can better understand its structure when creating slides. It also recommends starting with your organization's template when one is available. <a href="https://support.microsoft.com/en-us/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint" target="_blank" rel="noopener">Microsoft presentation guidance</a>.</p></div></details><details class="step recommendation" id="d03-recommendation"><summary><span><span class="rec-label">G. Recommended custom instruction</span><strong>Keep review status visible</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional: save only this general working preference if personalization is allowed. Keep project-specific approvers and dates in the current source, not memory.</p><div class="savebox"><button aria-label="Copy recommended custom instruction" class="copy" type="button">Copy</button><pre>When helping me prepare business content, preserve the source&#x27;s review status, distinguish a review deadline from a publication date, and flag unsupported claims before improving the layout.</pre></div></div></details><div class="section-nav"><a href="#d02">Previous: Clear communications</a><a href="#d04">Next: Excel analysis</a></div></div>
+</details>
+<details class="section demo" id="d04">
+<summary><span class="dnum">Demo 04</span><h2 class="dhead">Inspect the numbers before the narrative<span>Check completion rates, boundaries, and totals in Excel.</span></h2><span class="pill">Copilot Chat / Excel</span></summary>
+<div class="dbody"><details class="step" id="d04-source"><summary><span>A. Paste the practice source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Paste this first - practice source</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="ELC_practice_sources/04_learning_data.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy practice data" class="copy" type="button">Copy</button></div><pre>Practice source: Advisor learning completion
+My role: Avery Lane, learning operations analyst.
+Snapshot: November 30, 2026.
+Purpose: Identify module rows that need a follow-up, not rank employee performance.
+Unit: Module enrollments. The same person may be enrolled in more than one module; totals are not unique people.
+Rule: Completion rate = Completed / Enrolled. A row is Below target only when its rate is strictly below 80%. Exactly 80% meets target.
+Zero rule: If Enrolled is 0, rate and status are Not applicable; do not divide by zero.
+Missing information: Reasons for noncompletion, employee identities, earlier snapshots, and business outcomes.
+Data starts below. Tab-separated columns:
+Team	Module	Enrolled	Completed
+Harbor	Shade	20	16
+Harbor	Care	10	6
+Cedar	Shade	15	12
+Cedar	Care	15	9
+Vale	Shade	0	0
+Vale	Care	20	18
+Data ends above.
+Do not change the supplied Enrolled or Completed values. Report rates to one decimal place and overall rate as total Completed divided by total Enrolled.
+After you receive this source, reply only: &quot;Got it. I&#x27;ll use this as the source.&quot;</pre></div></div></details><details class="step" id="d04-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span><p>Use this for learning, operations, or any role checking a small table before reporting it. Start with a new Copilot Chat and paste A. This works without a preexisting workbook.</p><p><strong>Excel path:</strong> In a new practice workbook, paste only the tab-separated header and six rows into A1. Check that the four columns are separate, then format A1:D7 as a table named <strong>Learning</strong>. Open Copilot, choose <strong>Chat only</strong> if offered, paste the full source from A into the pane, and use the prompt below. If you have only an editing experience and do not want changes, use standalone Chat instead. The TXT file includes context and is not a ready-made workbook.</p></div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Help me inspect the six learning rows and identify where a follow-up is needed.
+<strong>Context:</strong> I am Avery Lane preparing an internal learning update. These counts are module enrollments, not unique people. This request is for analysis only, not edits to a workbook.
+<strong>Source:</strong> Use only the pasted Advisor learning completion source. Apply its exact threshold and zero rule. Do not infer causes, trends, employee performance, or business impact.
+<strong>Expectation:</strong> Return all six rows with completion rate and status, a list of rows strictly below 80%, total enrollments, total completions, and the weighted overall completion rate. Show arithmetic and one decimal place for rates. Do not overwrite any input value.</pre></div></div></details><details class="step" id="d04-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Make the calculation reproducible in Excel.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>Give me Excel table formulas for Completion rate and Status, using the Learning table columns Enrolled and Completed. Return Not applicable when Enrolled is zero. Test the formulas on 16/20, 6/10, and 0/0. Keep formulas as chat text; do not edit the workbook.</pre></div><div class="pnote"><span>What this prompt does</span>Turn the checked analysis into a responsible summary.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>Write three bullets for the learning team: the overall result, the two rows needing follow-up, and one question about missing context. Cite the rows and explain why averaging the displayed row percentages or counting totals as unique people would be misleading.</pre></div></div></details><details class="step" id="d04-check"><summary><span>D. What to check</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="see"><p><strong>Expected rates:</strong> Harbor Shade 80.0%; Harbor Care 60.0%; Cedar Shade 80.0%; Cedar Care 60.0%; Vale Shade Not applicable; Vale Care 90.0%. Only Harbor Care and Cedar Care are below target. <strong>Totals:</strong> 80 enrollments and 61 completions; 61 / 80 = 76.25%, displayed as 76.3%. This is not a unique-person count or evidence of improved business results.</p><p><strong>Formula checks:</strong> <code>=IF([@Enrolled]=0,"Not applicable",[@Completed]/[@Enrolled])</code> and <code>=IF([@Enrolled]=0,"Not applicable",IF([@Completed]/[@Enrolled]&lt;80%,"Below target","Meets target"))</code>. Format numeric completion rates as percentages with one decimal place. Other formulas are valid if they handle the same rules correctly.</p></div></div></details><details class="hint tip" id="d04-tip"><summary><span>E. Tip: Test the boundary and the denominator</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Test exactly 80%, a lower rate, and a zero denominator before trusting a formula. Then check the total with SUM. Use the original unrounded ratios for comparisons.</p><p><strong>Optional extension:</strong> Enter the checked formulas yourself in new table columns, or explicitly ask Copilot to add those columns in your practice workbook. Inspect changes immediately. A bar chart should label the unit and treat Not applicable as missing, not 0%.</p></div></details><details class="hint fact" id="d04-fact"><summary><span>F. Did you know? Excel chat and edit are different</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Microsoft's current Excel guidance distinguishes <strong>Chat only</strong> (analysis without workbook changes), <strong>Plan</strong>, and <strong>Allow editing</strong>. Editing can change the workbook directly, and supported modes vary by platform. Inspect the active mode rather than assuming every response is only a draft. <a href="https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel" target="_blank" rel="noopener">Excel modes and availability</a>.</p></div></details><details class="step recommendation" id="d04-recommendation"><summary><span><span class="rec-label">G. Recommended custom instruction</span><strong>Show the calculation</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional: this is a reusable analysis preference, not permission to change a workbook. Save it only if allowed, or paste it into the current chat.</p><div class="savebox"><button aria-label="Copy recommended custom instruction" class="copy" type="button">Copy</button><pre>When analyzing tables for me, state the unit, show the calculation and denominator, test threshold boundaries and zero values, and separate observations from explanations that need more evidence.</pre></div></div></details><div class="section-nav"><a href="#d03">Previous: Word and PowerPoint content</a><a href="#d05">Next: Ready-to-use agents</a></div></div>
+</details>
+<details class="section demo" id="d05">
+<summary><span class="dnum">Demo 05</span><h2 class="dhead">Choose a ready-to-use agent thoughtfully<span>Try Researcher with a bounded source packet and inspect its evidence.</span></h2><span class="pill">Researcher, if available</span></summary>
+<div class="dbody"><details class="step" id="d05-source"><summary><span>A. Paste the practice source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Paste this first - practice source</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="ELC_practice_sources/05_agent_options.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy practice data" class="copy" type="button">Copy</button></div><pre>Practice source: Learning-format decision packet
+My role: Reese Park, learning program partner.
+Decision: Recommend one primary format for 32 beauty advisors to receive a preference-conversation refresher by December 11, 2026.
+Criteria: Available by December 11; capacity at least 32; approved for internal distribution. A way to handle questions is desirable, not a hard requirement.
+R1 | Desk card
+Available December 8, 2026. Capacity: 60 copies. Content review: approved for internal distribution. Format: one-page printable guide. Learners can read independently. Questions can be collected by a team lead, but there is no live question channel included.
+R2 | Coach clinic
+Available December 12, 2026. Capacity: 24 attendees. Content review: approved for internal distribution. Format: live discussion with a coach and questions. No earlier date or extra seats have been confirmed.
+R3 | Peer practice lab
+Available December 10, 2026. Capacity: 32 attendees. Content review: pending. Format: partner discussion with a question log. No reviewer commitment or approval date is provided.
+R4 | Decision boundary
+Choose only from R1-R3. Do not assume extra seats, earlier dates, approval, budget, learning outcomes, or product claims. A recommendation is not authorization to distribute.
+R5 | Next step
+Reese prepares the comparison. Program owner Taylor Brook decides whether to distribute. No decision from Taylor is included.
+After you receive this source, reply only: &quot;Got it. I&#x27;ll use this as the source.&quot;</pre></div></div></details><details class="step" id="d05-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span><p>In Microsoft 365 Copilot, look under <strong>Agents</strong> for <strong>Researcher</strong>. If it is available and permitted, open it and paste A, then this prompt. Researcher is designed for deeper, multi-source work; this compact packet lets you practice evidence checking without needing shared files or live web search.</p><p><strong>If unavailable:</strong> run the exact same source and prompt in Copilot Chat. Do not install an unapproved replacement. Researcher, Analyst, and other ready-to-use agents may be blocked or unavailable; a paid license does not guarantee every agent is enabled. <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-agent-install" target="_blank" rel="noopener">Agent governance</a>.</p></div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Help me compare the three learning formats and recommend a primary option that meets the stated requirements.
+<strong>Context:</strong> I am Reese Park preparing a decision brief for Taylor Brook, not authorizing distribution. We need to reach 32 advisors by December 11, 2026.
+<strong>Source:</strong> Use only the pasted Learning-format decision packet, R1-R5. Do not search the web or other work content for this exercise. If this agent cannot honor that scope, tell me before proceeding.
+<strong>Expectation:</strong> Return a comparison table with date, capacity, review status, questions support, and Meets / Does not meet / Not yet confirmed for each hard requirement. Cite R IDs. Recommend a primary option, explain the tradeoff, and give Taylor one decision question. Do not invent evidence or take action.</pre></div></div></details><details class="step" id="d05-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Pressure-test the option that almost fits.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>Challenge the recommendation using only R1-R5. Explain what would need to be confirmed before the peer practice lab could qualify. Keep unconfirmed assumptions separate from facts; do not treat pending review as approval.</pre></div><div class="pnote"><span>What this prompt does</span>Make the handoff short enough to use.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>Draft a decision note of no more than 100 words to Taylor, with my recommendation, the most important tradeoff, source IDs, and a request for a decision. State that distribution has not been authorized. Do not send it.</pre></div></div></details><details class="step" id="d05-check"><summary><span>D. What to check</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="see"><p>R1 meets the hard requirements: December 8, 60 copies, and approved content. It lacks an included live question channel. R2 misses both date and capacity. R3 meets date and capacity but approval is unconfirmed; its capacity is exactly sufficient, not too small. Taylor has not authorized distribution. Citations should refer to this packet, not invented documents or unrequested web results.</p></div></div></details><details class="hint tip" id="d05-tip"><summary><span>E. Tip: Pick the tool for the task, not the novelty</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p><strong>Copilot Chat:</strong> a quick summary or rewrite. <strong>Researcher:</strong> a deeper comparison or source-backed report. <strong>Analyst:</strong> a data-focused task, when available. For optional practice, reuse the exact source and prompt from <a href="#d04-start">Demo 04</a> in Analyst and compare the results with the arithmetic checks.</p><p>Word, Excel, and PowerPoint agents may also appear in supported environments. Use only approved available agents and review what each one can read or change. No agent installation, connector setup, or purchase is required here. <a href="https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot" target="_blank" rel="noopener">Current service availability matrix</a>.</p></div></details><details class="hint fact" id="d05-fact"><summary><span>F. Did you know? Preinstalled does not mean always accessible</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Microsoft documents Researcher and Analyst as Microsoft-installed agents for licensed users, while administrators can block agents or restrict extensibility. Researcher can draw on work and web sources, so define the intended scope explicitly. <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-agent-install" target="_blank" rel="noopener">Installation and governance</a> and <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/researcher-agent" target="_blank" rel="noopener">Researcher overview</a>.</p></div></details><details class="step recommendation" id="d05-recommendation"><summary><span><span class="rec-label">G. Recommended custom instruction</span><strong>Keep recommendations separate from authorization</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional: use this general preference if allowed. Do not save the packet, identities, or operational constraints. Restate task-specific source limits in each new request.</p><div class="savebox"><button aria-label="Copy recommended custom instruction" class="copy" type="button">Copy</button><pre>When comparing options for me, test each hard requirement explicitly, cite the source, distinguish unknown from no, and separate a recommendation from an authorized action.</pre></div></div></details><div class="section-nav"><a href="#d04">Previous: Excel analysis</a><a href="#prompting">Next: Prompting and safety</a></div></div>
+</details>
+<details class="section instr" id="prompting"><summary><span aria-hidden="true" class="ichev">▸</span><h2 class="ihead">Prompting and safety<span>Clear instructions; evidence before action.</span></h2><span class="ipill">Core habits</span></summary><div class="ibody">
+<details class="step" id="gcse"><summary><span>Build a GCSE prompt</span><span class="chev" aria-hidden="true">▼</span></summary><div class="step-body">
+<div class="gcse"><div class="orb">G</div><div><h3>Goal</h3><p class="q">What do I need to accomplish?</p><p class="ex">Help me turn the discussion into a decision brief.</p></div></div>
+<div class="gcse"><div class="orb">C</div><div><h3>Context</h3><p class="q">Who am I, who is the reader, and what decision matters?</p><p class="ex">I am the coordinator preparing an internal review draft.</p></div></div>
+<div class="gcse"><div class="orb">S</div><div><h3>Source</h3><p class="q">Which evidence should Copilot use, and what should it exclude?</p><p class="ex">Use only the supplied packet; cite its message IDs.</p></div></div>
+<div class="gcse"><div class="orb">E</div><div><h3>Expectation</h3><p class="q">What format, length, checks, and action boundary do I want?</p><p class="ex">Return a table, flag unknowns, and do not send anything.</p></div></div>
+<p>Paste a practice source first, wait for the acknowledgment, and then use its starting prompt. Start a new chat for each exercise so unrelated sources do not blend together. The persona belongs to the practice task, not your saved profile.</p></div></details>
+<details class="step" id="safe-use"><summary><span>Evidence before action</span><span class="chev" aria-hidden="true">▼</span></summary><div class="step-body">
+<p>Use your approved work account. Follow your organization's information-handling, access, retention, and approval policies. Do not paste customer personal information, employee records, confidential plans, credentials, or unreleased product information into this practice.</p>
+<p>Check source permissions, dates, quotes, units, formulas, and whether a proposal became a decision. Never infer a product-performance, medical, safety, sustainability, or sales claim from a polished draft. Human review remains necessary.</p>
+<p>Chat text does not itself approve or execute a business action. In-app editing and action-enabled agents can change files or take actions: inspect their mode and permissions, use a practice copy, and review changes. Do not send, publish, approve, purchase, or distribute as part of these exercises.</p>
+<p>All five exercises contain their full source. Open TXT is a reference copy, not an upload action or a way to unlock a feature. If you later attach a file, check that it is the intended approved file and that Copilot can access it.</p>
+<p><a href="https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot" target="_blank" rel="noopener">Microsoft 365 Copilot service description</a> and <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-agent-install" target="_blank" rel="noopener">Agent governance</a> describe availability, not your organization's individual approval.</p></div></details>
+<div class="section-nav"><a href="#d05">Previous: Ready-to-use agents</a><a href="#memory">Next: Memory and custom instructions</a></div></div></details>
+<details class="section instr" id="memory"><summary><span aria-hidden="true" class="ichev">▸</span><h2 class="ihead">Memory and custom instructions<span>Optional, safe personalization.</span></h2><span class="ipill">Optional</span></summary><div class="ibody">
+<details class="step" id="personalization-options"><summary><span>Choose what should carry forward</span><span class="chev" aria-hidden="true">▼</span></summary><div class="step-body">
+<p><strong>Memory:</strong> a stable personal preference, such as concise American English. <strong>Custom instructions:</strong> a recurring way of working, such as showing source evidence and separating unknowns. <strong>Current chat:</strong> the particular audience, dates, constraints, and practice persona.</p>
+<p>Personalization is optional and depends on your plan, organization settings, and rollout. If available, open <strong>Settings and more &gt; Chat settings &gt; Personalization</strong>. Review saved-memory controls or select <strong>Custom instructions &gt; Edit instructions</strong>, then save only if you choose to. Interface labels may differ as Copilot Home rolls out.</p>
+<p>Microsoft's current guidance says saved memories can be created automatically when enabled. Review the settings before practice if you do not want task details retained. Where available, a temporary chat avoids using or updating personalization, but it does not override organizational retention policies. If personalization is unavailable, put the preference directly in your current prompt.</p>
+<p>Never save practice names, customer or employee information, confidential material, credentials, account details, or one-time operational facts. This guide's recommendation cards are suggestions, not instructions to save automatically.</p>
+<p><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/personalize-what-microsoft-365-copilot-remembers" target="_blank" rel="noopener">Personalization and temporary chats</a> · <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/customize-how-microsoft-365-copilot-responds-to-you." target="_blank" rel="noopener">Custom instruction controls</a></p></div></details>
+<details class="step recommendation" id="memory-example"><summary><span><span class="rec-label">Optional recommended memory</span><strong>Readable answers</strong></span><span class="chev" aria-hidden="true">▼</span></summary><div class="step-body"><p>Save only if this is genuinely your preference and your organization permits it; otherwise use it in the current chat.</p><div class="savebox"><button class="copy" type="button" aria-label="Copy optional preference">Copy</button><pre>I prefer plain language, American English, descriptive headings, and concise answers that keep important caveats visible.</pre></div></div></details>
+<div class="section-nav"><a href="#prompting">Previous: Prompting and safety</a><a href="#tips">Next: Copilot tips &amp; tricks</a></div></div></details>
+<details class="section instr" id="tips"><summary><span aria-hidden="true" class="ichev">▸</span><h2 class="ihead">Copilot tips &amp; tricks<span>Useful habits and exercise shortcuts.</span></h2><span class="ipill">Quick reference</span></summary><div class="ibody">
+<p><a href="#tip-clarify">Clarifying questions</a> · <a href="#tip-scope">Source scope</a> · <a href="#tip-format">Format reuse</a> · <a href="#tip-math">Numerical checks</a> · <a href="#tip-agent">Agent choice</a></p>
+<details class="hint tip-feature" id="tip-clarify"><summary><span>Give Copilot permission to pause</span><span class="chev" aria-hidden="true">▼</span></summary><div class="hint-body"><p>Use <strong>Ask any clarifying questions before responding.</strong> when the audience, source, scope, format, date, or decision is unclear. It gives Copilot permission to surface ambiguity rather than silently fill gaps. This can reduce assumptions and rework, but does not replace source verification or human review.</p><p>Try the open print-versus-screen decision in <a href="#d03-start">Demo 03</a>. Answer only the missing question, then let Copilot continue.</p></div></details>
+<details class="hint tip-feature" id="tip-scope"><summary><span>Bound the source, then ask for evidence</span><span class="chev" aria-hidden="true">▼</span></summary><div class="hint-body"><p>Say which packet to use and what not to search. Ask for the exact supporting sentence when a decision matters. If a citation does not support the sentence, revise the sentence rather than accepting the citation.</p><p><a href="#d01-followups">Find the release decision</a> · <a href="#d02-check">Remove unsupported claims</a></p></div></details>
+<details class="hint tip-feature" id="tip-format"><summary><span>Change the format, not the facts</span><span class="chev" aria-hidden="true">▼</span></summary><div class="hint-body"><p>After checking an email, ask for a Teams post. After checking a brief, ask for a slide outline. Recheck dates, constraints, and approval status after each transformation. Keep alternatives in the same thread while they use the same source.</p><p><a href="#d02-followups">Communication versions</a> · <a href="#d03-followups">Brief-to-slides handoff</a></p></div></details>
+<details class="hint tip-feature" id="tip-math"><summary><span>Make numbers easy to challenge</span><span class="chev" aria-hidden="true">▼</span></summary><div class="hint-body"><p>Ask for numerator, denominator, unit, threshold, and the treatment of zero or missing values. Compute a simple total yourself. A chart or fluent explanation can still be wrong.</p><p><a href="#d04-check">Check the learning completion arithmetic</a></p></div></details>
+<details class="hint tip-feature" id="tip-agent"><summary><span>Use the lightest approved tool that fits</span><span class="chev" aria-hidden="true">▼</span></summary><div class="hint-body"><p>Choose Chat for quick drafting, Researcher for deeper source synthesis, or an available data-focused agent for analysis. Check the available tool's scope, permissions, and output before adopting it. A more complex agent is not automatically more accurate.</p><p><a href="#d05">Try a bounded Researcher task</a> · <a href="#memory">Keep personalization safe</a></p></div></details>
+<div class="section-nav"><a href="#memory">Previous: Memory and custom instructions</a><a href="#wrap-up">Next: Wrap-up and sources</a></div></div></details>
+<details class="section instr" id="wrap-up"><summary><span aria-hidden="true" class="ichev">▸</span><h2 class="ihead">Wrap-up and sources<span>Choose one technique and verify the evidence.</span></h2><span class="ipill">Finish</span></summary><div class="ibody">
+<details class="step" id="next-task"><summary><span>Apply one technique</span><span class="chev" aria-hidden="true">▼</span></summary><div class="step-body"><p>Choose one approved everyday task: catch up on a conversation, improve an internal message, prepare a review draft, or check a table. Write a GCSE prompt, bound the evidence, and compare the result with your source before using it. Keep the part that helped and revise the part that needed correction.</p><p>Your success check: Can you explain which source supports the answer, what remains unknown, and who makes the final decision?</p></div></details>
+<details class="step" id="official-sources"><summary><span>Official product references</span><span class="chev" aria-hidden="true">▼</span></summary><div class="step-body"><ul>
+<li><a href="https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-copilot" target="_blank" rel="noopener">Microsoft 365 Copilot license and availability matrix</a></li>
+<li><a href="https://support.microsoft.com/en-us/outlook/copilot-pages/summarize-an-email-thread-with-copilot-in-outlook" target="_blank" rel="noopener">Summarize an Outlook conversation</a> · <a href="https://support.microsoft.com/en-us/teams/copilot/how-to-use-microsoft-365-copilot-in-teams-chats-and-channels" target="_blank" rel="noopener">Use Copilot in Teams chats and channels</a></li>
+<li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/how-copilot-chat-works-in-microsoft-365-apps" target="_blank" rel="noopener">Copilot Chat across Microsoft 365 apps</a> · <a href="https://support.microsoft.com/en-us/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint" target="_blank" rel="noopener">Create a PowerPoint presentation</a></li>
+<li><a href="https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel" target="_blank" rel="noopener">Copilot in Excel: modes, editing, and platforms</a></li>
+<li><a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/researcher-agent" target="_blank" rel="noopener">Researcher overview</a> · <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-agent-install" target="_blank" rel="noopener">Agent installation and governance</a></li>
+<li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/personalize-what-microsoft-365-copilot-remembers" target="_blank" rel="noopener">Memory and personalization</a> · <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/customize-how-microsoft-365-copilot-responds-to-you." target="_blank" rel="noopener">Custom instructions</a></li>
+</ul><p>These are public Microsoft references, not a statement of your organization's enabled features or policies. Use your tenant's approved guidance when it differs.</p></div></details>
+<div class="section-nav"><a href="#tips">Previous: Copilot tips &amp; tricks</a><a href="#about-guide">Next: About this guide</a></div></div></details>
+<details class="section instr" id="about-guide"><summary><span aria-hidden="true" class="ichev">▸</span><h2 class="ihead">About this student guide<span>Responsible use and sources.</span></h2><span class="ipill">Student guide</span></summary><div class="ibody">
+<p>Prepared December 1, 2026, for ELC (The Estée Lauder Companies), for a mixed-role audience using the Microsoft 365 Copilot paid add-on. Use this student guide to follow along during the demos and revisit the practice sources, copy-ready prompts, and checks. The ELC name identifies the intended audience; it does not imply endorsement of a Copilot behavior, recommendation, or output.</p>
+<p>Practice packets are learning exercises, not a statement of ELC operating plans, policies, approvals, or product claims. Use only the supplied packet when a prompt requests it. No example overrides your organization's requirements.</p>
+<p>Brand reference: <a href="https://www.elcompanies.com/en/" target="_blank" rel="noopener">The Estée Lauder Companies official website</a>. The reading shell uses its publicly visible deep navy and white; seasonal accents are reading preferences, not corporate policy.</p>
+<p>This guide and its companion source files are published at an unlisted public address in a public repository. They are <strong>not private</strong>. Noindex requests reduce discovery but do not guarantee exclusion from search, particularly for plain-text source files. Do not add sensitive content.</p>
+<div class="section-nav"><a href="#wrap-up">Previous: Wrap-up and sources</a></div></div></details>
+</main></div>
+<div aria-hidden="true" class="season-effects" id="season-effects"></div><div aria-atomic="true" aria-live="polite" class="toast" hidden="" id="guide-status" role="status"></div><script>(() => {
+  'use strict';
+  const root = document.documentElement;
+  const theme = document.getElementById('themebtn');
+  const toast = document.getElementById('guide-status');
+  const topbar = document.querySelector('.topbar');
+  const sections = Array.from(document.querySelectorAll('main > details.section'));
+  const links = Array.from(document.querySelectorAll('nav.toc a'));
+  links.forEach((link, index) => {
+    if (!link.dataset.short) link.dataset.short = String(index + 1).padStart(2, '0');
+  });
+  const searchInput = document.getElementById('guide-search');
+  const searchResults = document.getElementById('search-results');
+  const searchable = Array.from(document.querySelectorAll('details.section, details.step, details.hint'))
+    .filter(node => node.id);
+  function updateSearch() {
+    const query = searchInput.value.trim().toLowerCase();
+    searchable.forEach(node => node.classList.remove('search-match'));
+    searchResults.replaceChildren();
+    if (!query) {
+      searchResults.classList.remove('has-results');
+      return;
+    }
+    const matches = searchable.filter(node => node.textContent.toLowerCase().includes(query)).slice(0, 10);
+    if (!matches.length) {
+      const empty = document.createElement('li');
+      empty.className = 'search-empty';
+      empty.textContent = 'No matching prompts or topics.';
+      searchResults.append(empty);
+      searchResults.classList.add('has-results');
+      return;
+    }
+    matches.forEach(node => {
+      const item = document.createElement('li');
+      const result = document.createElement('a');
+      result.href = '#' + node.id;
+      result.textContent = node.querySelector(':scope > summary')?.textContent.trim() || node.id;
+      item.append(result);
+      searchResults.append(item);
+    });
+    searchResults.classList.add('has-results');
+  }
+  searchInput.addEventListener('input', updateSearch);
+  searchResults.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) searchInput.value = '';
+  });
+  const themeKey = 'elc-the-est-e-lauder-companies-de2e2e6f88-copilot-student-theme';
+  const seasonKey = 'elc-the-est-e-lauder-companies-de2e2e6f88-copilot-student-season';
+  const animationsKey = 'elc-the-est-e-lauder-companies-de2e2e6f88-copilot-student-animations';
+  const navigationKey = 'elc-the-est-e-lauder-companies-de2e2e6f88-copilot-student-navigation';
+  let toastTimer;
+
+  function announce(message) {
+    toast.textContent = message;
+    toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { toast.hidden = true; }, 5000);
+  }
+
+  function updateTheme() {
+    const dark = root.dataset.theme === 'dark';
+    theme.textContent = dark ? 'Mode: Dark' : 'Mode: Light';
+    theme.setAttribute('aria-pressed', String(dark));
+    theme.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  }
+  updateTheme();
+  if (window.guideThemeStorageUnavailable) {
+    announce('Appearance preferences cannot be loaded or saved in this browser.');
+  }
+  theme.addEventListener('click', () => {
+    const dark = root.dataset.theme !== 'dark';
+    if (dark) root.dataset.theme = 'dark';
+    else delete root.dataset.theme;
+    updateTheme();
+    try {
+      localStorage.setItem(themeKey, dark ? 'dark' : 'light');
+    } catch (error) {
+      console.warn('Theme preference could not be saved:', error);
+      announce('Theme changed, but this browser cannot save the preference.');
+    }
+  });
+
+
+  const season = document.getElementById('seasonbtn');
+  const seasonEffects = document.getElementById('season-effects');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const animations = document.getElementById('animationbtn');
+  const seasons = ['autumn', 'winter', 'spring', 'summer'];
+  const seasonIcons = {
+    autumn: ['🍂', '🍁'],
+    winter: ['❄', '❅'],
+    spring: ['🌸', '🌼']
+  };
+  let seasonEffectTimer;
+  const seasonLabels = {
+    autumn: 'Autumn · Warm paper and harvest tones',
+    winter: 'Winter · Cool blues and crisp neutrals',
+    spring: 'Spring · Fresh greens and soft new-growth tones',
+    summer: 'Summer · Sunny golds and clear coastal blues'
+  };
+  function updateSeason() {
+    const current = seasons.includes(root.dataset.season) ? root.dataset.season : 'autumn';
+    const next = seasons[(seasons.indexOf(current) + 1) % seasons.length];
+    season.textContent = 'Season: ' + current[0].toUpperCase() + current.slice(1);
+    season.setAttribute('aria-label', 'Seasonal theme: ' + current[0].toUpperCase() + current.slice(1) +
+      '. Activate to switch to ' + next[0].toUpperCase() + next.slice(1) + '.');
+    document.getElementById('season-label').textContent = seasonLabels[current];
+  }
+  function clearSeasonEffect() {
+    clearTimeout(seasonEffectTimer);
+    seasonEffects.replaceChildren();
+    delete seasonEffects.dataset.season;
+  }
+  function updateAnimations() {
+    const enabled = root.dataset.animationPreference !== 'off' && !reducedMotion.matches;
+    root.dataset.animations = enabled ? 'on' : 'off';
+    animations.textContent = enabled ? 'Animations: On' : 'Animations: Off';
+    animations.setAttribute('aria-pressed', String(enabled));
+    animations.disabled = reducedMotion.matches;
+    const label = reducedMotion.matches
+      ? 'Animations are off because your system requests reduced motion.'
+      : enabled ? 'Turn animations off' : 'Turn animations on';
+    animations.setAttribute('aria-label', label);
+    animations.title = label;
+    if (!enabled) clearSeasonEffect();
+  }
+  updateAnimations();
+  reducedMotion.addEventListener('change', updateAnimations);
+  animations.addEventListener('click', () => {
+    root.dataset.animationPreference = root.dataset.animationPreference === 'off' ? 'on' : 'off';
+    updateAnimations();
+    try {
+      localStorage.setItem(animationsKey, root.dataset.animationPreference);
+    } catch (error) {
+      console.warn('Animation preference could not be saved:', error);
+      announce('Animations changed, but this browser cannot save the preference.');
+    }
+  });
+  function playSeasonEffect(current) {
+    clearSeasonEffect();
+    if (root.dataset.animations === 'off' || reducedMotion.matches) return;
+    seasonEffects.dataset.season = current;
+    if (current === 'summer') {
+      const sun = document.createElement('span');
+      sun.className = 'season-sun';
+      seasonEffects.append(sun);
+    } else {
+      for (let i = 0; i < 14; i++) {
+        const particle = document.createElement('span');
+        particle.className = 'season-particle';
+        particle.textContent = seasonIcons[current][i % seasonIcons[current].length];
+        particle.style.setProperty('--x', (4 + (i * 17) % 92) + '%');
+        particle.style.setProperty('--size', (14 + (i % 4) * 4) + 'px');
+        particle.style.setProperty('--drift', ((i % 2 ? 1 : -1) * (25 + (i * 13) % 65)) + 'px');
+        particle.style.setProperty('--turn', (i % 2 ? 240 : -240) + 'deg');
+        particle.style.setProperty('--fall-duration', (3.1 + (i % 5) * .25) + 's');
+        particle.style.setProperty('--fall-delay', ((i % 4) * .15) + 's');
+        seasonEffects.append(particle);
+      }
+    }
+    seasonEffectTimer = setTimeout(clearSeasonEffect, 5200);
+  }
+  updateSeason();
+  season.addEventListener('click', () => {
+    const current = seasons.includes(root.dataset.season) ? root.dataset.season : 'autumn';
+    root.dataset.season = seasons[(seasons.indexOf(current) + 1) % seasons.length];
+    updateSeason();
+    playSeasonEffect(root.dataset.season);
+    try {
+      localStorage.setItem(seasonKey, root.dataset.season);
+    } catch (error) {
+      console.warn('Season preference could not be saved:', error);
+      announce('Season changed, but this browser cannot save the preference.');
+    }
+  });
+
+  const navigation = document.getElementById('navbtn');
+  const navigationStates = ['full', 'compact', 'hidden'];
+  function updateNavigation() {
+    const current = navigationStates.includes(root.dataset.navigation) ? root.dataset.navigation : 'full';
+    const next = navigationStates[(navigationStates.indexOf(current) + 1) % navigationStates.length];
+    const labels = { full: 'Full', compact: 'Compact', hidden: 'Hidden' };
+    const actions = {
+      full: 'Show compact navigation',
+      compact: 'Hide navigation',
+      hidden: 'Expand navigation'
+    };
+    navigation.textContent = 'Navigation: ' + labels[current];
+    navigation.setAttribute('aria-label', actions[current]);
+    navigation.setAttribute('title', actions[current]);
+    navigation.setAttribute('aria-pressed', String(current !== 'full'));
+    navigation.dataset.nextNavigation = next;
+  }
+  updateNavigation();
+  navigation.addEventListener('click', () => {
+    root.dataset.navigation = navigation.dataset.nextNavigation || 'full';
+    updateNavigation();
+    try {
+      localStorage.setItem(navigationKey, root.dataset.navigation);
+    } catch (error) {
+      console.warn('Navigation preference could not be saved:', error);
+      announce('Navigation changed, but this browser cannot save the preference.');
+    }
+  });
+
+  function updateHeaderHeight() {
+    root.style.setProperty('--cp-header-height', topbar.offsetHeight + 'px');
+  }
+  new ResizeObserver(updateHeaderHeight).observe(topbar);
+  updateHeaderHeight();
+
+  const panels = Array.from(document.querySelectorAll('details'));
+  document.getElementById('expandall').addEventListener('click', () => {
+    panels.forEach(panel => { panel.open = true; });
+    announce('All sections and steps expanded.');
+  });
+  document.getElementById('collapseall').addEventListener('click', () => {
+    panels.forEach(panel => { panel.open = false; });
+    announce('All sections and steps collapsed.');
+  });
+
+  function setActive(id) {
+    const target = document.getElementById(id);
+    const section = target && target.closest('details.section');
+    const sectionId = section ? section.id : id;
+    links.forEach(link => {
+      const active = link.getAttribute('href') === '#' + sectionId;
+      link.classList.toggle('active', active);
+      if (active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+
+  function navigate(id, updateHistory, moveFocus) {
+    const target = document.getElementById(id);
+    if (!target) return false;
+    let node = target;
+    while (node && node !== document.body) {
+      if (node.tagName === 'DETAILS') node.open = true;
+      node = node.parentElement;
+    }
+    if (updateHistory) {
+      try {
+        history.replaceState(null, '', '#' + encodeURIComponent(id));
+      } catch (error) {
+        console.warn('Could not update the section link:', error);
+        announce('The section opened, but its link could not be saved.');
+      }
+    }
+    target.scrollIntoView({ block: 'start' });
+    setActive(id);
+    if (moveFocus) {
+      const focusTarget = target.matches('details') ? target.querySelector(':scope > summary') : target;
+      if (focusTarget && typeof focusTarget.focus === 'function') focusTarget.focus({ preventScroll: true });
+    }
+    return true;
+  }
+
+  function hashId() {
+    if (!location.hash || location.hash === '#') return '';
+    try {
+      return decodeURIComponent(location.hash.slice(1));
+    } catch (error) {
+      console.warn('Invalid section link:', error);
+      announce('This section link is not valid.');
+      return '';
+    }
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link) return;
+    let id;
+    try {
+      id = decodeURIComponent(link.getAttribute('href').slice(1));
+    } catch (error) {
+      console.warn('Invalid section link:', error);
+      announce('This section link is not valid.');
+      return;
+    }
+    if (id && document.getElementById(id)) {
+      event.preventDefault();
+      navigate(id, true, true);
+    }
+  });
+  const initialId = hashId();
+  if (initialId) requestAnimationFrame(() => { navigate(initialId, false, false); });
+  window.addEventListener('hashchange', () => {
+    const id = hashId();
+    if (id) navigate(id, false, false);
+  });
+
+  let scrollPending = false;
+  window.addEventListener('scroll', () => {
+    if (scrollPending) return;
+    scrollPending = true;
+    requestAnimationFrame(() => {
+      const stickyOffset = getComputedStyle(topbar).position === 'sticky' ? topbar.offsetHeight : 0;
+      let selected = null;
+      sections.forEach(section => {
+        if (section.getBoundingClientRect().top <= stickyOffset + 28) selected = section;
+      });
+      if (selected) setActive(selected.id);
+      scrollPending = false;
+    });
+  }, { passive: true });
+
+  function legacyCopy(value, button) {
+    const area = document.createElement('textarea');
+    area.value = value;
+    area.setAttribute('readonly', '');
+    area.setAttribute('aria-hidden', 'true');
+    area.style.position = 'fixed';
+    area.style.left = '-10000px';
+    document.body.appendChild(area);
+    area.select();
+    let copied = false;
+    try {
+      copied = document.execCommand('copy');
+    } catch (error) {
+      console.warn('Clipboard fallback failed:', error);
+    } finally {
+      area.remove();
+      button.focus({ preventScroll: true });
+    }
+    return copied;
+  }
+
+  document.querySelectorAll('.promptbox .copy, .savebox .copy').forEach(button => {
+    button.addEventListener('click', async () => {
+      const text = button.closest('.promptbox, .savebox').querySelector('pre').textContent;
+      let copied = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          copied = true;
+        } catch (error) {
+          console.warn('Clipboard API failed; trying the browser fallback:', error);
+        }
+      }
+      if (!copied) copied = legacyCopy(text, button);
+      if (!copied) {
+        button.textContent = 'Select text to copy';
+        announce('Copy was blocked. Select the text in the box and copy it manually.');
+      } else {
+        button.textContent = 'Copied';
+        button.classList.add('done');
+        announce('Copied to clipboard.');
+      }
+      setTimeout(() => {
+        button.textContent = 'Copy';
+        button.classList.remove('done');
+      }, 2200);
+    });
+  });
+
+  let printState = null;
+  window.addEventListener('beforeprint', () => {
+    if (!printState) printState = panels.map(panel => ({ panel, open: panel.open }));
+    panels.forEach(panel => { panel.open = true; });
+  });
+  window.addEventListener('afterprint', () => {
+    if (!printState) return;
+    printState.forEach(saved => { saved.panel.open = saved.open; });
+    printState = null;
+  });
+})();
+</script></body></html>

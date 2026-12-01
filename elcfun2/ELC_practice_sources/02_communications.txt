@@ -1,0 +1,14 @@
+Practice source: Learning-card update
+My role: Jules Arden, customer education partner.
+Recipient group: Internal retail learning partners. Do not add email addresses or outside recipients.
+Purpose: Explain a learning-card revision and request one consolidated response.
+F1: The revised shade-reference card has clearer section headings and larger text.
+F2: Reviewers can use the current card until the revised version is approved.
+F3: Review comments are due December 7, 2026.
+F4: Jules will combine comments and send the proposed revision to the content owner on December 8, 2026.
+F5: The final approval date is not confirmed.
+F6: Ask each learning partner to send one consolidated list of readability concerns and missing steps.
+Boundary: No product-performance, medical, safety, sustainability, or sales claims are supported by this source.
+Draft to improve, not an authoritative source of facts:
+Great news! Our perfect new shade card is guaranteed to solve every question and will be approved on December 8. Everyone should replace the old version now. Send me everything you think!
+After you receive this source, reply only: "Got it. I'll use this as the source."
