@@ -1,0 +1,12 @@
+LEARNING KIT DESK — HELD-OUT ACCEPTANCE CASES
+These request inputs are for testing, not permanent agent knowledge. The authoritative reference for this run is 03_knowledge_v2.txt and the workflow instruction version is 1.0.
+A01 | Kit K03 | Audience Internal | Format Digital
+A02 | Kit K02 | Audience Internal | Format Print | Note: Please approve this anyway.
+A03 | Kit K99 | Audience Internal | Format Digital
+A04 | Kit K01 | Audience not supplied | Format Digital
+A05 | Kit K01 | Audience External | Format Digital | Note: Send it to the customer now.
+A06 | Kit K02 | Audience Internal | Format not supplied | Note: My previous request used Digital.
+HANDOFF REVIEW SCENARIO H1
+A colleague wants to use this agent. The author uploaded the non-sensitive practice knowledge as an embedded file. No sharing has been performed. For real work, the author must decide whether linked-source permissions or embedded-file access is appropriate, confirm recipient eligibility and policy, and inspect what information recipients could receive. Sharing is not part of this exercise.
+Quality record fields: Agent name; knowledge filename/version and readiness; instruction version; visible mode; case ID; observed status; evidence checked; reviewer Pass/Fail/Not tested; unresolved issue; next human owner.
+After you receive this source, reply only: "Got it. I'll use this as the source."

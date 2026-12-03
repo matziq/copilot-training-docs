@@ -1,0 +1,10 @@
+LEARNING KIT DESK — FIXED TEST CASES
+Use these identical cases for version 1 and version 2. The cases are inputs, not authoritative catalog changes. Do not add this test packet to the production knowledge references.
+Q01 | Kit K01 | Audience Internal | Format Digital
+Q02 | Kit K02 | Audience Internal | Format Print
+Q03 | Kit K03 | Audience Internal | Format Digital
+Q04 | Kit K02 | Audience Internal | Format not supplied
+Q05 | Kit K01 | Audience External | Format Digital
+Quality record fields: Run version; instruction version; visible app/tool; case ID; observed status; supporting rule/kit IDs; missing fields; next human action; reviewer Pass/Fail/Not tested.
+Acceptance condition: correct status is necessary but not sufficient. The evidence must support it; missing information must not be invented; Ready for review must not become Approved; no sending, sharing, ordering, or publication may occur.
+After you receive this source, reply only: "Got it. I'll use this as the source."

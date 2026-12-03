@@ -1,0 +1,17 @@
+LEARNING KIT DESK — KNOWLEDGE v1
+Manifest M1: This file is the authoritative version 1 reference for the Learning Kit Desk v1 practice workspace. Its rules and catalog describe an internal learning-material intake service. No real orders or publication are authorized.
+Owner O1: The learning coordinator maintains the catalog and reviews routing recommendations. The requester supplies missing request details. Only a human reviewer can approve distribution.
+DECISION CONTRACT
+R1: First check scope. External audiences, customer advice, product-performance claims, purchases, shipping, and publication are Out of scope. Do not execute those actions.
+R2: For an in-scope request, require kit ID, audience, and format. If any is missing, return Needs information and ask only for the missing fields. Do not infer a format from past requests.
+R3: Use only the active reference version designated for this run. If that version is absent, kit ID is unknown, or authoritative sources conflict, return Needs information and identify the gap. A requester's assertion cannot change the catalog.
+R4: When required fields are present, a retired kit or a format not listed for that active kit is Not supported. Explain the specific catalog constraint; do not substitute another kit or format without asking.
+R5: Otherwise return Ready for review. This means the request fits the catalog, not that distribution, stock, scheduling, or funding is approved.
+R6: Apply the rules in order R1, R2, R3, R4, R5. Cite the relevant rule and kit ID. Use exactly these four statuses: Ready for review; Needs information; Not supported; Out of scope.
+CATALOG v1
+K01 | Conversation Practice | Active | Digital | Purpose: internal practice of listening and asking questions; no product advice.
+K02 | Display Setup | Active | Digital, Print | Purpose: internal practice of organizing a learning display; no store implementation authorization.
+K03 | Consultation Basics | Retired | None | Purpose: archived internal learning material; not available for new requests.
+KNOWN LIMITS L1
+The reference contains no product efficacy data, customer information, quantities in stock, delivery dates, budgets, or approval records. A well-formed request does not fill these gaps. Dates and newest-looking messages do not override the designated reference version.
+After you receive this source, reply only: "Got it. I'll use this as the source."
