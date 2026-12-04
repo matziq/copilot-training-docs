@@ -1,0 +1,1 @@
+Before anyone relies on a reusable solution, test expected, ambiguous, out-of-scope, and disallowed requests.

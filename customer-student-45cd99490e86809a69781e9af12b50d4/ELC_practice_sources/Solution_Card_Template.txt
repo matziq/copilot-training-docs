@@ -1,0 +1,14 @@
+SOLUTION CARD: [name of your recurring task]
+Job (one sentence):
+Trigger and cadence:
+Audience:
+Inputs:
+Trusted sources (and what each is trusted for):
+Excluded sources:
+Steps:
+Output format:
+Quality checks:
+Human checkpoint (a role):
+Lightest fit: saved prompt / workspace / skill / lightweight agent
+Owner and review date:
+After you receive this source, reply only: "Got it. I'll use this as the source."

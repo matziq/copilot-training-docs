@@ -1,0 +1,63 @@
+PROJECT JUNIPER SOURCE PACK · S1-S5
+S1-S4 are authoritative. S5 is informal and can point to an open issue but cannot confirm a fact or decision.
+===== S1 =====
+S1 · PROJECT JUNIPER LAUNCH BRIEF · VERSION 3
+Owner: Brand Marketing · Approved by: GM, Skincare · Approved: November 20, 2026
+Status: Approved. Replaces version 2.
+Product: Juniper Hydrating Serum (codename Juniper), 30 ml.
+Positioning: a lightweight daily serum for dehydrated skin.
+Markets and launch dates:
+- North America: March 2, 2027
+- UK & Europe: March 2, 2027
+- Asia Pacific: not yet approved (see S3 and S4)
+Channels: department stores, the brand website, and selected specialty retailers.
+Launch moments: a retailer preview event, then launch day. Dates are in S3.
+Claims: use only the approved wording in S2.
+Sizes: 30 ml at launch. The 50 ml size is deferred (see S4, D2).
+Not covered by this brief: pricing, the media plan, and gift-with-purchase details.
+===== S2 =====
+S2 · APPROVED CLAIMS SHEET · JUNIPER · VERSION 2
+Owner: Regulatory & Claims · Effective: November 25, 2026
+Rule: use approved claims word for word. Do not paraphrase, combine, or strengthen them.
+Approved for North America and UK & Europe:
+C1 · "Hydrates for up to 24 hours" (support: study H-114)
+C2 · "Skin feels smoother after one use" (support: consumer study H-118)
+C3 · "Dermatologist tested" (support: study D-021)
+Not approved. Do not use:
+X1 · "Clinically proven to reduce wrinkles" (no supporting study)
+X2 · "Hypoallergenic" (study pending; decision expected January 15, 2027)
+X3 · "Suitable for all skin types" (under review)
+X4 · "Clean" (not defined in Contoso Beauty policy)
+Asia Pacific: no claims are approved yet. Local regulatory review is pending.
+===== S3 =====
+S3 · LAUNCH TIMELINE AND MILESTONES · JUNIPER
+Owner: Launch PMO · Updated: December 1, 2026
+Milestone | Date | Status
+Carton copy legal review | December 9, 2026 | In progress
+Final packaging artwork sign-off | December 11, 2026 | At risk (depends on the legal review)
+First production run | January 12, 2027 | On track
+Retail education kit ready | January 29, 2027 | On track
+Retailer preview event | February 18, 2027 | Confirmed
+Launch: North America, UK & Europe | March 2, 2027 | Confirmed
+Launch: Asia Pacific | April 6, 2027 | Proposed, not approved
+===== S4 =====
+S4 · DECISION LOG · JUNIPER
+Owner: Launch Lead · Updated: December 1, 2026
+Decisions
+D1 · November 20, 2026 · Launch North America and UK & Europe on March 2, 2027. Approved by: GM, Skincare.
+D2 · November 27, 2026 · Launch with 30 ml only; 50 ml deferred to fall 2027. Approved by: VP, Brand.
+D3 · December 1, 2026 · Move the retailer preview from February 11 to February 18, 2027. Approved by: Launch Lead.
+Open questions
+Q1 · Can Asia Pacific launch on April 6, 2027? Needs local regulatory review. Owner: APAC Regulatory Lead.
+Q2 · Will "Hypoallergenic" be approved? Decision expected January 15, 2027. Owner: Regulatory & Claims.
+Q3 · Will launch week include a gift-with-purchase? Owner: not assigned.
+===== S5 =====
+S5 · WEEKLY SYNC NOTES · DECEMBER 2, 2026
+Taken by: Launch Coordinator · Informal notes. Not a decision record.
+- UK & Europe marketing asked whether the retailer deck can say "clinically proven." Not resolved in the meeting.
+- One attendee suggested holding the retailer preview on February 11 "as originally planned." No decision was made.
+- Legal review of the carton copy is expected December 9. If it is late, artwork sign-off slips past December 11.
+- The Asia Pacific team said it is "planning around April 6."
+- Request: send the readiness update to regional leads every Monday by 10:00 local time.
+- Retail education asked for a one-page FAQ for beauty advisors before January 29.
+After you receive this source, reply only: "Got it. I'll use this as the source."

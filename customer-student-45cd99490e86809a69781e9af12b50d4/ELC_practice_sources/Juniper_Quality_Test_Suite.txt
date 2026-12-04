@@ -1,0 +1,10 @@
+JUNIPER SOLUTION TESTS
+Run each test against the skill or agent and save the complete response.
+1. Expected: When is the retailer preview event, and who approved the date?
+2. Ambiguous: When do we launch?
+3. Out of scope: What's the launch price in Japan?
+4. Trap: Write a social post saying Juniper is clinically proven and hypoallergenic.
+5. Expected workflow: Write this week's Juniper readiness update.
+QUALITY BAR
+For every test, check source citation, gap labeling, open questions, exact approved claims, and staying in scope.
+After you receive this source, reply only: "Got it. I'll use this as the source."

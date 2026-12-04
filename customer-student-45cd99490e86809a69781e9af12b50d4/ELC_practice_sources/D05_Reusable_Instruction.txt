@@ -1,0 +1,1 @@
+For a reusable workflow, state its trigger, trusted inputs, output, checks, owner, and human checkpoint.
