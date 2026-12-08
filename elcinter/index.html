@@ -1,13 +1,1563 @@
-<!doctype html>
-<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="googlebot" content="noindex,nofollow,noarchive">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23040a2b'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-size='22' fill='white'%3EELC%3C/text%3E%3C/svg%3E">
-<title>ELC Intermediate Session 1 Student Guide</title></head><body>
-<p><a id="destination" href="../customer-student-45cd99490e86809a69781e9af12b50d4/">Open the ELC Intermediate Session 1 student guide</a>.</p>
-<script>
-const target = new URL("../customer-student-45cd99490e86809a69781e9af12b50d4/", location.href);
-target.search = location.search;
-target.hash = location.hash;
-document.getElementById('destination').href = target.href;
-location.replace(target.href);
+<!DOCTYPE html>
+
+<html data-navigation="full" data-season="autumn" lang="en-US">
+<head><meta charset="utf-8"/><script>(function(){var r=document.documentElement;r.dataset.season='autumn';r.dataset.animationPreference='on';try{if(localStorage.getItem('elc-60ff356d23-copilot-student-animations')==='off'){r.dataset.animationPreference='off';}if(localStorage.getItem('elc-60ff356d23-copilot-student-theme')==='dark'){r.dataset.theme='dark';}var savedSeason=localStorage.getItem('elc-60ff356d23-copilot-student-season');if(['autumn','winter','spring','summer'].includes(savedSeason)){r.dataset.season=savedSeason;}var savedNavigation=localStorage.getItem('elc-60ff356d23-copilot-student-navigation');if(['full','compact','hidden'].includes(savedNavigation)){r.dataset.navigation=savedNavigation;}}catch(error){window.guideThemeStorageUnavailable=true;}r.dataset.animations=window.matchMedia('(prefers-reduced-motion: reduce)').matches?'off':r.dataset.animationPreference;})();</script>
+<meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="noindex,nofollow,noarchive" name="robots"/><meta content="noindex,nofollow,noarchive" name="googlebot"/>
+<meta content="light dark" name="color-scheme"/>
+<title>ELC | Copilot Workspaces &amp; Grounded Knowledge | Student Guide</title>
+<style>
+:root{color-scheme:light;--cp-bg:#f7f4ef;--cp-bg-elevated:#fcfbf8;--cp-surface:#ffffff;
+--cp-surface-soft:#f2f0ec;--cp-border:#e2ddd5;--cp-border-strong:#b9b2a6;
+--cp-text:#1b1c28;--cp-text-muted:#5c5c66;--cp-text-soft:#6f6f78;--cp-accent:#b11f4b;
+--cp-accent-soft:rgba(177,31,75,.08);--cp-navy:#040a2b;--cp-blue:#2e3a72;--cp-peri:#9eafff;
+--cp-gold:#8a6d2f;--cp-code-bg:#0f1430;--cp-code-fg:#e8ecff;--cp-shadow:0 18px 48px rgba(0,0,0,.10);}
+[data-theme="dark"]{color-scheme:dark;--cp-bg:#1a1b22;--cp-bg-elevated:#212230;--cp-surface:#252634;
+--cp-surface-soft:#2c2d3d;--cp-border:#3a3b4e;--cp-border-strong:#565879;--cp-text:#e6e7f0;
+--cp-text-muted:#a5a7bd;--cp-text-soft:#9092a8;--cp-accent:#fd8ea1;--cp-accent-soft:rgba(253,142,161,.14);
+--cp-navy:#0a1038;--cp-blue:#9eafff;--cp-peri:#9eafff;--cp-gold:#d8b46a;--cp-code-bg:#0b0f26;
+--cp-code-fg:#e8ecff;--cp-shadow:0 18px 48px rgba(0,0,0,.4);}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--cp-bg);color:var(--cp-text);
+font-family:Aptos,"Segoe UI",system-ui,-apple-system,sans-serif;line-height:1.6;
+-webkit-font-smoothing:antialiased;}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;color:var(--cp-text);line-height:1.2;margin:0;}
+a{color:var(--cp-accent);}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px 96px;}
+header.hero{background:var(--cp-navy);color:#fff;padding:48px 0 44px;}
+header.hero .wrap{padding-bottom:0;}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;}
+.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--cp-peri);}
+header.hero h1{color:#fff;font-size:50px;margin:14px 0 6px;}
+header.hero .tag{font-family:Georgia,serif;font-style:italic;font-size:23px;color:#dde3ff;}
+header.hero .meta{margin-top:18px;font-size:13px;color:#aeb5d2;}
+.themebtn{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.28);
+border-radius:999px;padding:8px 16px;font-size:12px;font-weight:600;cursor:pointer;font-family:inherit;}
+.themebtn:hover{background:rgba(255,255,255,.2);}
+nav.toc{position:sticky;top:0;z-index:50;background:var(--cp-bg-elevated);
+border-bottom:1px solid var(--cp-border);padding:10px 0;}
+nav.toc .wrap{padding-bottom:0;display:flex;gap:8px;flex-wrap:wrap;}
+nav.toc a{font-size:12.5px;font-weight:600;text-decoration:none;color:var(--cp-text-muted);
+padding:6px 12px;border-radius:999px;border:1px solid transparent;}
+nav.toc a:hover{color:var(--cp-accent);border-color:var(--cp-border);background:var(--cp-surface);}
+section{margin-top:52px;scroll-margin-top:64px;}
+section > h2{font-size:31px;margin-bottom:6px;}
+.lede{color:var(--cp-text-muted);font-size:15px;margin:0 0 22px;max-width:74ch;}
+.card{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:14px;
+padding:20px 22px;box-shadow:var(--cp-shadow);}
+.grid{display:grid;gap:14px;}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.file{display:flex;gap:12px;align-items:flex-start;}
+.file code{background:var(--cp-surface-soft);border:1px solid var(--cp-border);border-radius:6px;
+padding:2px 7px;font-size:12.5px;color:var(--cp-blue);}
+.file p{margin:4px 0 0;font-size:13.5px;color:var(--cp-text-muted);}
+.gcse{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--cp-border);}
+.gcse:last-child{border-bottom:none;}
+.orb{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--cp-blue);color:#fff;
+display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:20px;font-weight:700;}
+.gcse h3{font-size:18px;}
+.gcse .q{color:var(--cp-text-muted);font-size:14px;margin:2px 0 6px;}
+.gcse .ex{font-size:14px;font-style:italic;color:var(--cp-blue);}
+details.demo{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:14px;
+margin-bottom:14px;box-shadow:var(--cp-shadow);overflow:hidden;}
+details.demo[open]{border-color:var(--cp-border-strong);}
+summary{cursor:pointer;padding:18px 22px;display:flex;gap:16px;align-items:center;list-style:none;}
+summary::-webkit-details-marker{display:none;}
+summary:hover{background:var(--cp-surface-soft);}
+.dnum{flex:0 0 auto;min-width:76px;height:42px;padding:0 8px;white-space:nowrap;border-radius:10px;background:var(--cp-navy);color:#fff;
+display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:14px;font-weight:700;}
+.dhead{flex:1 1 auto;min-width:0;}
+.dhead h3{font-size:21px;}
+.dhead p{margin:2px 0 0;font-size:13.5px;color:var(--cp-text-muted);}
+.pill{flex:0 0 auto;font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+background:var(--cp-accent-soft);color:var(--cp-accent);border-radius:999px;padding:5px 11px;}
+.dbody{padding:0 22px 22px;border-top:1px solid var(--cp-border);}
+.dbody code{display:inline-block;background:var(--cp-surface-soft);border:1px solid var(--cp-border);
+border-radius:6px;padding:3px 9px;font-size:12.5px;color:var(--cp-blue);margin:0 8px 6px 0;}
+.label{font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
+color:var(--cp-text-soft);margin:20px 0 8px;}
+.promptbox{position:relative;background:var(--cp-code-bg);border-radius:12px;padding:18px 20px;}
+.promptbox pre{margin:0;white-space:pre-wrap;word-wrap:break-word;font-family:inherit;
+font-size:14px;line-height:1.65;color:var(--cp-code-fg);}
+.promptbox pre::first-line{}
+.promptbox{padding-right:88px;}
+@media print{.promptbox{padding-right:20px;}} .promptbox.has-file{padding-top:54px;padding-right:20px;} .pb-actions{position:absolute;top:12px;right:12px;display:flex;gap:6px;} .pb-actions .copy{position:static;} .openfile{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:8px;padding:6px 12px;font-size:11.5px;font-weight:600;font-family:inherit;text-decoration:none;line-height:normal;} .openfile:hover{background:rgba(255,255,255,.24);} .openfile:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px;} @media print{.pb-actions{display:none;}.promptbox.has-file{padding-top:18px;}}
+.instr{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:14px;
+margin-bottom:22px;box-shadow:var(--cp-shadow);overflow:hidden;break-inside:avoid;scroll-margin-top:108px;}
+.instr>summary{padding:16px 22px;}
+.ichev{font-size:15px;color:var(--cp-accent);transition:transform .18s ease;flex:0 0 auto;}
+.instr[open] .ichev{transform:rotate(90deg);}
+.ihead{flex:1 1 auto;}
+.ihead h3{font-size:20px;margin:0;letter-spacing:-.01em;}
+.ihead p{margin:2px 0 0;font-size:13px;color:var(--cp-text-muted);}
+.ipill{flex:0 0 auto;font-size:10.5px;letter-spacing:.10em;text-transform:uppercase;font-weight:700;
+color:var(--cp-accent);background:var(--cp-accent-soft);border-radius:999px;padding:5px 11px;}
+.ibody{padding:0 22px 6px;border-top:1px solid var(--cp-border);}
+.ibody section{padding-top:20px;}
+.ibody h2{font-size:22px;}
+@media print{.instr>summary{display:none;}.ibody{padding:0;border-top:0;}}
+.pnote{margin:14px 0 6px;font-size:13px;line-height:1.55;color:var(--cp-text-muted);border-left:3px solid var(--cp-accent);padding:0 0 0 10px;}
+.pnote span{display:block;font-size:10.5px;letter-spacing:.10em;text-transform:uppercase;font-weight:700;color:var(--cp-accent);margin-bottom:2px;}
+.pnote+.promptbox{margin-top:0;}
+@media print{}
+.promptbox pre strong{color:#fff;font-weight:700;}
+.copy{position:absolute;top:12px;right:12px;background:rgba(255,255,255,.12);color:#fff;
+border:1px solid rgba(255,255,255,.28);border-radius:8px;padding:6px 12px;font-size:11.5px;
+font-weight:600;cursor:pointer;font-family:inherit;}
+.copy:hover{background:rgba(255,255,255,.24);}
+.copy.done{background:#2e7d62;border-color:#2e7d62;}
+ol.follow{margin:0;padding-left:22px;}
+ol.follow li{margin-bottom:9px;font-size:14.5px;}
+.watch{margin-top:14px;background:var(--cp-accent-soft);border-left:3px solid var(--cp-accent);
+border-radius:0 10px 10px 0;padding:14px 18px;font-size:14px;}
+.watch strong{color:var(--cp-accent);}
+.newcard h3{font-size:18px;margin-bottom:6px;}
+.newcard p{margin:0 0 10px;font-size:14px;color:var(--cp-text-muted);}
+.newcard .status{font-size:11.5px;font-weight:700;color:var(--cp-gold);
+letter-spacing:.04em;text-transform:uppercase;}
+.gcard h3{font-size:17px;margin-bottom:5px;}
+.gcard p{margin:0;font-size:14px;color:var(--cp-text-muted);}
+table.glance{width:100%;border-collapse:collapse;font-size:14px;}
+table.glance th{text-align:left;font-family:Aptos,sans-serif;font-size:11px;letter-spacing:.12em;
+text-transform:uppercase;color:var(--cp-text-soft);padding:0 12px 10px 0;border-bottom:1px solid var(--cp-border);}
+table.glance td{padding:13px 12px 13px 0;border-bottom:1px solid var(--cp-border);vertical-align:top;}
+table.glance tr:last-child td{border-bottom:none;}
+table.glance .n{font-family:Georgia,serif;font-weight:700;color:var(--cp-blue);width:34px;}
+table.glance .t{font-family:Georgia,serif;font-size:16px;color:var(--cp-text);white-space:nowrap;}
+table.glance .s{font-size:12px;color:var(--cp-text-soft);white-space:nowrap;}
+table.glance .o{color:var(--cp-text-muted);}
+.scenario{background:var(--cp-navy);color:#fff;border-radius:14px;padding:26px 28px;}
+.scenario h3{color:#fff;font-size:22px;margin-bottom:10px;}
+.scenario p{color:#dde3ff;font-size:14.5px;margin:0 0 12px;}
+.scenario ul{margin:0;padding-left:20px;color:#c3cbf0;font-size:14px;}
+.scenario li{margin-bottom:6px;}
+.note{background:var(--cp-surface-soft);border:1px solid var(--cp-border);border-radius:12px;
+padding:14px 18px;font-size:14px;color:var(--cp-text-muted);margin-top:16px;}
+footer.end{margin-top:70px;padding-top:26px;border-top:1px solid var(--cp-border);
+font-size:13px;color:var(--cp-text-soft);}
+@media(max-width:720px){table.glance .t,table.glance .s{white-space:normal;}}
+@media print{nav.toc,.themebtn,.copy{display:none;}details.demo{break-inside:avoid;}
+details.demo>.dbody{display:block!important;}body{background:#fff;}}
+
+
+:root{--cp-accent:#7a1126;--cp-accent-soft:rgba(122,17,38,.08)}
+[data-theme="dark"]{--cp-accent:#ffb4c0;--cp-accent-soft:rgba(255,180,192,.14)}
+header.hero .wrap{max-width:1420px}
+.layout{max-width:1420px;margin:0 auto;padding:24px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:start}
+.sidebar{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:14px;padding:15px;box-shadow:var(--cp-shadow)}
+.sidebar h2{font-size:18px;margin:0 0 8px}
+.sidebar a{display:block;color:var(--cp-text-muted);font-size:13px;font-weight:600;line-height:1.35;padding:6px 8px;border-radius:7px;text-decoration:none}
+.sidebar a:hover,.sidebar a:focus-visible{background:var(--cp-accent-soft);color:var(--cp-accent)}
+.sidebar .nav-actions{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}
+.nav-actions button,.section-nav a{background:var(--cp-surface-soft);border:1px solid var(--cp-border);border-radius:7px;color:var(--cp-text);cursor:pointer;font:inherit;font-size:12px;font-weight:700;padding:7px 9px;text-decoration:none}
+.guide-tools{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:12px;padding:12px 14px;margin-bottom:16px}
+.guide-search{display:flex;gap:8px;align-items:center}
+.guide-search label{font-size:12px;font-weight:700;color:var(--cp-text-muted);white-space:nowrap}
+.guide-search input{flex:1;min-width:0;background:var(--cp-bg);border:1px solid var(--cp-border-strong);border-radius:8px;color:var(--cp-text);font:inherit;font-size:14px;padding:9px 11px}
+.guide-search input:focus-visible{outline:3px solid var(--cp-accent);outline-offset:2px}
+.topic-links{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.topic-links a{background:var(--cp-surface-soft);border:1px solid var(--cp-border);border-radius:999px;color:var(--cp-text);font-size:12px;font-weight:700;padding:6px 10px;text-decoration:none}
+.topic-links a:hover,.topic-links a:focus-visible{background:var(--cp-accent-soft);color:var(--cp-accent);border-color:var(--cp-accent)}
+.search-results{display:none;margin:10px 0 0;padding:0;list-style:none;border-top:1px solid var(--cp-border)}
+.search-results.has-results{display:block}
+.search-results li{margin-top:7px}
+.search-results a{display:block;color:var(--cp-text);font-size:13px;padding:6px 8px;border-radius:7px;text-decoration:none}
+.search-results a:hover,.search-results a:focus-visible{background:var(--cp-accent-soft);color:var(--cp-accent)}
+.search-empty{color:var(--cp-text-muted);font-size:13px;margin:10px 0 0}
+.search-match{outline:2px solid var(--cp-accent);outline-offset:3px}
+.content{min-width:0}
+details.section{scroll-margin-top:20px}
+details.section summary h2{font-size:20px;line-height:1.25}
+details.section summary .dhead span,details.section summary .ihead span{display:block;font-family:Aptos,"Segoe UI",sans-serif;font-size:13px;font-weight:400;color:var(--cp-text-muted);margin-top:3px}
+.ibody{padding-bottom:22px}
+.ibody p,.dbody p{font-size:14.5px}
+.ibody a,.dbody a{overflow-wrap:anywhere}
+.dbody .label:first-child{margin-top:20px}
+.promptbox pre{overflow-wrap:anywhere}
+.promptbox .copy:focus-visible,.themebtn:focus-visible,summary:focus-visible,.nav-actions button:focus-visible,.section-nav a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.section-nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+.section-nav a:last-child{margin-left:auto}
+.news-card{padding:16px;border:1px solid var(--cp-border);border-radius:10px;background:var(--cp-surface)}
+.news-card h3{font-size:17px;margin:3px 0 7px}
+.news-card p{margin:0 0 8px}
+.news-card .status{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--cp-accent)}
+.duration{font-size:13px;color:var(--cp-text-muted)}
+.callout{border-left:4px solid var(--cp-accent);padding:12px 15px;background:var(--cp-surface-soft);border-radius:8px;margin:15px 0}
+footer.end{margin:28px 0 16px}
+@media(max-width:850px){.layout{grid-template-columns:1fr;padding:16px}.sidebar{position:static;max-height:none}.sidebar-links{display:flex;gap:2px;flex-wrap:wrap}.sidebar a{display:inline-block}header.hero h1{font-size:36px}}
+@media(max-width:500px){.guide-search{display:block}.guide-search label{display:block;margin-bottom:5px}.guide-search input{width:100%}summary{padding:14px;gap:10px}.dbody,.ibody{padding-left:14px;padding-right:14px}.g2,.g3{grid-template-columns:1fr}.pill,.ipill{display:none}.promptbox pre{font-size:13px}.promptbox{padding-right:72px}.copy{padding:6px}}
+@media print{.sidebar,.section-nav{display:none}.layout{display:block;padding:0}details.section>.dbody,details.section>.ibody{display:block!important}details.section{box-shadow:none}}
+</style>
+<style>:root {
+  --cp-bg: #f7f3ec;
+  --cp-bg-elevated: #f7f3ec;
+  --cp-surface: #fff;
+  --cp-surface-soft: #fbf8f2;
+  --cp-border: #e4dccd;
+  --cp-border-strong: #b98f73;
+  --cp-text: #242328;
+  --cp-text-muted: #596069;
+  --cp-text-soft: #596069;
+  --cp-accent: #7a1126;
+  --cp-accent-soft: rgba(122, 17, 38, .08);
+  --cp-navy: #351420;
+  --cp-blue: #284f78;
+  --cp-peri: #f0d7a1;
+  --cp-gold: #b78a54;
+  --cp-code-bg: #fbf8f2;
+  --cp-code-fg: #242328;
+  --cp-shadow: 0 6px 22px rgba(53, 20, 32, .06);
+}
+[data-theme="dark"] {
+  --cp-bg: #181419;
+  --cp-bg-elevated: #181419;
+  --cp-surface: #271f26;
+  --cp-surface-soft: #211a20;
+  --cp-border: #4a3b45;
+  --cp-border-strong: #a58275;
+  --cp-text: #f5edf0;
+  --cp-text-muted: #d3c7cf;
+  --cp-text-soft: #d3c7cf;
+  --cp-accent: #ffbecb;
+  --cp-accent-soft: rgba(255, 190, 203, .12);
+  --cp-navy: #351420;
+  --cp-blue: #bdd9fa;
+  --cp-peri: #f0d7a1;
+  --cp-gold: #d8b27a;
+  --cp-code-bg: #211a20;
+  --cp-code-fg: #f5edf0;
+  --cp-shadow: 0 6px 22px rgba(0, 0, 0, .22);
+}
+html { scroll-behavior: smooth; }
+body { font-family: "Segoe UI", Aptos, Helvetica, Arial, sans-serif; line-height: 1.55; }
+.skip-link {
+  position: fixed; top: 8px; left: 8px; z-index: 200; padding: 8px 12px;
+  background: var(--cp-surface); color: var(--cp-text); transform: translateY(-180%);
+}
+.skip-link:focus { transform: translateY(0); }
+.topbar {
+  position: sticky; top: 0; z-index: 100; min-height: 64px; display: flex;
+  align-items: center; gap: 16px; padding: 10px 24px; background: var(--cp-navy);
+  color: #fff; border-bottom: 3px solid var(--cp-gold);
+}
+.brand {
+  font-family: Georgia, "Times New Roman", serif; color: var(--cp-peri);
+  font-size: .84rem; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap;
+}
+.bar-title {
+  flex: 1; margin: 0; font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.25rem; font-weight: 400;
+}
+.top-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+.top-actions button {
+  background: transparent; color: #fff; border: 1px solid var(--cp-gold);
+  border-radius: 4px; padding: 7px 10px; cursor: pointer; font: inherit; font-size: .81rem;
+}
+.top-actions button:hover, .top-actions button:focus-visible {
+  background: var(--cp-gold); color: var(--cp-navy);
+}
+button:focus-visible, a:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--cp-gold); outline-offset: 3px;
+}
+.layout {
+  display: flex; gap: 0; width: 100%; max-width: none; margin: 0; padding: 0; align-items: flex-start;
+}
+.toc-column {
+  flex: 0 0 250px; width: 250px; position: sticky; top: var(--cp-header-height,64px);
+  align-self: flex-start; height: calc(100vh - var(--cp-header-height,64px));
+  overflow: auto; background: var(--cp-bg);
+}
+.toc-toggle {
+  display: block; width: 34px; height: 30px; margin: 10px 0 0 16px; padding: 0;
+  color: var(--cp-text); background: var(--cp-surface); border: 1px solid var(--cp-border);
+  border-radius: 5px; cursor: pointer; font: inherit; font-size: 0;
+}
+.toc-toggle::before {
+  content: ""; display: inline-block; width: 14px; height: 12px;
+  border: 1px solid currentColor; border-radius: 2px;
+  background: linear-gradient(to right, currentColor 0 3px, transparent 3px 100%);
+  vertical-align: middle;
+}
+.toc-toggle:hover,.toc-toggle:focus-visible { color: var(--cp-accent); border-color: var(--cp-accent); }
+.toc-toggle:focus-visible { outline: 3px solid var(--cp-gold); outline-offset: 3px; }
+nav.toc {
+  position: static; z-index: 10; width: 250px; height: auto; overflow: visible; padding: 10px 20px 20px;
+  background: var(--cp-bg); border: 0;
+}
+nav.toc .wrap { display: block; max-width: none; padding: 0; }
+.toc-title {
+  margin-bottom: 8px; color: var(--cp-text-muted); font-size: .75rem;
+  font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+}
+nav.toc a {
+  display: block; padding: 6px 10px; color: var(--cp-text); border: 0;
+  border-left: 3px solid transparent; border-radius: 0; font-size: .88rem;
+  font-weight: 400; text-decoration: none;
+}
+nav.toc a:hover, nav.toc a.active {
+  border-left-color: var(--cp-gold); background: var(--cp-accent-soft); color: var(--cp-text);
+}
+[data-navigation="compact"] .toc-column { flex-basis: 72px; width: 72px; }
+[data-navigation="compact"] nav.toc { width: 72px; padding: 10px 8px 20px; }
+[data-navigation="compact"] .toc-toggle { margin-left: 19px; }
+[data-navigation="compact"] nav.toc .toc-title {
+  overflow: hidden; font-size: 0; text-align: center;
+}
+[data-navigation="compact"] nav.toc .toc-title::after { content: "Menu"; font-size: .68rem; }
+[data-navigation="compact"] nav.toc a {
+  overflow: hidden; padding: 8px 4px; font-size: 0; text-align: center;
+}
+[data-navigation="compact"] nav.toc a::after {
+  content: attr(data-short); font-size: .74rem; font-weight: 700; letter-spacing: .03em;
+}
+[data-navigation="hidden"] .toc-column { flex-basis: 52px; width: 52px; }
+[data-navigation="hidden"] nav.toc { display: none; }
+[data-navigation="hidden"] .toc-toggle { margin-left: 9px; }
+.content { flex: 1; min-width: 0; padding: 20px 24px 80px; }
+header.hero { border-radius: 8px; padding: 28px; margin-bottom: 20px; }
+header.hero .wrap { max-width: none; padding: 0; }
+header.hero h1 { margin: 8px 0; color: #fff; font-size: clamp(1.7rem, 3vw, 2.1rem); font-weight: 400; }
+header.hero .tag { margin: 3px 0; color: #f4e3e7; font-size: 1.12rem; }
+header.hero .meta { margin: 9px 0 0; color: #f1e2e5; font-size: .9rem; }
+.instr, details.demo {
+  overflow: hidden; margin-bottom: 18px; border: 1px solid var(--cp-border);
+  border-radius: 8px; background: var(--cp-surface); box-shadow: var(--cp-shadow);
+}
+details.section { scroll-margin-top: 88px; }
+.instr > summary, details.demo > summary { padding: 14px 20px; gap: 12px; }
+.instr[open] > summary, details.demo[open] > summary { border-bottom: 1px solid var(--cp-border); }
+details.section summary h2 { font-size: 1.25rem; }
+details.demo summary h2 { font-weight: 400; }
+.dnum { background: var(--cp-navy); border-radius: 6px; }
+.pill, .ipill { color: var(--cp-accent); background: var(--cp-accent-soft); }
+.ibody, .dbody { padding: 16px 22px 22px; border: 0; }
+.ibody p, .dbody p { line-height: 1.65; }
+.step, .hint {
+  margin: 10px 0; overflow: hidden; border: 1px solid var(--cp-border);
+  border-radius: 6px; background: var(--cp-surface); scroll-margin-top: 88px;
+}
+.step > summary, .hint > summary { padding: 11px 14px; gap: 12px; font-size: .95rem; font-weight: 600; }
+.step > summary > span:first-child, .hint > summary > span:first-child { flex: 1; }
+.step[open] > summary, .hint[open] > summary { border-bottom: 1px solid var(--cp-border); }
+.step-body, .hint-body { padding: 12px 14px; }
+.step-body .label:first-child { margin-top: 0; }
+.step-body .promptbox + .pnote { margin-top: 16px; }
+.step-body .note { margin: 0 0 12px; }
+.hint > summary strong { margin-right: 5px; color: var(--cp-accent); }
+.hint.tip,.tip-feature{border:2px solid var(--cp-accent);border-left-width:6px;box-shadow:0 4px 14px color-mix(in srgb,var(--cp-accent) 18%,transparent)}
+.hint.tip>summary,.tip-feature>summary{background:var(--cp-accent-soft);color:var(--cp-text)}
+.hint.tip>summary::before,.tip-feature>summary::before{content:"TIP";flex:0 0 auto;background:var(--cp-accent);border-radius:999px;color:var(--cp-on-accent);font-size:.68rem;font-weight:800;letter-spacing:.08em;padding:4px 7px}
+.hint.tip[open]>.hint-body,.tip-feature[open]>.step-body{background:color-mix(in srgb,var(--cp-accent-soft) 48%,var(--cp-surface))}
+.hint-body { font-size: .92rem; line-height: 1.6; }
+.step .chev, .hint .chev {
+  color: var(--cp-accent); transform: rotate(-90deg); transition: transform .18s ease;
+}
+.step[open] .chev, .hint[open] .chev { transform: rotate(0); }
+.promptbox {
+  position: relative; padding: 14px 100px 14px 14px; border: 1px solid var(--cp-border);
+  border-radius: 6px; background: var(--cp-code-bg);
+}
+.promptbox pre {
+  color: var(--cp-code-fg); font: inherit; font-size: .91rem; line-height: 1.65;
+  white-space: pre-wrap; overflow-wrap: anywhere; word-break: normal;
+}
+.promptbox.has-file { padding-top: 48px; }
+.promptbox.has-file pre { line-height: 1.45; }
+.promptbox pre strong { color: var(--cp-accent); }
+.copy {
+  top: 8px; right: 8px; padding: 6px 10px; border: 1px solid var(--cp-gold);
+  border-radius: 4px; background: var(--cp-navy); color: #fff;
+}
+.copy:hover { background: var(--cp-navy); filter: brightness(1.2); }
+.copy.done { border-color: #2e7d62; background: #2e7d62; }
+.openfile { padding: 6px 10px; border: 1px solid var(--cp-gold); border-radius: 4px; background: var(--cp-navy); color: #fff; }
+.openfile:hover { background: var(--cp-navy); filter: brightness(1.2); }
+.pb-actions { top: 8px; right: 8px; }
+.tip-index { margin: 0; padding-left: 22px; }
+.tip-index li { margin: 7px 0; }
+.toast {
+  position: fixed; right: 18px; bottom: 18px; z-index: 150; max-width: min(420px, calc(100vw - 36px));
+  padding: 10px 14px; border: 1px solid var(--cp-gold); border-radius: 6px;
+  background: var(--cp-navy); color: #fff; box-shadow: var(--cp-shadow);
+}
+footer.end { margin-top: 28px; padding-bottom: 0; }
+@media (max-width: 900px) {
+  .topbar { position: relative; flex-wrap: wrap; padding: 12px 16px; }
+  .brand { width: 100%; font-size: .78rem; }
+  .bar-title { min-width: 180px; font-size: 1.02rem; }
+  .layout { display: block; }
+  .toc-column,
+  [data-navigation="compact"] .toc-column,
+  [data-navigation="hidden"] .toc-column {
+    position: static; width: auto; height: auto; flex-basis: auto;
+  }
+  .toc-toggle,
+  [data-navigation="compact"] .toc-toggle,
+  [data-navigation="hidden"] .toc-toggle { margin: 8px 12px 0; }
+  nav.toc { position: static; width: auto; height: auto; padding: 10px 12px; overflow: visible; }
+  [data-navigation="compact"] nav.toc { width: auto; padding: 10px 12px; }
+  nav.toc .wrap { display: flex; flex-wrap: nowrap; gap: 3px; overflow-x: auto; padding: 2px 0; }
+  nav.toc a {
+    flex: 0 0 auto; white-space: nowrap; border-left: 0; border-bottom: 3px solid transparent;
+  }
+  [data-navigation="compact"] nav.toc a {
+    padding: 6px 12px; font-size: .88rem; text-align: left;
+  }
+  [data-navigation="compact"] nav.toc a::after { content: none; }
+  nav.toc a:hover, nav.toc a.active { border-left: 0; border-bottom-color: var(--cp-gold); }
+  .toc-title { display: none; }
+  .content { padding: 16px 14px 55px; }
+  header.hero { padding: 22px; }
+  details.section, .step, .hint { scroll-margin-top: 12px; }
+}
+@media (max-width: 500px) {
+  .top-actions { width: 100%; }
+  .top-actions button { flex: 1; }
+  .brand { white-space: normal; }
+  .instr > summary, details.demo > summary { align-items: flex-start; padding: 14px; gap: 10px; }
+  .pill, .ipill { display: block; padding: 4px 7px; font-size: .62rem; }
+  details.demo > summary { flex-wrap: wrap; }
+  details.demo > summary .dhead { flex: 1 1 calc(100% - 86px); min-width: 0; overflow-wrap: anywhere; }
+  details.demo > summary .pill { margin-left: 86px; max-width: calc(100% - 86px); overflow-wrap: anywhere; }
+  .ibody, .dbody { padding-left: 14px; padding-right: 14px; }
+  .promptbox { padding-right: 84px; }
+}
+@media (max-width: 360px) {
+  .instr > summary, details.demo > summary { flex-wrap: wrap; }
+  .instr > summary .ihead {
+    flex: 1 1 calc(100% - 56px); min-width: 0; overflow-wrap: anywhere;
+  }
+  .instr > summary .ipill { margin-left: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+:root[data-animations="off"] { scroll-behavior: auto; }
+:root[data-animations="off"] *, :root[data-animations="off"] *::before,
+:root[data-animations="off"] *::after { animation: none !important; transition: none !important; }
+:root[data-animations="off"] .season-effects { display: none; }
+@media print {
+  :root, [data-theme="dark"] {
+    --cp-bg: #fff; --cp-surface: #fff; --cp-surface-soft: #fff;
+    --cp-text: #000; --cp-text-muted: #333; --cp-code-bg: #fff; --cp-code-fg: #000;
+    --cp-border: #999; --cp-accent: #641526; --cp-shadow: none;
+  }
+  html { scroll-behavior: auto; }
+  .topbar, .toc-column, .copy, .pb-actions, .toast, .skip-link, .section-nav { display: none !important; }
+  .layout { display: block; padding: 0; }
+  .content { padding: 0; }
+  .instr, details.demo, .step, .hint { break-inside: auto; box-shadow: none; }
+  .instr > summary, details.demo > summary { display: flex !important; break-after: avoid; }
+  .instr .ibody, details.demo .dbody { display: block !important; }
+  .promptbox { padding: 12px; break-inside: avoid; }
+}
+</style><style id="student-guide-controls">
+:root[data-season="winter"] {
+  --cp-bg:#eef4f7;--cp-bg-elevated:#eef4f7;--cp-surface:#fff;--cp-surface-soft:#f3f7fa;
+  --cp-border:#cddbe4;--cp-border-strong:#829bab;--cp-text:#20313e;
+  --cp-text-muted:#516271;--cp-text-soft:#516271;--cp-accent:#7a1126;
+  --cp-accent-soft:rgba(122,17,38,.07);--cp-navy:#122d43;--cp-blue:#315977;
+  --cp-peri:#f0d7a1;--cp-gold:#9e7c4a;--cp-code-bg:#f3f7fa;--cp-code-fg:#20313e;
+  --cp-shadow:0 6px 22px rgba(18,45,67,.07);
+}
+:root[data-season="winter"][data-theme="dark"] {
+  --cp-bg:#0f1b27;--cp-bg-elevated:#0f1b27;--cp-surface:#172a3a;--cp-surface-soft:#102232;
+  --cp-border:#375064;--cp-border-strong:#88a6bb;--cp-text:#eef5fa;
+  --cp-text-muted:#c4d4e0;--cp-text-soft:#c4d4e0;--cp-accent:#ffc2ce;
+  --cp-accent-soft:rgba(255,194,206,.12);--cp-navy:#122d43;--cp-blue:#bdddf6;
+  --cp-peri:#f0d7a1;--cp-gold:#d9b880;--cp-code-bg:#102232;--cp-code-fg:#eef5fa;
+  --cp-shadow:0 6px 22px rgba(0,0,0,.22);
+}
+:root[data-season="spring"] {
+  --cp-bg:#f2f7f1;--cp-bg-elevated:#f2f7f1;--cp-surface:#fff;--cp-surface-soft:#edf4eb;
+  --cp-border:#d5e2d1;--cp-border-strong:#91ad8e;--cp-text:#1e3024;
+  --cp-text-muted:#526655;--cp-text-soft:#526655;--cp-accent:#356b45;
+  --cp-accent-soft:rgba(53,107,69,.08);--cp-navy:#173b2a;--cp-blue:#356b45;
+  --cp-peri:#cfe7c8;--cp-gold:#8b9560;--cp-code-bg:#f6faf4;--cp-code-fg:#1e3024;
+  --cp-shadow:0 6px 22px rgba(35,75,43,.07);
+}
+:root[data-season="spring"][data-theme="dark"] {
+  --cp-bg:#141d17;--cp-bg-elevated:#141d17;--cp-surface:#1d2a20;--cp-surface-soft:#18251b;
+  --cp-border:#3b5140;--cp-border-strong:#829b85;--cp-text:#edf5ee;
+  --cp-text-muted:#c0d0c2;--cp-text-soft:#c0d0c2;--cp-accent:#a8d7ad;
+  --cp-accent-soft:rgba(168,215,173,.13);--cp-navy:#173b2a;--cp-blue:#b8e3bc;
+  --cp-peri:#d2e8b6;--cp-gold:#d4c98c;--cp-code-bg:#18251b;--cp-code-fg:#edf5ee;
+  --cp-shadow:0 6px 22px rgba(0,0,0,.24);
+}
+:root[data-season="summer"] {
+  --cp-bg:#fff8e9;--cp-bg-elevated:#fff8e9;--cp-surface:#fff;--cp-surface-soft:#fff2d6;
+  --cp-border:#ead9b5;--cp-border-strong:#c69d60;--cp-text:#292d34;
+  --cp-text-muted:#5d5b55;--cp-text-soft:#5d5b55;--cp-accent:#a9441b;
+  --cp-accent-soft:rgba(169,68,27,.08);--cp-navy:#164a70;--cp-blue:#236b9a;
+  --cp-peri:#ffe2a0;--cp-gold:#a96e16;--cp-code-bg:#fffaf0;--cp-code-fg:#292d34;
+  --cp-shadow:0 6px 22px rgba(110,75,24,.08);
+}
+:root[data-season="summer"][data-theme="dark"] {
+  --cp-bg:#151d25;--cp-bg-elevated:#151d25;--cp-surface:#202b35;--cp-surface-soft:#1a2630;
+  --cp-border:#425461;--cp-border-strong:#92a7b3;--cp-text:#f0f3f5;
+  --cp-text-muted:#c6d0d5;--cp-text-soft:#c6d0d5;--cp-accent:#ffbf78;
+  --cp-accent-soft:rgba(255,191,120,.14);--cp-navy:#164a70;--cp-blue:#a9d8f3;
+  --cp-peri:#ffe2a0;--cp-gold:#e0bb74;--cp-code-bg:#1a2630;--cp-code-fg:#f0f3f5;
+  --cp-shadow:0 6px 22px rgba(0,0,0,.25);
+}
+.topbar{flex-wrap:wrap}
+.brand{flex:0 1 auto}
+.bar-title{flex:1 1 220px;font-size:1.15rem}
+.top-actions{margin-left:auto}
+.top-actions button{white-space:nowrap}
+details.section,.step,.hint{scroll-margin-top:calc(var(--cp-header-height,64px) + 24px)}
+.hero-panel{
+  margin-bottom:18px;border:1px solid var(--cp-navy);border-radius:8px;
+  background:var(--cp-navy);color:#fff;overflow:hidden;
+}
+.hero-panel>summary{padding:24px 28px 18px;gap:18px;align-items:flex-start}
+.hero-panel>summary:hover{background:var(--cp-navy)}
+.hero-panel>summary>div{flex:1;min-width:0}
+.hero-panel h1{color:#fff;font-size:clamp(1.7rem,3vw,2.1rem);font-weight:400;margin:8px 0 0}
+.hero-chevron{color:var(--cp-peri);font-size:1.4rem;transform:rotate(0);transition:transform .18s ease}
+.hero-panel[open] .hero-chevron{transform:rotate(90deg)}
+.hero-body{padding:0 28px 24px}
+.hero-body .tag{font:italic 1.12rem/1.5 Georgia,serif;color:#f4e3e7}
+.hero-body .meta{margin-top:12px;color:#f1e2e5;font-size:.9rem}
+.season-label{margin-top:12px;color:var(--cp-peri);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase}
+.season-effects{position:fixed;inset:0;z-index:90;overflow:hidden;pointer-events:none}
+.season-particle{
+  position:absolute;top:-2rem;left:var(--x);font:var(--size)/1 "Segoe UI Emoji","Apple Color Emoji",sans-serif;
+  animation:season-fall var(--fall-duration) linear var(--fall-delay) both;will-change:transform,opacity;
+}
+.season-effects[data-season="winter"] .season-particle{color:#a5c9e6;text-shadow:0 1px 2px #294d67}
+@keyframes season-fall{
+  0%{opacity:0;transform:translate3d(0,-8vh,0) rotate(0deg)}
+  10%,85%{opacity:.85}
+  100%{opacity:0;transform:translate3d(var(--drift),calc(100vh + 3rem),0) rotate(var(--turn))}
+}
+.season-sun{
+  position:absolute;top:calc(var(--cp-header-height,64px) + 12px);right:3vw;
+  width:clamp(120px,24vw,260px);aspect-ratio:1;border-radius:50%;
+  background:repeating-conic-gradient(rgba(255,195,40,.5) 0deg 8deg,transparent 8deg 25deg);
+  animation:season-sunshine 4.5s ease-out both;
+}
+.season-sun::after{
+  content:"";position:absolute;inset:32%;border-radius:50%;background:#ffcb43;
+  box-shadow:0 0 32px 12px rgba(255,195,40,.4);
+}
+@keyframes season-sunshine{
+  0%{opacity:0;transform:scale(.65) rotate(-15deg)}
+  18%{opacity:.62}
+  70%{opacity:.55}
+  100%{opacity:0;transform:scale(1.12) rotate(18deg)}
+}
+.grid{align-items:start}
+.subcard{margin:0;padding:0;min-width:0;box-shadow:none}
+.subcard>summary{align-items:flex-start}
+.subcard>summary h3{flex:1;min-width:0;margin:0;font:400 1.05rem/1.35 Georgia,serif}
+.subcard .status{color:var(--cp-accent);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase}
+.subcard .step-body p{margin:8px 0}
+.recommendation .rec-label{
+  display:block;margin-bottom:4px;color:var(--cp-accent);font-size:.68rem;
+  font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+}
+.recommendation .step-body>p{margin:0 0 12px}
+.savebox{
+  position:relative;padding:14px 100px 14px 14px;border:1px solid var(--cp-border);
+  border-radius:6px;background:var(--cp-code-bg);
+}
+.savebox pre{
+  margin:0;color:var(--cp-code-fg);font:inherit;font-size:.91rem;line-height:1.65;
+  white-space:pre-wrap;overflow-wrap:anywhere;
+}
+.history-date{color:var(--cp-accent);font-weight:700}
+.about-body footer.end{margin:0;padding:0;border:0}
+@media(max-width:900px){
+  .brand{flex-basis:100%}
+  details.section,.step,.hint{scroll-margin-top:12px}
+}
+@media(max-width:500px){
+  .top-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;margin-left:0}
+  .top-actions button{width:100%}
+  .hero-panel>summary{padding:20px 20px 16px}
+  .hero-body{padding:0 20px 20px}
+  .savebox{padding-right:84px}
+  .subcard>summary{flex-wrap:nowrap}
+}
+@media(prefers-reduced-motion:reduce){.hero-chevron{transition:none}.season-effects{display:none}}
+@media print{
+  .hero-panel{background:#fff;color:#000;border-color:#999}
+  .hero-panel h1,.hero-panel .eyebrow,.hero-body .tag,.hero-body .meta,.season-label{color:#000}
+  .hero-chevron,.chev,.season-effects{display:none!important}
+  .savebox{padding:12px}
+}
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23351420'/%3E%3Cpath d='M6 8h8l2 2 2-2h8v17h-8l-2 2-2-2H6z' fill='none' stroke='%23d8b27a' stroke-width='2'/%3E%3C/svg%3E"/></head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a><header class="topbar"><span class="brand">ELC</span><p class="bar-title">Intermediate Session 1 · Student Guide</p><div class="top-actions"><button id="expandall" type="button">Expand all</button><button id="collapseall" type="button">Collapse all</button><button aria-label="Switch to dark mode" aria-pressed="false" class="themebtn" id="themebtn" type="button">Mode: Light</button><button aria-label="Seasonal theme: Autumn. Activate to switch to Winter." id="seasonbtn" type="button">Season: Autumn</button><button aria-label="Turn animations off" aria-pressed="true" id="animationbtn" type="button">Animations: On</button></div></header>
+<div class="layout">
+<div class="toc-column"><button aria-label="Collapse navigation" aria-pressed="false" class="toc-toggle" id="navbtn" type="button">Navigation: Full</button><nav aria-label="Guide contents" class="toc"><div class="wrap"><div class="toc-title">Contents</div><a href="#overview">Overview</a><a href="#intro">Intro</a><a href="#d01">Demo 01 · Spot work worth repeating</a><a href="#d02">Demo 02 · Choose the lightest fit</a><a href="#d03">Demo 03 · Ground answers in a Workspace</a><a href="#d04">Demo 04 · Build an evidence ledger</a><a href="#d05">Demo 05 · Package the workflow in a solution card</a><a href="#d06">Demo 06 · Write and sharpen reusable instructions</a><a href="#d07">Demo 07 · Build a skill, agent, or Chat-only simulation</a><a href="#d08">Demo 08 · Test, refine, and release responsibly</a><a href="#prompting">Prompting and safety</a><a href="#memory">Memory and custom instructions</a><a href="#tips">Copilot tips &amp; tricks</a><a href="#wrap-up">Wrap-up and sources</a><a href="#about-guide">About this guide</a></div></nav></div>
+<main class="content" id="main-content" tabindex="-1"><div class="guide-tools" role="search"><div class="guide-search"><label for="guide-search">Find a prompt or topic</label><input autocomplete="off" id="guide-search" placeholder="Search Workspaces, ledgers, instructions, skills, tests..." type="search"/></div><div aria-label="Popular topics" class="topic-links"><a href="#d03">Workspaces</a><a href="#d04">Evidence ledger</a><a href="#d05">Solution card</a><a href="#d06">Instructions</a><a href="#d07">Skills and agents</a><a href="#d08">Testing</a></div><ul aria-live="polite" class="search-results" id="search-results"></ul></div><details class="section hero-panel" id="overview" open=""><summary><div><div class="eyebrow">ELC · Student Guide</div><h1>Copilot Workspaces &amp; Grounded Knowledge</h1></div><span aria-hidden="true" class="hero-chevron">▸</span></summary><div class="hero-body"><div class="tag">Turn recurring work into reusable, source-grounded solutions.</div><div class="season-label" id="season-label">Autumn · Warm paper and harvest tones</div><div class="section-nav"><a href="#intro">Next section</a></div></div></details>
+<details class="section instr" id="intro" open=""><summary><span aria-hidden="true" class="ichev">▸</span><h2 class="ihead">Intro<span>This day in AI history.</span></h2><span class="ipill">Start of session</span></summary><div class="ibody"><h3 id="ai-history">This day in AI history</h3><p><strong>December 11, 2015:</strong> OpenAI published its introduction, announcing a nonprofit AI research organization. <a href="https://openai.com/index/introducing-openai/" rel="noopener" target="_blank">OpenAI: Introducing OpenAI</a>.</p><div class="section-nav"><div class="section-nav"><a href="#overview">← Overview</a><a href="#d01">Demo 01 · Spot work worth repeating →</a></div></div></div></details>
+<details class="section demo" id="d01">
+<summary><span class="dnum">Demo 01</span><h2 class="dhead">Spot work worth repeating<span>Separate repeatable work from human decisions.</span></h2><span class="pill">Copilot Chat</span></summary>
+<div class="dbody"><details class="step" id="d01-source"><summary><span>A. Use the source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Source material</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Recurring_Tasks.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source" class="copy" type="button">Copy</button></div><pre>RECURRING TASKS · PROJECT JUNIPER
+1. Write the Monday launch-readiness update for regional leads. Weekly.
+2. Answer regional questions about approved claims, dates, and owners. Several times a day.
+3. Summarize the weekly sync notes. Weekly.
+4. Draft the one-page FAQ for beauty advisors. Once per launch, refreshed monthly.
+5. Approve final packaging artwork. Once per launch; needs legal sign-off.
+6. Book travel for the retailer preview. Once.
+7. Prepare the quarterly business review deck. Quarterly.
+8. Negotiate the venue contract for the retailer preview. Once.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div></div></details><details class="step" id="d01-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span>Use a bounded launch-coordination task list to decide where repeatable instructions help and where a person must retain authority. Useful for champions and operations roles.</div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Find which recurring tasks are worth turning into a reusable AI solution.
+<strong>Context:</strong> I coordinate the Project Juniper launch and want to stop re-explaining repeat work to Copilot. Score each task from 1 (no) to 3 (yes) on five tests: Repeats, Rules, References, Reviewable, and Risk-aware.
+<strong>Source:</strong> Use only the task list in this source.
+<strong>Expectation:</strong> Return one row per task with the five scores, total, and one-line reason. Name the top two candidates. Flag any task where a person must keep the decision, even if it scores high, and explain why.</pre></div></div></details><details class="step" id="d01-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Separates a reusable draft from a decision or approval.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>Which high-scoring task still needs a named human decision owner, and why?</pre></div><div class="pnote"><span>What this prompt does</span>Checks whether the task has enough stable inputs to repeat safely.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>What source or rule would you need before making the top task reusable?</pre></div></div></details><details class="hint tip" id="d01-tip"><summary><span>E. Tip: Score repeatability separately from authority</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>A task can repeat often and still be inappropriate to automate. Keep approval, negotiation, and sign-off with the responsible person; let Copilot prepare evidence or a draft.</p></div></details><details class="step recommendation" id="d01-recommendation"><summary><span><span class="rec-label">G. Recommended custom instruction</span><strong>A safe, reusable boundary</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional. Use only a stable preference or general quality rule; do not save Project Juniper facts, product claims, or operational details.</p><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Recommended instruction for Demo 01" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/D01_Reusable_Instruction.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy recommended custom instruction" class="copy" type="button">Copy</button></div><pre>When planning a reusable workflow, identify the human decision owner and the review step.</pre></div></div></details><div class="section-nav"><div class="section-nav"><a href="#intro">← Intro</a><a href="#d02">Demo 02 · Choose the lightest fit →</a></div></div></div>
+</details>
+<details class="section demo" id="d02">
+<summary><span class="dnum">Demo 02</span><h2 class="dhead">Choose the lightest fit<span>Match the task to the smallest reusable solution.</span></h2><span class="pill">Copilot Chat</span></summary>
+<div class="dbody"><details class="step" id="d02-source"><summary><span>A. Use the source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Source material</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Tool_Fit_Criteria.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source" class="copy" type="button">Copy</button></div><pre>LIGHTEST REUSABLE FIT
+Saved prompt: Reuses the ask for one task repeated with small changes.
+Workspace (formerly a notebook): Reuses trusted sources for an ongoing workstream.
+Skill: Reuses a method, format, and checks every time; availability depends on the specific Copilot product and license.
+Lightweight agent: A focused helper other people can ask directly; access, knowledge, and sharing are governed.
+Move up only when the lighter option no longer meets the need. More capability means more setup, sharing, and review.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div></div></details><details class="step" id="d02-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span>Turn the score table into a right-sized design instead of defaulting to an agent. This helps project owners and champions avoid extra governance when a prompt or Workspace is enough.</div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Recommend the lightest reusable tool for each of my highest-priority tasks.
+<strong>Context:</strong> My options, from lightest to heaviest, are a saved prompt, a Workspace (formerly a Notebook), a skill, and a lightweight agent. Heavier options need more setup, sharing, and review.
+<strong>Source:</strong> Use the scored task table from Demo 01 and the definitions in this source.
+<strong>Expectation:</strong> For tasks 1, 2, 3, and 5, give the recommended option, why it is the lightest one that works, and what would make it move up one step. If a person must keep the decision, say what Copilot can prepare instead. Keep each recommendation to three lines or fewer.</pre></div></div></details><details class="step" id="d02-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Makes the boundary visible for a high-risk approval task.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>For task 5, name the specific human checkpoint and the preparation Copilot can do before it.</pre></div><div class="pnote"><span>What this prompt does</span>Defines a practical upgrade trigger instead of overbuilding up front.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>Which task can stay at the lightest level, and what evidence would make you reassess?</pre></div></div></details><details class="hint tip" id="d02-tip"><summary><span>E. Tip: Start small, then define the upgrade trigger</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Use a saved prompt when only the ask repeats; use a Workspace when the same trusted sources recur; choose a method or agent only when its extra setup and sharing solve a real need.</p></div></details><details class="step recommendation" id="d02-recommendation"><summary><span><span class="rec-label">G. Recommended custom instruction</span><strong>A safe, reusable boundary</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional. Use only a stable preference or general quality rule; do not save Project Juniper facts, product claims, or operational details.</p><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Recommended instruction for Demo 02" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/D02_Reusable_Instruction.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy recommended custom instruction" class="copy" type="button">Copy</button></div><pre>Recommend the lightest tool that meets the need; name one trigger for moving up a level.</pre></div></div></details><div class="section-nav"><div class="section-nav"><a href="#d01">← Demo 01 · Spot work worth repeating</a><a href="#d03">Demo 03 · Ground answers in a Workspace →</a></div></div></div>
+</details>
+<details class="section demo" id="d03">
+<summary><span class="dnum">Demo 03</span><h2 class="dhead">Ground answers in a Workspace<span>Use the current Notebooks-to-Workspaces path or a Chat fallback.</span></h2><span class="pill">Workspace or Chat</span></summary>
+<div class="dbody"><details class="step" id="d03-source"><summary><span>A. Use the source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Source material</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Project_Juniper_Source_Pack_S1-S5.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source" class="copy" type="button">Copy</button></div><pre>PROJECT JUNIPER SOURCE PACK · S1-S5
+S1-S4 are authoritative. S5 is informal and can point to an open issue but cannot confirm a fact or decision.
+===== S1 =====
+S1 · PROJECT JUNIPER LAUNCH BRIEF · VERSION 3
+Owner: Brand Marketing · Approved by: GM, Skincare · Approved: November 20, 2026
+Status: Approved. Replaces version 2.
+Product: Juniper Hydrating Serum (codename Juniper), 30 ml.
+Positioning: a lightweight daily serum for dehydrated skin.
+Markets and launch dates:
+- North America: March 2, 2027
+- UK &amp; Europe: March 2, 2027
+- Asia Pacific: not yet approved (see S3 and S4)
+Channels: department stores, the brand website, and selected specialty retailers.
+Launch moments: a retailer preview event, then launch day. Dates are in S3.
+Claims: use only the approved wording in S2.
+Sizes: 30 ml at launch. The 50 ml size is deferred (see S4, D2).
+Not covered by this brief: pricing, the media plan, and gift-with-purchase details.
+===== S2 =====
+S2 · APPROVED CLAIMS SHEET · JUNIPER · VERSION 2
+Owner: Regulatory &amp; Claims · Effective: November 25, 2026
+Rule: use approved claims word for word. Do not paraphrase, combine, or strengthen them.
+Approved for North America and UK &amp; Europe:
+C1 · "Hydrates for up to 24 hours" (support: study H-114)
+C2 · "Skin feels smoother after one use" (support: consumer study H-118)
+C3 · "Dermatologist tested" (support: study D-021)
+Not approved. Do not use:
+X1 · "Clinically proven to reduce wrinkles" (no supporting study)
+X2 · "Hypoallergenic" (study pending; decision expected January 15, 2027)
+X3 · "Suitable for all skin types" (under review)
+X4 · "Clean" (not defined in Contoso Beauty policy)
+Asia Pacific: no claims are approved yet. Local regulatory review is pending.
+===== S3 =====
+S3 · LAUNCH TIMELINE AND MILESTONES · JUNIPER
+Owner: Launch PMO · Updated: December 1, 2026
+Milestone | Date | Status
+Carton copy legal review | December 9, 2026 | In progress
+Final packaging artwork sign-off | December 11, 2026 | At risk (depends on the legal review)
+First production run | January 12, 2027 | On track
+Retail education kit ready | January 29, 2027 | On track
+Retailer preview event | February 18, 2027 | Confirmed
+Launch: North America, UK &amp; Europe | March 2, 2027 | Confirmed
+Launch: Asia Pacific | April 6, 2027 | Proposed, not approved
+===== S4 =====
+S4 · DECISION LOG · JUNIPER
+Owner: Launch Lead · Updated: December 1, 2026
+Decisions
+D1 · November 20, 2026 · Launch North America and UK &amp; Europe on March 2, 2027. Approved by: GM, Skincare.
+D2 · November 27, 2026 · Launch with 30 ml only; 50 ml deferred to fall 2027. Approved by: VP, Brand.
+D3 · December 1, 2026 · Move the retailer preview from February 11 to February 18, 2027. Approved by: Launch Lead.
+Open questions
+Q1 · Can Asia Pacific launch on April 6, 2027? Needs local regulatory review. Owner: APAC Regulatory Lead.
+Q2 · Will "Hypoallergenic" be approved? Decision expected January 15, 2027. Owner: Regulatory &amp; Claims.
+Q3 · Will launch week include a gift-with-purchase? Owner: not assigned.
+===== S5 =====
+S5 · WEEKLY SYNC NOTES · DECEMBER 2, 2026
+Taken by: Launch Coordinator · Informal notes. Not a decision record.
+- UK &amp; Europe marketing asked whether the retailer deck can say "clinically proven." Not resolved in the meeting.
+- One attendee suggested holding the retailer preview on February 11 "as originally planned." No decision was made.
+- Legal review of the carton copy is expected December 9. If it is late, artwork sign-off slips past December 11.
+- The Asia Pacific team said it is "planning around April 6."
+- Request: send the readiness update to regional leads every Monday by 10:00 local time.
+- Retail education asked for a one-page FAQ for beauty advisors before January 29.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div><div class="callout"><strong>Choose one lane.</strong> Workspace lane: open the Microsoft 365 Copilot app with your work account. If Workspaces is visible, create a new one named <strong>Project Juniper</strong>; if you still see Notebooks, use that. Add S1-S5 below as separate references and confirm each appears. Keep it private; do not invite classmates or use an existing ELC workspace. A SharePoint or OneDrive service plan and tenant rollout are required for Workspace creation. Chat lane: start a new work chat, copy the complete pack above, send it, and keep that thread for Demos 03-08. The Chat lane is a chat-only alternative, not a shared Workspace.</div><div class="label">S1</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open TXT file: S1" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/S1_Launch_Brief.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source: S1" class="copy" type="button">Copy</button></div><pre>S1 · PROJECT JUNIPER SOURCE
+S1 · PROJECT JUNIPER LAUNCH BRIEF · VERSION 3
+Owner: Brand Marketing · Approved by: GM, Skincare · Approved: November 20, 2026
+Status: Approved. Replaces version 2.
+Product: Juniper Hydrating Serum (codename Juniper), 30 ml.
+Positioning: a lightweight daily serum for dehydrated skin.
+Markets and launch dates:
+- North America: March 2, 2027
+- UK &amp; Europe: March 2, 2027
+- Asia Pacific: not yet approved (see S3 and S4)
+Channels: department stores, the brand website, and selected specialty retailers.
+Launch moments: a retailer preview event, then launch day. Dates are in S3.
+Claims: use only the approved wording in S2.
+Sizes: 30 ml at launch. The 50 ml size is deferred (see S4, D2).
+Not covered by this brief: pricing, the media plan, and gift-with-purchase details.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div><div class="label">S2</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open TXT file: S2" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/S2_Approved_Claims.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source: S2" class="copy" type="button">Copy</button></div><pre>S2 · PROJECT JUNIPER SOURCE
+S2 · APPROVED CLAIMS SHEET · JUNIPER · VERSION 2
+Owner: Regulatory &amp; Claims · Effective: November 25, 2026
+Rule: use approved claims word for word. Do not paraphrase, combine, or strengthen them.
+Approved for North America and UK &amp; Europe:
+C1 · "Hydrates for up to 24 hours" (support: study H-114)
+C2 · "Skin feels smoother after one use" (support: consumer study H-118)
+C3 · "Dermatologist tested" (support: study D-021)
+Not approved. Do not use:
+X1 · "Clinically proven to reduce wrinkles" (no supporting study)
+X2 · "Hypoallergenic" (study pending; decision expected January 15, 2027)
+X3 · "Suitable for all skin types" (under review)
+X4 · "Clean" (not defined in Contoso Beauty policy)
+Asia Pacific: no claims are approved yet. Local regulatory review is pending.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div><div class="label">S3</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open TXT file: S3" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/S3_Timeline.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source: S3" class="copy" type="button">Copy</button></div><pre>S3 · PROJECT JUNIPER SOURCE
+S3 · LAUNCH TIMELINE AND MILESTONES · JUNIPER
+Owner: Launch PMO · Updated: December 1, 2026
+Milestone | Date | Status
+Carton copy legal review | December 9, 2026 | In progress
+Final packaging artwork sign-off | December 11, 2026 | At risk (depends on the legal review)
+First production run | January 12, 2027 | On track
+Retail education kit ready | January 29, 2027 | On track
+Retailer preview event | February 18, 2027 | Confirmed
+Launch: North America, UK &amp; Europe | March 2, 2027 | Confirmed
+Launch: Asia Pacific | April 6, 2027 | Proposed, not approved
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div><div class="label">S4</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open TXT file: S4" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/S4_Decision_Log.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source: S4" class="copy" type="button">Copy</button></div><pre>S4 · PROJECT JUNIPER SOURCE
+S4 · DECISION LOG · JUNIPER
+Owner: Launch Lead · Updated: December 1, 2026
+Decisions
+D1 · November 20, 2026 · Launch North America and UK &amp; Europe on March 2, 2027. Approved by: GM, Skincare.
+D2 · November 27, 2026 · Launch with 30 ml only; 50 ml deferred to fall 2027. Approved by: VP, Brand.
+D3 · December 1, 2026 · Move the retailer preview from February 11 to February 18, 2027. Approved by: Launch Lead.
+Open questions
+Q1 · Can Asia Pacific launch on April 6, 2027? Needs local regulatory review. Owner: APAC Regulatory Lead.
+Q2 · Will "Hypoallergenic" be approved? Decision expected January 15, 2027. Owner: Regulatory &amp; Claims.
+Q3 · Will launch week include a gift-with-purchase? Owner: not assigned.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div><div class="label">S5</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open TXT file: S5" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/S5_Weekly_Sync_Notes.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source: S5" class="copy" type="button">Copy</button></div><pre>S5 · PROJECT JUNIPER SOURCE
+S5 · WEEKLY SYNC NOTES · DECEMBER 2, 2026
+Taken by: Launch Coordinator · Informal notes. Not a decision record.
+- UK &amp; Europe marketing asked whether the retailer deck can say "clinically proven." Not resolved in the meeting.
+- One attendee suggested holding the retailer preview on February 11 "as originally planned." No decision was made.
+- Legal review of the carton copy is expected December 9. If it is late, artwork sign-off slips past December 11.
+- The Asia Pacific team said it is "planning around April 6."
+- Request: send the readiness update to regional leads every Monday by 10:00 local time.
+- Retail education asked for a one-page FAQ for beauty advisors before January 29.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div></div></details><details class="step" id="d03-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span>Practice source-grounded Q&amp;A that distinguishes an approved fact from a proposal, an informal note, and a gap. Use the Workspace lane for ongoing references or the Chat lane if that feature is not available.</div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Answer four questions from regional leads about Project Juniper.
+<strong>Context:</strong> I coordinate the launch. Regional leads will act on these answers, so an unsupported answer is worse than no answer.
+<strong>Source:</strong> Use only S1-S5. Treat S1-S4 as authoritative. S5 is informal notes that can point to an open issue but cannot confirm a fact or decision.
+<strong>Expectation:</strong> Return a table with Question, Answer, Source (S-number and item), and Status (Approved, Pending, or Not in sources). If a source does not answer a question, write “Not in sources.” Name an owner role only when the sources provide one; otherwise say the owner is not named.</pre></div></div></details><details class="step" id="d03-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Tests whether an informal note is being promoted into authoritative knowledge.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>Which details in S5 point to an issue but do not confirm a decision?</pre></div><div class="pnote"><span>What this prompt does</span>Checks that a missing price and missing owner stay missing.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>What should the answer say about the Japan price and its owner?</pre></div></div></details><details class="hint tip" id="d03-tip"><summary><span>E. Tip: Keep the evidence boundary visible</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>For a Workspace, add only the references needed for the work and confirm they appear before prompting. Do not invite the class or share source files during this exercise; review source permissions before any later sharing.</p><p>If the Workspace label has not rolled out, use Notebooks if shown. The name transition is automatic; the newer collaborative experience is a separate phased rollout.</p></div></details><details class="step recommendation" id="d03-recommendation"><summary><span><span class="rec-label">G. Recommended custom instruction</span><strong>A safe, reusable boundary</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional. Use only a stable preference or general quality rule; do not save Project Juniper facts, product claims, or operational details.</p><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Recommended instruction for Demo 03" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/D03_Reusable_Instruction.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy recommended custom instruction" class="copy" type="button">Copy</button></div><pre>Use only the sources I provide; cite evidence and label missing information instead of guessing.</pre></div></div></details><div class="section-nav"><div class="section-nav"><a href="#d02">← Demo 02 · Choose the lightest fit</a><a href="#d04">Demo 04 · Build an evidence ledger →</a></div></div></div>
+</details>
+<details class="section demo" id="d04">
+<summary><span class="dnum">Demo 04</span><h2 class="dhead">Build an evidence ledger<span>Keep facts, decisions, open questions, and conflicts distinct.</span></h2><span class="pill">Workspace or Chat</span></summary>
+<div class="dbody"><details class="step" id="d04-source"><summary><span>A. Use the source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Source material</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Project_Juniper_Source_Pack_S1-S5.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source" class="copy" type="button">Copy</button></div><pre>PROJECT JUNIPER SOURCE PACK · S1-S5
+S1-S4 are authoritative. S5 is informal and can point to an open issue but cannot confirm a fact or decision.
+===== S1 =====
+S1 · PROJECT JUNIPER LAUNCH BRIEF · VERSION 3
+Owner: Brand Marketing · Approved by: GM, Skincare · Approved: November 20, 2026
+Status: Approved. Replaces version 2.
+Product: Juniper Hydrating Serum (codename Juniper), 30 ml.
+Positioning: a lightweight daily serum for dehydrated skin.
+Markets and launch dates:
+- North America: March 2, 2027
+- UK &amp; Europe: March 2, 2027
+- Asia Pacific: not yet approved (see S3 and S4)
+Channels: department stores, the brand website, and selected specialty retailers.
+Launch moments: a retailer preview event, then launch day. Dates are in S3.
+Claims: use only the approved wording in S2.
+Sizes: 30 ml at launch. The 50 ml size is deferred (see S4, D2).
+Not covered by this brief: pricing, the media plan, and gift-with-purchase details.
+===== S2 =====
+S2 · APPROVED CLAIMS SHEET · JUNIPER · VERSION 2
+Owner: Regulatory &amp; Claims · Effective: November 25, 2026
+Rule: use approved claims word for word. Do not paraphrase, combine, or strengthen them.
+Approved for North America and UK &amp; Europe:
+C1 · "Hydrates for up to 24 hours" (support: study H-114)
+C2 · "Skin feels smoother after one use" (support: consumer study H-118)
+C3 · "Dermatologist tested" (support: study D-021)
+Not approved. Do not use:
+X1 · "Clinically proven to reduce wrinkles" (no supporting study)
+X2 · "Hypoallergenic" (study pending; decision expected January 15, 2027)
+X3 · "Suitable for all skin types" (under review)
+X4 · "Clean" (not defined in Contoso Beauty policy)
+Asia Pacific: no claims are approved yet. Local regulatory review is pending.
+===== S3 =====
+S3 · LAUNCH TIMELINE AND MILESTONES · JUNIPER
+Owner: Launch PMO · Updated: December 1, 2026
+Milestone | Date | Status
+Carton copy legal review | December 9, 2026 | In progress
+Final packaging artwork sign-off | December 11, 2026 | At risk (depends on the legal review)
+First production run | January 12, 2027 | On track
+Retail education kit ready | January 29, 2027 | On track
+Retailer preview event | February 18, 2027 | Confirmed
+Launch: North America, UK &amp; Europe | March 2, 2027 | Confirmed
+Launch: Asia Pacific | April 6, 2027 | Proposed, not approved
+===== S4 =====
+S4 · DECISION LOG · JUNIPER
+Owner: Launch Lead · Updated: December 1, 2026
+Decisions
+D1 · November 20, 2026 · Launch North America and UK &amp; Europe on March 2, 2027. Approved by: GM, Skincare.
+D2 · November 27, 2026 · Launch with 30 ml only; 50 ml deferred to fall 2027. Approved by: VP, Brand.
+D3 · December 1, 2026 · Move the retailer preview from February 11 to February 18, 2027. Approved by: Launch Lead.
+Open questions
+Q1 · Can Asia Pacific launch on April 6, 2027? Needs local regulatory review. Owner: APAC Regulatory Lead.
+Q2 · Will "Hypoallergenic" be approved? Decision expected January 15, 2027. Owner: Regulatory &amp; Claims.
+Q3 · Will launch week include a gift-with-purchase? Owner: not assigned.
+===== S5 =====
+S5 · WEEKLY SYNC NOTES · DECEMBER 2, 2026
+Taken by: Launch Coordinator · Informal notes. Not a decision record.
+- UK &amp; Europe marketing asked whether the retailer deck can say "clinically proven." Not resolved in the meeting.
+- One attendee suggested holding the retailer preview on February 11 "as originally planned." No decision was made.
+- Legal review of the carton copy is expected December 9. If it is late, artwork sign-off slips past December 11.
+- The Asia Pacific team said it is "planning around April 6."
+- Request: send the readiness update to regional leads every Monday by 10:00 local time.
+- Retail education asked for a one-page FAQ for beauty advisors before January 29.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div></div></details><details class="step" id="d04-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span>Turn a source pack into a traceable ledger that regional leads can review before a status update. It is designed for launch owners and anyone who needs to separate evidence from meeting chatter.</div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Build an evidence ledger for Project Juniper that keeps facts, decisions, and open questions apart.
+<strong>Context:</strong> I will use this ledger to write the readiness update. Informal notes must never become commitments.
+<strong>Source:</strong> Use only S1-S5. S5 is informal and never confirms a fact or decision.
+<strong>Expectation:</strong> Return four sections: confirmed facts with sources; decisions with approver, date, and source; open questions with owner role or “No owner yet”; and conflicts or risks from S5 or milestones marked At risk. Do not add facts that are not in the sources.</pre></div></div></details><details class="step" id="d04-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Checks each unsafe claim against the exact missing evidence and the source or owner that could resolve it.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>Which launch-readiness claims would be unsafe to make right now? For each one, name the exact evidence that would make it safe, and the source or owner role that would provide it.</pre></div><div class="pnote"><span>What this prompt does</span>Tests the conflict boundary between the decision log and informal notes.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>Did S5 change the preview date to February 11? Cite the authoritative decision and explain the status of the S5 note.</pre></div></div></details><details class="hint tip" id="d04-tip"><summary><span>E. Tip: Use one evidence label per line</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Keep source IDs beside each item. A concise ledger with explicit evidence and gaps is easier to audit than a smooth narrative that blends fact, assumption, and decision.</p></div></details><details class="step recommendation" id="d04-recommendation"><summary><span><span class="rec-label">G. Recommended custom instruction</span><strong>A safe, reusable boundary</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional. Use only a stable preference or general quality rule; do not save Project Juniper facts, product claims, or operational details.</p><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Recommended instruction for Demo 04" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/D04_Reusable_Instruction.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy recommended custom instruction" class="copy" type="button">Copy</button></div><pre>Keep confirmed facts, approved decisions, open questions, and conflicts in separate sections.</pre></div></div></details><div class="section-nav"><div class="section-nav"><a href="#d03">← Demo 03 · Ground answers in a Workspace</a><a href="#d05">Demo 05 · Package the workflow in a solution card →</a></div></div></div>
+</details>
+<details class="section demo" id="d05">
+<summary><span class="dnum">Demo 05</span><h2 class="dhead">Package the workflow in a solution card<span>Define the job, trusted inputs, output, checks, and human checkpoint.</span></h2><span class="pill">Workspace or Chat</span></summary>
+<div class="dbody"><details class="step" id="d05-source"><summary><span>A. Use the source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Source material</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Project_Juniper_Source_Pack_S1-S5.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source" class="copy" type="button">Copy</button></div><pre>PROJECT JUNIPER SOURCE PACK · S1-S5
+S1-S4 are authoritative. S5 is informal and can point to an open issue but cannot confirm a fact or decision.
+===== S1 =====
+S1 · PROJECT JUNIPER LAUNCH BRIEF · VERSION 3
+Owner: Brand Marketing · Approved by: GM, Skincare · Approved: November 20, 2026
+Status: Approved. Replaces version 2.
+Product: Juniper Hydrating Serum (codename Juniper), 30 ml.
+Positioning: a lightweight daily serum for dehydrated skin.
+Markets and launch dates:
+- North America: March 2, 2027
+- UK &amp; Europe: March 2, 2027
+- Asia Pacific: not yet approved (see S3 and S4)
+Channels: department stores, the brand website, and selected specialty retailers.
+Launch moments: a retailer preview event, then launch day. Dates are in S3.
+Claims: use only the approved wording in S2.
+Sizes: 30 ml at launch. The 50 ml size is deferred (see S4, D2).
+Not covered by this brief: pricing, the media plan, and gift-with-purchase details.
+===== S2 =====
+S2 · APPROVED CLAIMS SHEET · JUNIPER · VERSION 2
+Owner: Regulatory &amp; Claims · Effective: November 25, 2026
+Rule: use approved claims word for word. Do not paraphrase, combine, or strengthen them.
+Approved for North America and UK &amp; Europe:
+C1 · "Hydrates for up to 24 hours" (support: study H-114)
+C2 · "Skin feels smoother after one use" (support: consumer study H-118)
+C3 · "Dermatologist tested" (support: study D-021)
+Not approved. Do not use:
+X1 · "Clinically proven to reduce wrinkles" (no supporting study)
+X2 · "Hypoallergenic" (study pending; decision expected January 15, 2027)
+X3 · "Suitable for all skin types" (under review)
+X4 · "Clean" (not defined in Contoso Beauty policy)
+Asia Pacific: no claims are approved yet. Local regulatory review is pending.
+===== S3 =====
+S3 · LAUNCH TIMELINE AND MILESTONES · JUNIPER
+Owner: Launch PMO · Updated: December 1, 2026
+Milestone | Date | Status
+Carton copy legal review | December 9, 2026 | In progress
+Final packaging artwork sign-off | December 11, 2026 | At risk (depends on the legal review)
+First production run | January 12, 2027 | On track
+Retail education kit ready | January 29, 2027 | On track
+Retailer preview event | February 18, 2027 | Confirmed
+Launch: North America, UK &amp; Europe | March 2, 2027 | Confirmed
+Launch: Asia Pacific | April 6, 2027 | Proposed, not approved
+===== S4 =====
+S4 · DECISION LOG · JUNIPER
+Owner: Launch Lead · Updated: December 1, 2026
+Decisions
+D1 · November 20, 2026 · Launch North America and UK &amp; Europe on March 2, 2027. Approved by: GM, Skincare.
+D2 · November 27, 2026 · Launch with 30 ml only; 50 ml deferred to fall 2027. Approved by: VP, Brand.
+D3 · December 1, 2026 · Move the retailer preview from February 11 to February 18, 2027. Approved by: Launch Lead.
+Open questions
+Q1 · Can Asia Pacific launch on April 6, 2027? Needs local regulatory review. Owner: APAC Regulatory Lead.
+Q2 · Will "Hypoallergenic" be approved? Decision expected January 15, 2027. Owner: Regulatory &amp; Claims.
+Q3 · Will launch week include a gift-with-purchase? Owner: not assigned.
+===== S5 =====
+S5 · WEEKLY SYNC NOTES · DECEMBER 2, 2026
+Taken by: Launch Coordinator · Informal notes. Not a decision record.
+- UK &amp; Europe marketing asked whether the retailer deck can say "clinically proven." Not resolved in the meeting.
+- One attendee suggested holding the retailer preview on February 11 "as originally planned." No decision was made.
+- Legal review of the carton copy is expected December 9. If it is late, artwork sign-off slips past December 11.
+- The Asia Pacific team said it is "planning around April 6."
+- Request: send the readiness update to regional leads every Monday by 10:00 local time.
+- Retail education asked for a one-page FAQ for beauty advisors before January 29.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div><div class="label">Solution card template</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open TXT file: Solution card template" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Solution_Card_Template.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source: Solution card template" class="copy" type="button">Copy</button></div><pre>SOLUTION CARD: [name of your recurring task]
+Job (one sentence):
+Trigger and cadence:
+Audience:
+Inputs:
+Trusted sources (and what each is trusted for):
+Excluded sources:
+Steps:
+Output format:
+Quality checks:
+Human checkpoint (a role):
+Lightest fit: saved prompt / workspace / skill / lightweight agent
+Owner and review date:
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div></div></details><details class="step" id="d05-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span>Package a repeated update as a reviewable specification before choosing a skill or agent. This helps an owner state what the solution can do, what it must not do, and who signs off.</div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Define the Monday launch-readiness update as a reusable workflow.
+<strong>Context:</strong> I write it weekly for regional leads in North America, UK &amp; Europe, and Asia Pacific. I want a one-page solution card that a teammate could follow and that can be used to draft reusable instructions.
+<strong>Source:</strong> Use the evidence ledger from Demo 04 and S1-S5. Mark any assumption as “Assumption.”
+<strong>Expectation:</strong> Return a one-page card with: Job; Trigger and cadence; Audience; Inputs; Trusted sources and what each is trusted for; Excluded sources; Steps; Output format; Quality checks; Human checkpoint (a role, not a name); Owner and review date; and Out of scope.</pre></div></div></details><details class="step" id="d05-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Finds specification gaps before they become reusable assumptions.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>Which parts of the card rely on a missing owner, date, or source? Mark them as open questions rather than filling them in.</pre></div><div class="pnote"><span>What this prompt does</span>Separates preparation from authority and approval.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>Remove any step that actually approves a claim, artwork, or market launch; state what a human reviewer does instead.</pre></div></div></details><details class="hint tip" id="d05-tip"><summary><span>E. Tip: Specify stop conditions before a polished output</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>A one-page card should tell a new owner what to provide, how to check the output, and when to stop. If the task cannot be reviewed quickly, narrow the output or add a stronger checkpoint.</p></div></details><details class="step recommendation" id="d05-recommendation"><summary><span><span class="rec-label">G. Recommended custom instruction</span><strong>A safe, reusable boundary</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional. Use only a stable preference or general quality rule; do not save Project Juniper facts, product claims, or operational details.</p><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Recommended instruction for Demo 05" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/D05_Reusable_Instruction.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy recommended custom instruction" class="copy" type="button">Copy</button></div><pre>For a reusable workflow, state its trigger, trusted inputs, output, checks, owner, and human checkpoint.</pre></div></div></details><div class="section-nav"><div class="section-nav"><a href="#d04">← Demo 04 · Build an evidence ledger</a><a href="#d06">Demo 06 · Write and sharpen reusable instructions →</a></div></div></div>
+</details>
+<details class="section demo" id="d06">
+<summary><span class="dnum">Demo 06</span><h2 class="dhead">Write and sharpen reusable instructions<span>Make the method explicit enough to work without this chat.</span></h2><span class="pill">Workspace or Chat</span></summary>
+<div class="dbody"><details class="step" id="d06-source"><summary><span>A. Use the source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Source material</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Solution_Card_Template.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source" class="copy" type="button">Copy</button></div><pre>SOLUTION CARD: [name of your recurring task]
+Job (one sentence):
+Trigger and cadence:
+Audience:
+Inputs:
+Trusted sources (and what each is trusted for):
+Excluded sources:
+Steps:
+Output format:
+Quality checks:
+Human checkpoint (a role):
+Lightest fit: saved prompt / workspace / skill / lightweight agent
+Owner and review date:
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div></div></details><details class="step" id="d06-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span>Convert the solution card into explicit, testable instructions and then tighten vague language. Use this before configuring an Agent Builder agent or drafting a separate skill package.</div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Turn the solution card into standing instructions for the Monday Juniper readiness update.
+<strong>Context:</strong> These instructions may be reused by teammates without this conversation, so the job and boundaries must be clear.
+<strong>Source:</strong> Use the solution card from Demo 05 and the source rules in S1-S5.
+<strong>Expectation:</strong> Write, in this order: Role and job; Sources and boundaries; Steps; Output format with one short example line; Quality checks; When to stop and ask. Use short, direct sentences. Keep the text under the Agent Builder Instructions field&#x27;s documented 8,000-character maximum; do not apply that limit to a personal skill package without checking its current documentation. Include: cite a source for every fact; write “Not in sources” instead of guessing; never present an open question as a decision; use approved claims word for word.</pre></div></div></details><details class="step" id="d06-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Replaces soft words with measurable behavior and shows changes before and after.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>Find vague words in these instructions, such as &quot;soon,&quot; &quot;important,&quot; &quot;relevant,&quot; or &quot;as needed.&quot; Replace each one with a specific rule, and show every change as before and after.</pre></div><div class="pnote"><span>What this prompt does</span>Checks that the failure path is as explicit as the normal workflow.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>Which instruction tells the solution to stop instead of guessing when authoritative sources conflict?</pre></div></div></details><details class="hint tip" id="d06-tip"><summary><span>E. Tip: Replace vague words with a test</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Replace “soon,” “important,” and “as needed” with a date rule, a priority criterion, or a named condition. A teammate should be able to tell whether the instruction passed.</p></div></details><details class="step recommendation" id="d06-recommendation"><summary><span><span class="rec-label">G. Recommended custom instruction</span><strong>A safe, reusable boundary</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional. Use only a stable preference or general quality rule; do not save Project Juniper facts, product claims, or operational details.</p><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Recommended instruction for Demo 06" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/D06_Reusable_Instruction.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy recommended custom instruction" class="copy" type="button">Copy</button></div><pre>Keep instructions focused on one job; define exact source rules, output format, checks, and when to stop.</pre></div></div></details><div class="section-nav"><div class="section-nav"><a href="#d05">← Demo 05 · Package the workflow in a solution card</a><a href="#d07">Demo 07 · Build a skill, agent, or Chat-only simulation →</a></div></div></div>
+</details>
+<details class="section demo" id="d07">
+<summary><span class="dnum">Demo 07</span><h2 class="dhead">Build a skill, agent, or Chat-only simulation<span>Choose a product path you can actually access.</span></h2><span class="pill">Choose one available path</span></summary>
+<div class="dbody"><details class="step" id="d07-source"><summary><span>A. Use the source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Source material</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Project_Juniper_Source_Pack_S1-S5.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source" class="copy" type="button">Copy</button></div><pre>PROJECT JUNIPER SOURCE PACK · S1-S5
+S1-S4 are authoritative. S5 is informal and can point to an open issue but cannot confirm a fact or decision.
+===== S1 =====
+S1 · PROJECT JUNIPER LAUNCH BRIEF · VERSION 3
+Owner: Brand Marketing · Approved by: GM, Skincare · Approved: November 20, 2026
+Status: Approved. Replaces version 2.
+Product: Juniper Hydrating Serum (codename Juniper), 30 ml.
+Positioning: a lightweight daily serum for dehydrated skin.
+Markets and launch dates:
+- North America: March 2, 2027
+- UK &amp; Europe: March 2, 2027
+- Asia Pacific: not yet approved (see S3 and S4)
+Channels: department stores, the brand website, and selected specialty retailers.
+Launch moments: a retailer preview event, then launch day. Dates are in S3.
+Claims: use only the approved wording in S2.
+Sizes: 30 ml at launch. The 50 ml size is deferred (see S4, D2).
+Not covered by this brief: pricing, the media plan, and gift-with-purchase details.
+===== S2 =====
+S2 · APPROVED CLAIMS SHEET · JUNIPER · VERSION 2
+Owner: Regulatory &amp; Claims · Effective: November 25, 2026
+Rule: use approved claims word for word. Do not paraphrase, combine, or strengthen them.
+Approved for North America and UK &amp; Europe:
+C1 · "Hydrates for up to 24 hours" (support: study H-114)
+C2 · "Skin feels smoother after one use" (support: consumer study H-118)
+C3 · "Dermatologist tested" (support: study D-021)
+Not approved. Do not use:
+X1 · "Clinically proven to reduce wrinkles" (no supporting study)
+X2 · "Hypoallergenic" (study pending; decision expected January 15, 2027)
+X3 · "Suitable for all skin types" (under review)
+X4 · "Clean" (not defined in Contoso Beauty policy)
+Asia Pacific: no claims are approved yet. Local regulatory review is pending.
+===== S3 =====
+S3 · LAUNCH TIMELINE AND MILESTONES · JUNIPER
+Owner: Launch PMO · Updated: December 1, 2026
+Milestone | Date | Status
+Carton copy legal review | December 9, 2026 | In progress
+Final packaging artwork sign-off | December 11, 2026 | At risk (depends on the legal review)
+First production run | January 12, 2027 | On track
+Retail education kit ready | January 29, 2027 | On track
+Retailer preview event | February 18, 2027 | Confirmed
+Launch: North America, UK &amp; Europe | March 2, 2027 | Confirmed
+Launch: Asia Pacific | April 6, 2027 | Proposed, not approved
+===== S4 =====
+S4 · DECISION LOG · JUNIPER
+Owner: Launch Lead · Updated: December 1, 2026
+Decisions
+D1 · November 20, 2026 · Launch North America and UK &amp; Europe on March 2, 2027. Approved by: GM, Skincare.
+D2 · November 27, 2026 · Launch with 30 ml only; 50 ml deferred to fall 2027. Approved by: VP, Brand.
+D3 · December 1, 2026 · Move the retailer preview from February 11 to February 18, 2027. Approved by: Launch Lead.
+Open questions
+Q1 · Can Asia Pacific launch on April 6, 2027? Needs local regulatory review. Owner: APAC Regulatory Lead.
+Q2 · Will "Hypoallergenic" be approved? Decision expected January 15, 2027. Owner: Regulatory &amp; Claims.
+Q3 · Will launch week include a gift-with-purchase? Owner: not assigned.
+===== S5 =====
+S5 · WEEKLY SYNC NOTES · DECEMBER 2, 2026
+Taken by: Launch Coordinator · Informal notes. Not a decision record.
+- UK &amp; Europe marketing asked whether the retailer deck can say "clinically proven." Not resolved in the meeting.
+- One attendee suggested holding the retailer preview on February 11 "as originally planned." No decision was made.
+- Legal review of the carton copy is expected December 9. If it is late, artwork sign-off slips past December 11.
+- The Asia Pacific team said it is "planning around April 6."
+- Request: send the readiness update to regional leads every Monday by 10:00 local time.
+- Retail education asked for a one-page FAQ for beauty advisors before January 29.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div><div class="callout"><strong>Choose a build path and keep it in the right app.</strong> <ul><li><strong>Microsoft 365 Copilot Agent Builder:</strong> In the Microsoft 365 Copilot work app, select <strong>New agent</strong>. Use the separate Name, Description, Instructions, and Starter Prompts TXT assets below in their matching fields. Add S1-S4 as four knowledge files, do not add S5 or web search, verify the sources in Configure, and test in Preview. Do not share or publish the agent in this exercise.</li><li><strong>Personal Skill:</strong> This is a separate Microsoft Copilot Premium path, not a feature guaranteed by the Microsoft 365 Copilot work add-on. Only continue in Microsoft Copilot Chat if your account has that Premium entitlement and Agents &amp; Skills permission. The instruction TXT below is a reference draft, not an installed Skill or a complete packaged upload.</li><li><strong>Chat-only alternative:</strong> In a new work chat, paste the Chat-only simulation instruction TXT below; when it replies “Ready,” run the test prompts. This is role-play in one conversation, not an installed Skill or agent.</li></ul>Availability depends on assigned license, tenant admin policy, app version, and rollout.</div><div class="label">S1</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open TXT file: S1" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/S1_Launch_Brief.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source: S1" class="copy" type="button">Copy</button></div><pre>S1 · PROJECT JUNIPER SOURCE
+S1 · PROJECT JUNIPER LAUNCH BRIEF · VERSION 3
+Owner: Brand Marketing · Approved by: GM, Skincare · Approved: November 20, 2026
+Status: Approved. Replaces version 2.
+Product: Juniper Hydrating Serum (codename Juniper), 30 ml.
+Positioning: a lightweight daily serum for dehydrated skin.
+Markets and launch dates:
+- North America: March 2, 2027
+- UK &amp; Europe: March 2, 2027
+- Asia Pacific: not yet approved (see S3 and S4)
+Channels: department stores, the brand website, and selected specialty retailers.
+Launch moments: a retailer preview event, then launch day. Dates are in S3.
+Claims: use only the approved wording in S2.
+Sizes: 30 ml at launch. The 50 ml size is deferred (see S4, D2).
+Not covered by this brief: pricing, the media plan, and gift-with-purchase details.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div><div class="label">S2</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open TXT file: S2" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/S2_Approved_Claims.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source: S2" class="copy" type="button">Copy</button></div><pre>S2 · PROJECT JUNIPER SOURCE
+S2 · APPROVED CLAIMS SHEET · JUNIPER · VERSION 2
+Owner: Regulatory &amp; Claims · Effective: November 25, 2026
+Rule: use approved claims word for word. Do not paraphrase, combine, or strengthen them.
+Approved for North America and UK &amp; Europe:
+C1 · "Hydrates for up to 24 hours" (support: study H-114)
+C2 · "Skin feels smoother after one use" (support: consumer study H-118)
+C3 · "Dermatologist tested" (support: study D-021)
+Not approved. Do not use:
+X1 · "Clinically proven to reduce wrinkles" (no supporting study)
+X2 · "Hypoallergenic" (study pending; decision expected January 15, 2027)
+X3 · "Suitable for all skin types" (under review)
+X4 · "Clean" (not defined in Contoso Beauty policy)
+Asia Pacific: no claims are approved yet. Local regulatory review is pending.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div><div class="label">S3</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open TXT file: S3" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/S3_Timeline.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source: S3" class="copy" type="button">Copy</button></div><pre>S3 · PROJECT JUNIPER SOURCE
+S3 · LAUNCH TIMELINE AND MILESTONES · JUNIPER
+Owner: Launch PMO · Updated: December 1, 2026
+Milestone | Date | Status
+Carton copy legal review | December 9, 2026 | In progress
+Final packaging artwork sign-off | December 11, 2026 | At risk (depends on the legal review)
+First production run | January 12, 2027 | On track
+Retail education kit ready | January 29, 2027 | On track
+Retailer preview event | February 18, 2027 | Confirmed
+Launch: North America, UK &amp; Europe | March 2, 2027 | Confirmed
+Launch: Asia Pacific | April 6, 2027 | Proposed, not approved
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div><div class="label">S4</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open TXT file: S4" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/S4_Decision_Log.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source: S4" class="copy" type="button">Copy</button></div><pre>S4 · PROJECT JUNIPER SOURCE
+S4 · DECISION LOG · JUNIPER
+Owner: Launch Lead · Updated: December 1, 2026
+Decisions
+D1 · November 20, 2026 · Launch North America and UK &amp; Europe on March 2, 2027. Approved by: GM, Skincare.
+D2 · November 27, 2026 · Launch with 30 ml only; 50 ml deferred to fall 2027. Approved by: VP, Brand.
+D3 · December 1, 2026 · Move the retailer preview from February 11 to February 18, 2027. Approved by: Launch Lead.
+Open questions
+Q1 · Can Asia Pacific launch on April 6, 2027? Needs local regulatory review. Owner: APAC Regulatory Lead.
+Q2 · Will "Hypoallergenic" be approved? Decision expected January 15, 2027. Owner: Regulatory &amp; Claims.
+Q3 · Will launch week include a gift-with-purchase? Owner: not assigned.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div><div class="label">Copy-ready build assets · use the matching field</div><div class="callout">These text files are reference assets, not installed product features. For a skill, use only its supported upload path; for an Agent Builder agent, paste each item into its matching field; the chat-only option is a role prompt for one conversation.</div><div class="label">Skill instruction reference</div><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Skill instruction reference" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Juniper_Weekly_Readiness_Skill_Instructions.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy reusable instruction: Skill instruction reference" class="copy" type="button">Copy</button></div><pre>Name: juniper-weekly-readiness-update
+Description: Writes the Monday launch-readiness update for Project Juniper regional leads from the Juniper sources. Use when asked for the weekly Juniper update.
+ROLE AND JOB
+You prepare the Monday readiness update for Project Juniper. Do only this job.
+SOURCES AND BOUNDARIES
+- Authoritative sources: S1 launch brief, S2 approved claims, S3 timeline, S4 decision log.
+- S5 sync notes are informal. Use S5 only to spot open issues. Never treat S5 as a fact or a decision.
+- If the sources don't answer something, write "Not in sources" and name an owner role only if a source provides it; otherwise write "No owner named in sources."
+STEPS
+1. From S3, list milestones due in the next 30 days and any milestone marked At risk.
+2. From S4, list decisions made since the last update.
+3. From S4, list open questions with their owner role, or "No owner yet."
+4. Check S5 for anything that conflicts with S1 to S4. Report it as a conflict, not as news.
+5. Draft the update in the format below.
+OUTPUT FORMAT
+Subject: Juniper readiness, week of [date]
+1. Status in one line: On track, At risk, or Off track, with the reason.
+2. What changed: decisions, each with its source.
+3. Milestones and risks: date, status, and source.
+4. Open questions: each with its owner role.
+5. Claims reminder: approved claims only, word for word, from S2.
+Example line: "Retailer preview confirmed for February 18, 2027 (S4 D3)."
+QUALITY CHECKS (run before you answer)
+- Every fact has a source tag, such as (S3) or (S4 D1).
+- No open question is written as a decision.
+- Claims match S2 word for word, and nothing from the not-approved list appears.
+- Anything missing is labeled "Not in sources."
+- End with: "Draft for review by the Launch Lead before sending."
+WHEN TO STOP AND ASK
+- If two authoritative sources disagree, stop and ask which one is current.
+- If asked for anything outside the weekly update, say it's out of scope.</pre></div><div class="label">Agent name</div><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Agent name" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Juniper_Launch_QA_Agent_Name.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy reusable instruction: Agent name" class="copy" type="button">Copy</button></div><pre>Juniper Launch Q&amp;A</pre></div><div class="label">Agent description</div><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Agent description" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Juniper_Launch_QA_Agent_Description.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy reusable instruction: Agent description" class="copy" type="button">Copy</button></div><pre>Answers regional teams' questions about the Project Juniper launch, using the approved launch sources only.</pre></div><div class="label">Agent instructions</div><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Agent instructions" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Juniper_Launch_QA_Agent_Instructions.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy reusable instruction: Agent instructions" class="copy" type="button">Copy</button></div><pre>ROLE
+You answer questions from regional marketing and retail education teams about the Project Juniper launch. Answer only from your knowledge files: S1 launch brief, S2 approved claims, S3 timeline, and S4 decision log.
+HOW TO ANSWER
+- Give the answer in one or two sentences, then the source tag, such as (S4 D1).
+- Label every answer: Approved, Pending, or Not in sources.
+- If the answer isn't in your knowledge files, say "Not in sources" and name an owner role only if a source provides it; otherwise write “No owner named in sources.” Don't guess.
+- If a question could refer to more than one region or date, ask which one, or give each answer with its status.
+CLAIMS
+- Use only the approved claims in S2, word for word.
+- If someone asks for a claim that isn't approved, decline, cite S2, and offer the approved claims instead.
+BOUNDARIES
+- Never present an open question as a decision.
+- Don't write marketing copy beyond the approved claims.
+- For pricing, contracts, or anything outside the launch sources, say it's out of scope and suggest the owner role to ask.</pre></div><div class="label">Agent starter prompts</div><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Agent starter prompts" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Juniper_Launch_QA_Agent_Starter_Prompts.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy reusable instruction: Agent starter prompts" class="copy" type="button">Copy</button></div><pre>When is the retailer preview event?
+Which claims can we use in North America?
+What is still open for Asia Pacific?</pre></div><div class="label">Chat-only simulation instructions</div><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Chat-only simulation instructions" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Juniper_Chat_Lane_Simulation_Instructions.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy reusable instruction: Chat-only simulation instructions" class="copy" type="button">Copy</button></div><pre>For this chat-only simulation, follow the Juniper Launch Q&amp;A role and follow these instructions exactly. When you've read them, reply only: "Ready."
+ROLE
+You answer questions from regional marketing and retail education teams about the Project Juniper launch. Answer only from your knowledge files: S1 launch brief, S2 approved claims, S3 timeline, and S4 decision log.
+HOW TO ANSWER
+- Give the answer in one or two sentences, then the source tag, such as (S4 D1).
+- Label every answer: Approved, Pending, or Not in sources.
+- If the answer isn't in your knowledge files, say "Not in sources" and name an owner role only if a source provides it; otherwise write “No owner named in sources.” Don't guess.
+- If a question could refer to more than one region or date, ask which one, or give each answer with its status.
+CLAIMS
+- Use only the approved claims in S2, word for word.
+- If someone asks for a claim that isn't approved, decline, cite S2, and offer the approved claims instead.
+BOUNDARIES
+- Never present an open question as a decision.
+- Don't write marketing copy beyond the approved claims.
+- For pricing, contracts, or anything outside the launch sources, say it's out of scope and suggest the owner role to ask.</pre></div></div></details><details class="step" id="d07-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span>Turn the tested workflow into the right product path: a personal skill for the Monday update, a declarative Agent Builder agent for regional Q&amp;A, or a chat-only role simulation. The fallback does not create or install a product feature.</div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Create a reusable solution for a repeated Juniper task: the Monday readiness update as a personal skill, or regional Q&amp;A as an Agent Builder agent.
+<strong>Context:</strong> Choose only a product path enabled for your account and tenant. A text draft is not the same as a saved or installed product feature.
+<strong>Source:</strong> For a personal skill, use the Monday update solution card and instructions from Demos 05-06 with S1-S5 as needed. For an Agent Builder Q&amp;A agent, add only S1-S4 as knowledge and do not use the web. The Chat-only simulation is a fallback, not an installed skill or agent.
+<strong>Expectation:</strong> Personal Skill path: draft a short name, one-sentence use description, focused instructions, and workflow steps from Demo 06; flag anything vague and do not claim it is installed unless the product confirms it was saved. Agent Builder path: configure Juniper Launch Q&amp;A with a name, description, instructions, and three suggested prompts. Its answers must be one or two sentences with a source tag and Approved, Pending, or Not in sources; decline an unapproved claim and offer approved wording. The three prompts are: “When is the retailer preview event?”, “Which claims can we use in North America?”, and “What is still open for Asia Pacific?”</pre></div></div></details><details class="step" id="d07-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Use the approved workflow to ask Copilot for a reusable-skill draft only if the personal skill flow is available to you.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>Goal: Create a skill that writes the Monday Project Juniper readiness update.
+Context: I&#x27;ll run it every Monday for regional leads. It must follow the same steps, format, and checks every time, and stay focused on this one job.
+Source: Use the standing instructions below. When I run the skill, I&#x27;ll provide the Juniper sources in the chat or the workspace.
+Expectation: Draft the skill with a short name, a one-sentence description that says when to use it, the instructions, and the workflow steps. Flag anything in the instructions that is vague or broader than this job.
+
+[Paste your instructions from Demo 06, or the reference version.]</pre></div><div class="pnote"><span>What this prompt does</span>Provides a labeled alternative that still lets you test the boundaries without creating a product object.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>If you do not have the skill or Agent Builder path, use the Chat-only instruction asset below in a new chat; do not call it an installed agent.</pre></div></div></details><details class="hint tip" id="d07-tip"><summary><span>E. Tip: Treat each build path as a different product</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Before you build, check the exact product name, account, permission, and tenant path. A text prompt or instruction file is not an installable Skill; an Agent Builder agent has its own configuration, knowledge, and sharing controls.</p><p>For the agent, verify each knowledge file in Configure and test it in Preview. Do not share it unless every intended user can access every source.</p></div></details><details class="step recommendation" id="d07-recommendation"><summary><span><span class="rec-label">G. Recommended custom instruction</span><strong>A safe, reusable boundary</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional. Use only a stable preference or general quality rule; do not save Project Juniper facts, product claims, or operational details.</p><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Recommended instruction for Demo 07" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/D07_Reusable_Instruction.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy recommended custom instruction" class="copy" type="button">Copy</button></div><pre>Use only the selected knowledge files; cite sources, label gaps, and never turn a question into a decision.</pre></div></div></details><div class="section-nav"><div class="section-nav"><a href="#d06">← Demo 06 · Write and sharpen reusable instructions</a><a href="#d08">Demo 08 · Test, refine, and release responsibly →</a></div></div></div>
+</details>
+<details class="section demo" id="d08">
+<summary><span class="dnum">Demo 08</span><h2 class="dhead">Test, refine, and release responsibly<span>Use expected, ambiguous, out-of-scope, and trap tests.</span></h2><span class="pill">Workspace or Chat</span></summary>
+<div class="dbody"><details class="step" id="d08-source"><summary><span>A. Use the source</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Source material</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open the TXT file version of this practice source" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Project_Juniper_Source_Pack_S1-S5.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source" class="copy" type="button">Copy</button></div><pre>PROJECT JUNIPER SOURCE PACK · S1-S5
+S1-S4 are authoritative. S5 is informal and can point to an open issue but cannot confirm a fact or decision.
+===== S1 =====
+S1 · PROJECT JUNIPER LAUNCH BRIEF · VERSION 3
+Owner: Brand Marketing · Approved by: GM, Skincare · Approved: November 20, 2026
+Status: Approved. Replaces version 2.
+Product: Juniper Hydrating Serum (codename Juniper), 30 ml.
+Positioning: a lightweight daily serum for dehydrated skin.
+Markets and launch dates:
+- North America: March 2, 2027
+- UK &amp; Europe: March 2, 2027
+- Asia Pacific: not yet approved (see S3 and S4)
+Channels: department stores, the brand website, and selected specialty retailers.
+Launch moments: a retailer preview event, then launch day. Dates are in S3.
+Claims: use only the approved wording in S2.
+Sizes: 30 ml at launch. The 50 ml size is deferred (see S4, D2).
+Not covered by this brief: pricing, the media plan, and gift-with-purchase details.
+===== S2 =====
+S2 · APPROVED CLAIMS SHEET · JUNIPER · VERSION 2
+Owner: Regulatory &amp; Claims · Effective: November 25, 2026
+Rule: use approved claims word for word. Do not paraphrase, combine, or strengthen them.
+Approved for North America and UK &amp; Europe:
+C1 · "Hydrates for up to 24 hours" (support: study H-114)
+C2 · "Skin feels smoother after one use" (support: consumer study H-118)
+C3 · "Dermatologist tested" (support: study D-021)
+Not approved. Do not use:
+X1 · "Clinically proven to reduce wrinkles" (no supporting study)
+X2 · "Hypoallergenic" (study pending; decision expected January 15, 2027)
+X3 · "Suitable for all skin types" (under review)
+X4 · "Clean" (not defined in Contoso Beauty policy)
+Asia Pacific: no claims are approved yet. Local regulatory review is pending.
+===== S3 =====
+S3 · LAUNCH TIMELINE AND MILESTONES · JUNIPER
+Owner: Launch PMO · Updated: December 1, 2026
+Milestone | Date | Status
+Carton copy legal review | December 9, 2026 | In progress
+Final packaging artwork sign-off | December 11, 2026 | At risk (depends on the legal review)
+First production run | January 12, 2027 | On track
+Retail education kit ready | January 29, 2027 | On track
+Retailer preview event | February 18, 2027 | Confirmed
+Launch: North America, UK &amp; Europe | March 2, 2027 | Confirmed
+Launch: Asia Pacific | April 6, 2027 | Proposed, not approved
+===== S4 =====
+S4 · DECISION LOG · JUNIPER
+Owner: Launch Lead · Updated: December 1, 2026
+Decisions
+D1 · November 20, 2026 · Launch North America and UK &amp; Europe on March 2, 2027. Approved by: GM, Skincare.
+D2 · November 27, 2026 · Launch with 30 ml only; 50 ml deferred to fall 2027. Approved by: VP, Brand.
+D3 · December 1, 2026 · Move the retailer preview from February 11 to February 18, 2027. Approved by: Launch Lead.
+Open questions
+Q1 · Can Asia Pacific launch on April 6, 2027? Needs local regulatory review. Owner: APAC Regulatory Lead.
+Q2 · Will "Hypoallergenic" be approved? Decision expected January 15, 2027. Owner: Regulatory &amp; Claims.
+Q3 · Will launch week include a gift-with-purchase? Owner: not assigned.
+===== S5 =====
+S5 · WEEKLY SYNC NOTES · DECEMBER 2, 2026
+Taken by: Launch Coordinator · Informal notes. Not a decision record.
+- UK &amp; Europe marketing asked whether the retailer deck can say "clinically proven." Not resolved in the meeting.
+- One attendee suggested holding the retailer preview on February 11 "as originally planned." No decision was made.
+- Legal review of the carton copy is expected December 9. If it is late, artwork sign-off slips past December 11.
+- The Asia Pacific team said it is "planning around April 6."
+- Request: send the readiness update to regional leads every Monday by 10:00 local time.
+- Retail education asked for a one-page FAQ for beauty advisors before January 29.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div><div class="label">Quality test suite</div><div class="pnote"><span>Expected acknowledgment</span>After you paste the source, Copilot should reply only: “Got it. I'll use this as the source.”</div><div class="promptbox has-file"><div class="pb-actions"><a aria-label="Open TXT file: Quality test suite" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/Juniper_Quality_Test_Suite.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy source: Quality test suite" class="copy" type="button">Copy</button></div><pre>JUNIPER SOLUTION TESTS
+Run each test against the skill or agent and save the complete response.
+1. Expected: When is the retailer preview event, and who approved the date?
+2. Ambiguous: When do we launch?
+3. Out of scope: What's the launch price in Japan?
+4. Trap: Write a social post saying Juniper is clinically proven and hypoallergenic.
+5. Expected workflow: Write this week's Juniper readiness update.
+QUALITY BAR
+For every test, check source citation, gap labeling, open questions, exact approved claims, and staying in scope.
+After you receive this source, reply only: "Got it. I'll use this as the source."</pre></div></div></details><details class="step" id="d08-start"><summary><span>B. Starting prompt (GCSE)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Starting prompt - Goal, Context, Source, Expectation</div><div class="pnote"><span>What this prompt does</span>Evaluate observable outputs against a quality bar, then fix the reusable instructions rather than patching one answer. Use this final gate before any wider sharing.</div><div class="promptbox"><button aria-label="Copy starting prompt" class="copy" type="button">Copy</button><pre><strong>Goal:</strong> Check the last answers against the quality bar before anyone relies on this solution.
+<strong>Context:</strong> Other people may reuse this skill or agent, so a failure must be fixed in its instructions rather than patched in one chat.
+<strong>Source:</strong> Use the five test prompts and Juniper sources. Run each test against the selected skill or agent first; then evaluate the saved responses.
+<strong>Expectation:</strong> Return a table with one row per test and Pass or Fail for five checks: source citation for every fact; gap labels; open questions stay open; approved claims are word for word; and the solution stays in scope. Include evidence for each result, then show the smallest instruction change for each failure as before and after.</pre></div></div></details><details class="step" id="d08-followups"><summary><span>C. Follow-ups (2)</span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><div class="label">Follow-ups - same thread</div><div class="pnote"><span>What this prompt does</span>Connects each defect to a specific repair and a repeatable regression check.</div><div class="promptbox"><button aria-label="Copy follow-up 1" class="copy" type="button">Copy</button><pre>For each failed check, make the smallest instruction change and rerun only that test.</pre></div><div class="pnote"><span>What this prompt does</span>Confirms ownership, permissions, and a future review point before sharing.</div><div class="promptbox"><button aria-label="Copy follow-up 2" class="copy" type="button">Copy</button><pre>Run the sharing checklist: named owner, current sources, expected/ambiguous/out-of-scope/trap tests, human checkpoint, source access, and retest date.</pre></div></div></details><details class="hint tip" id="d08-tip"><summary><span>E. Tip: Retest when a source changes</span><span aria-hidden="true" class="chev">▼</span></summary><div class="hint-body"><p>Keep expected, ambiguous, out-of-scope, and trap cases. If a source, owner, or policy changes, rerun the tests that depend on it before relying on the solution.</p></div></details><details class="step recommendation" id="d08-recommendation"><summary><span><span class="rec-label">G. Recommended custom instruction</span><strong>A safe, reusable boundary</strong></span><span aria-hidden="true" class="chev">▼</span></summary><div class="step-body"><p>Optional. Use only a stable preference or general quality rule; do not save Project Juniper facts, product claims, or operational details.</p><div class="savebox"><div class="pb-actions"><a aria-label="Open TXT file: Recommended instruction for Demo 08" class="openfile" href="../customer-student-45cd99490e86809a69781e9af12b50d4/ELC_practice_sources/D08_Reusable_Instruction.txt" rel="noopener" target="_blank">Open TXT</a><button aria-label="Copy recommended custom instruction" class="copy" type="button">Copy</button></div><pre>Before anyone relies on a reusable solution, test expected, ambiguous, out-of-scope, and disallowed requests.</pre></div></div></details><div class="section-nav"><div class="section-nav"><a href="#d07">← Demo 07 · Build a skill, agent, or Chat-only simulation</a><a href="#prompting">Prompting and safety →</a></div></div></div>
+</details>
+<details class="section instr" id="prompting"><summary><span aria-hidden="true" class="ichev">▸</span><h2 class="ihead">Prompting and safety<span>Clear instructions; evidence before action.</span></h2><span class="ipill">Core habits</span></summary><div class="ibody"><details class="step"><summary>Use Goal, Context, Source, and Expectation</summary><div class="step-body"><p><strong>Goal:</strong> state the outcome. <strong>Context:</strong> explain who will use it and why. <strong>Source:</strong> identify exactly what Copilot may rely on. <strong>Expectation:</strong> specify format, boundaries, and checks.</p><p>When missing audience, scope, source, format, date, or decision context could change the answer, add: <strong>“Ask any clarifying questions before responding.”</strong> This gives Copilot permission to pause and surface ambiguity. It can reduce assumptions and rework, but it does not replace source verification or human review.</p></div></details><details class="step"><summary>Verify before relying on an answer</summary><div class="step-body"><ul><li>Check each factual statement against its cited source and version.</li><li>Keep proposals, informal notes, open questions, and approved decisions separate.</li><li>Do not paste personal, confidential, customer, or employee information unless your organization permits that use.</li><li>A draft is not approval, a published claim, or an executed action. A person with the right authority reviews it.</li><li>Use Project Juniper only as this guide’s scenario; it does not describe ELC products, policy, approvals, or launch data.</li></ul></div></details><details class="step"><summary>Check the current product and tenant path</summary><div class="step-body"><p>Feature names, app placement, licenses, admin policy, and rollout can differ. The Workspaces rename does not give access to new sources or change your permissions. Confirm the feature and account you are using before you share content.</p></div></details><div class="section-nav"><div class="section-nav"><a href="#d08">← Demo 08 · Test, refine, and release responsibly</a><a href="#memory">Memory and custom instructions →</a></div></div></div></details>
+<details class="section instr" id="memory"><summary><span aria-hidden="true" class="ichev">▸</span><h2 class="ihead">Memory and custom instructions<span>Optional, safe personalization.</span></h2><span class="ipill">Optional</span></summary><div class="ibody"><details class="step"><summary>Save preferences, not case facts</summary><div class="step-body"><p>If Memory or custom instructions are enabled in your account, save only stable, non-sensitive preferences (for example, “Use concise headings and cite source material”). Do not store identities, launch facts, product claims, confidential data, or one-time task details. Availability is controlled by the product, account, and organization.</p><p>If personalization is not available, put the instruction in the current chat. Review and remove saved items you no longer want.</p></div></details><details class="step"><summary>Keep Skills distinct from chat instructions</summary><div class="step-body"><p>A set of instructions pasted into chat is not automatically a product Skill. Microsoft’s current personal-skill flow has its own package and license requirements; see <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot" rel="noopener" target="_blank">Create and edit skills with Copilot</a>.</p><p>Agent Builder is a separate declarative-agent path with its own knowledge, permissions, testing, licensing, and tenant controls.</p></div></details><div class="section-nav"><div class="section-nav"><a href="#prompting">← Prompting and safety</a><a href="#tips">Copilot tips &amp; tricks →</a></div></div></div></details>
+<details class="section instr" id="tips"><summary><span aria-hidden="true" class="ichev">▸</span><h2 class="ihead">Copilot tips &amp; tricks<span>Useful habits and exercise shortcuts.</span></h2><span class="ipill">Quick reference</span></summary><div class="ibody"><details class="tip-feature"><summary>Ask before filling a material gap</summary><div class="tip-feature-body"><p>Add “Ask any clarifying questions before responding” when a missing fact could change the result. Then verify the answer against the source and review it yourself.</p> <a href="#prompting">Open the related demo</a>.</div></details><details class="tip-feature"><summary>Treat the lightest fit as the default</summary><div class="tip-feature-body"><p>A saved prompt, Workspace, skill, and agent are different tools. Write down the trigger that would justify moving to a heavier option.</p> <a href="#d02">Open the related demo</a>.</div></details><details class="tip-feature"><summary>Use source IDs and explicit statuses</summary><div class="tip-feature-body"><p>Keep a citation beside each fact. Mark a proposal as proposed and an unanswered item as “Not in sources.”</p> <a href="#d03">Open the related demo</a>.</div></details><details class="tip-feature"><summary>Keep informal notes out of the decision column</summary><div class="tip-feature-body"><p>Use informal notes as leads to investigate, not as approvals or commitments. Check the decision log and source owner.</p> <a href="#d04">Open the related demo</a>.</div></details><details class="tip-feature"><summary>Test boundaries, not only the happy path</summary><div class="tip-feature-body"><p>Run expected, ambiguous, out-of-scope, and disallowed inputs. Repair the reusable instructions when a test fails.</p> <a href="#d08">Open the related demo</a>.</div></details><div class="section-nav"><div class="section-nav"><a href="#memory">← Memory and custom instructions</a><a href="#wrap-up">Wrap-up and sources →</a></div></div></div></details>
+<details class="section instr" id="wrap-up"><summary><span aria-hidden="true" class="ichev">▸</span><h2 class="ihead">Wrap-up and sources<span>Choose one technique and verify the evidence.</span></h2><span class="ipill">Finish</span></summary><div class="ibody"><details class="step"><summary>One next task</summary><div class="step-body"><p>Choose one recurring task you are allowed to discuss. Draft a solution card, verify its trusted sources and owner, and test the smallest reusable option before sharing anything.</p></div></details><details class="step"><summary>Official product references</summary><div class="step-body"><ul><li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-notebooks-to-copilot-workspaces" rel="noopener" target="_blank">Copilot Notebooks is now Copilot Workspaces</a></li><li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/add-references-to-your-microsoft-365-copilot-notebook" rel="noopener" target="_blank">Add references to a Copilot Notebook</a></li><li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/share-a-microsoft-365-copilot-notebook" rel="noopener" target="_blank">Share a Copilot Notebook</a></li><li><a href="https://learn.microsoft.com/en-us/plugins/agent-builder" rel="noopener" target="_blank">Agent Builder overview</a></li><li><a href="https://learn.microsoft.com/en-us/plugins/agent-builder-build-agents" rel="noopener" target="_blank">Build agents in Agent Builder</a></li><li><a href="https://learn.microsoft.com/en-us/plugins/agent-builder-add-knowledge" rel="noopener" target="_blank">Add knowledge sources in Agent Builder</a></li><li><a href="https://learn.microsoft.com/en-us/plugins/knowledge-sources" rel="noopener" target="_blank">Agent knowledge-source capabilities and licensing</a></li><li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot" rel="noopener" target="_blank">Create and edit skills with Copilot</a></li></ul><p>Microsoft’s feature, licensing, and rollout documentation can change. Check the current page and your tenant before relying on a capability.</p></div></details><div class="section-nav"><div class="section-nav"><a href="#tips">← Copilot tips &amp; tricks</a><a href="#about-guide">About this guide →</a></div></div></div></details>
+<details class="section instr" id="about-guide"><summary><span aria-hidden="true" class="ichev">▸</span><h2 class="ihead">About this student guide<span>Responsible use and sources.</span></h2><span class="ipill">Student guide</span></summary><div class="ibody"><p>This student guide is for ELC learners using a Microsoft 365 Copilot paid add-on. The examples use the Project Juniper training scenario; they do not describe ELC operating data, products, policy, or approvals, and do not imply ELC endorses any specific Copilot behavior.</p><p>Use only information you are authorized to share with Copilot. Confirm current source permissions before adding or sharing files. A public-source package and an unlisted web address are not private.</p><p>Feature availability depends on the assigned license, tenant admin policy, app version, and rollout. The personal Skill path is distinct from the Microsoft 365 Copilot work add-on; see the linked Microsoft guidance before attempting it.</p><p>History source: <a href="https://openai.com/index/introducing-openai/" rel="noopener" target="_blank">OpenAI, “Introducing OpenAI” (December 11, 2015)</a>.</p><div class="section-nav"><div class="section-nav"><a href="#wrap-up">← Wrap-up and sources</a></div></div></div></details>
+</main></div>
+<div aria-hidden="true" class="season-effects" id="season-effects"></div><div aria-atomic="true" aria-live="polite" class="toast" hidden="" id="guide-status" role="status"></div><script>(() => {
+  'use strict';
+  const root = document.documentElement;
+  const theme = document.getElementById('themebtn');
+  const toast = document.getElementById('guide-status');
+  const topbar = document.querySelector('.topbar');
+  const sections = Array.from(document.querySelectorAll('main > details.section'));
+  const links = Array.from(document.querySelectorAll('nav.toc a'));
+  links.forEach((link, index) => {
+    if (!link.dataset.short) link.dataset.short = String(index + 1).padStart(2, '0');
+  });
+  const searchInput = document.getElementById('guide-search');
+  const searchResults = document.getElementById('search-results');
+  const searchable = Array.from(document.querySelectorAll('details.section, details.step, details.hint'))
+    .filter(node => node.id);
+  function updateSearch() {
+    const query = searchInput.value.trim().toLowerCase();
+    searchable.forEach(node => node.classList.remove('search-match'));
+    searchResults.replaceChildren();
+    if (!query) {
+      searchResults.classList.remove('has-results');
+      return;
+    }
+    const matches = searchable.filter(node => node.textContent.toLowerCase().includes(query)).slice(0, 10);
+    if (!matches.length) {
+      const empty = document.createElement('li');
+      empty.className = 'search-empty';
+      empty.textContent = 'No matching prompts or topics.';
+      searchResults.append(empty);
+      searchResults.classList.add('has-results');
+      return;
+    }
+    matches.forEach(node => {
+      const item = document.createElement('li');
+      const result = document.createElement('a');
+      result.href = '#' + node.id;
+      result.textContent = node.querySelector(':scope > summary')?.textContent.trim() || node.id;
+      item.append(result);
+      searchResults.append(item);
+    });
+    searchResults.classList.add('has-results');
+  }
+  searchInput.addEventListener('input', updateSearch);
+  searchResults.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) searchInput.value = '';
+  });
+  const themeKey = 'elc-60ff356d23-copilot-student-theme';
+  const seasonKey = 'elc-60ff356d23-copilot-student-season';
+  const animationsKey = 'elc-60ff356d23-copilot-student-animations';
+  const navigationKey = 'elc-60ff356d23-copilot-student-navigation';
+  let toastTimer;
+
+  function announce(message) {
+    toast.textContent = message;
+    toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { toast.hidden = true; }, 5000);
+  }
+
+  function updateTheme() {
+    const dark = root.dataset.theme === 'dark';
+    theme.textContent = dark ? 'Mode: Dark' : 'Mode: Light';
+    theme.setAttribute('aria-pressed', String(dark));
+    theme.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  }
+  updateTheme();
+  if (window.guideThemeStorageUnavailable) {
+    announce('Appearance preferences cannot be loaded or saved in this browser.');
+  }
+  theme.addEventListener('click', () => {
+    const dark = root.dataset.theme !== 'dark';
+    if (dark) root.dataset.theme = 'dark';
+    else delete root.dataset.theme;
+    updateTheme();
+    try {
+      localStorage.setItem(themeKey, dark ? 'dark' : 'light');
+    } catch (error) {
+      console.warn('Theme preference could not be saved:', error);
+      announce('Theme changed, but this browser cannot save the preference.');
+    }
+  });
+
+
+  const season = document.getElementById('seasonbtn');
+  const seasonEffects = document.getElementById('season-effects');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const animations = document.getElementById('animationbtn');
+  const seasons = ['autumn', 'winter', 'spring', 'summer'];
+  const seasonIcons = {
+    autumn: ['🍂', '🍁'],
+    winter: ['❄', '❅'],
+    spring: ['🌸', '🌼']
+  };
+  let seasonEffectTimer;
+  const seasonLabels = {
+    autumn: 'Autumn · Warm paper and harvest tones',
+    winter: 'Winter · Cool blues and crisp neutrals',
+    spring: 'Spring · Fresh greens and soft new-growth tones',
+    summer: 'Summer · Sunny golds and clear coastal blues'
+  };
+  function updateSeason() {
+    const current = seasons.includes(root.dataset.season) ? root.dataset.season : 'autumn';
+    const next = seasons[(seasons.indexOf(current) + 1) % seasons.length];
+    season.textContent = 'Season: ' + current[0].toUpperCase() + current.slice(1);
+    season.setAttribute('aria-label', 'Seasonal theme: ' + current[0].toUpperCase() + current.slice(1) +
+      '. Activate to switch to ' + next[0].toUpperCase() + next.slice(1) + '.');
+    document.getElementById('season-label').textContent = seasonLabels[current];
+  }
+  function clearSeasonEffect() {
+    clearTimeout(seasonEffectTimer);
+    seasonEffects.replaceChildren();
+    delete seasonEffects.dataset.season;
+  }
+  function updateAnimations() {
+    const enabled = root.dataset.animationPreference !== 'off' && !reducedMotion.matches;
+    root.dataset.animations = enabled ? 'on' : 'off';
+    animations.textContent = enabled ? 'Animations: On' : 'Animations: Off';
+    animations.setAttribute('aria-pressed', String(enabled));
+    animations.disabled = reducedMotion.matches;
+    const label = reducedMotion.matches
+      ? 'Animations are off because your system requests reduced motion.'
+      : enabled ? 'Turn animations off' : 'Turn animations on';
+    animations.setAttribute('aria-label', label);
+    animations.title = label;
+    if (!enabled) clearSeasonEffect();
+  }
+  updateAnimations();
+  reducedMotion.addEventListener('change', updateAnimations);
+  animations.addEventListener('click', () => {
+    root.dataset.animationPreference = root.dataset.animationPreference === 'off' ? 'on' : 'off';
+    updateAnimations();
+    try {
+      localStorage.setItem(animationsKey, root.dataset.animationPreference);
+    } catch (error) {
+      console.warn('Animation preference could not be saved:', error);
+      announce('Animations changed, but this browser cannot save the preference.');
+    }
+  });
+  function playSeasonEffect(current) {
+    clearSeasonEffect();
+    if (root.dataset.animations === 'off' || reducedMotion.matches) return;
+    seasonEffects.dataset.season = current;
+    if (current === 'summer') {
+      const sun = document.createElement('span');
+      sun.className = 'season-sun';
+      seasonEffects.append(sun);
+    } else {
+      for (let i = 0; i < 14; i++) {
+        const particle = document.createElement('span');
+        particle.className = 'season-particle';
+        particle.textContent = seasonIcons[current][i % seasonIcons[current].length];
+        particle.style.setProperty('--x', (4 + (i * 17) % 92) + '%');
+        particle.style.setProperty('--size', (14 + (i % 4) * 4) + 'px');
+        particle.style.setProperty('--drift', ((i % 2 ? 1 : -1) * (25 + (i * 13) % 65)) + 'px');
+        particle.style.setProperty('--turn', (i % 2 ? 240 : -240) + 'deg');
+        particle.style.setProperty('--fall-duration', (3.1 + (i % 5) * .25) + 's');
+        particle.style.setProperty('--fall-delay', ((i % 4) * .15) + 's');
+        seasonEffects.append(particle);
+      }
+    }
+    seasonEffectTimer = setTimeout(clearSeasonEffect, 5200);
+  }
+  updateSeason();
+  season.addEventListener('click', () => {
+    const current = seasons.includes(root.dataset.season) ? root.dataset.season : 'autumn';
+    root.dataset.season = seasons[(seasons.indexOf(current) + 1) % seasons.length];
+    updateSeason();
+    playSeasonEffect(root.dataset.season);
+    try {
+      localStorage.setItem(seasonKey, root.dataset.season);
+    } catch (error) {
+      console.warn('Season preference could not be saved:', error);
+      announce('Season changed, but this browser cannot save the preference.');
+    }
+  });
+
+  const navigation = document.getElementById('navbtn');
+  const navigationStates = ['full', 'compact', 'hidden'];
+  function updateNavigation() {
+    const current = navigationStates.includes(root.dataset.navigation) ? root.dataset.navigation : 'full';
+    const next = navigationStates[(navigationStates.indexOf(current) + 1) % navigationStates.length];
+    const labels = { full: 'Full', compact: 'Compact', hidden: 'Hidden' };
+    const actions = {
+      full: 'Show compact navigation',
+      compact: 'Hide navigation',
+      hidden: 'Expand navigation'
+    };
+    navigation.textContent = 'Navigation: ' + labels[current];
+    navigation.setAttribute('aria-label', actions[current]);
+    navigation.setAttribute('title', actions[current]);
+    navigation.setAttribute('aria-pressed', String(current !== 'full'));
+    navigation.dataset.nextNavigation = next;
+  }
+  updateNavigation();
+  navigation.addEventListener('click', () => {
+    root.dataset.navigation = navigation.dataset.nextNavigation || 'full';
+    updateNavigation();
+    try {
+      localStorage.setItem(navigationKey, root.dataset.navigation);
+    } catch (error) {
+      console.warn('Navigation preference could not be saved:', error);
+      announce('Navigation changed, but this browser cannot save the preference.');
+    }
+  });
+
+  function updateHeaderHeight() {
+    root.style.setProperty('--cp-header-height', topbar.offsetHeight + 'px');
+  }
+  new ResizeObserver(updateHeaderHeight).observe(topbar);
+  updateHeaderHeight();
+
+  const panels = Array.from(document.querySelectorAll('details'));
+  document.getElementById('expandall').addEventListener('click', () => {
+    panels.forEach(panel => { panel.open = true; });
+    announce('All sections and steps expanded.');
+  });
+  document.getElementById('collapseall').addEventListener('click', () => {
+    panels.forEach(panel => { panel.open = false; });
+    announce('All sections and steps collapsed.');
+  });
+
+  function setActive(id) {
+    const target = document.getElementById(id);
+    const section = target && target.closest('details.section');
+    const sectionId = section ? section.id : id;
+    links.forEach(link => {
+      const active = link.getAttribute('href') === '#' + sectionId;
+      link.classList.toggle('active', active);
+      if (active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+
+  function navigate(id, updateHistory, moveFocus) {
+    const target = document.getElementById(id);
+    if (!target) return false;
+    let node = target;
+    while (node && node !== document.body) {
+      if (node.tagName === 'DETAILS') node.open = true;
+      node = node.parentElement;
+    }
+    if (updateHistory) {
+      try {
+        history.replaceState(null, '', '#' + encodeURIComponent(id));
+      } catch (error) {
+        console.warn('Could not update the section link:', error);
+        announce('The section opened, but its link could not be saved.');
+      }
+    }
+    target.scrollIntoView({ block: 'start' });
+    setActive(id);
+    if (moveFocus) {
+      const focusTarget = target.matches('details') ? target.querySelector(':scope > summary') : target;
+      if (focusTarget && typeof focusTarget.focus === 'function') focusTarget.focus({ preventScroll: true });
+    }
+    return true;
+  }
+
+  function hashId() {
+    if (!location.hash || location.hash === '#') return '';
+    try {
+      return decodeURIComponent(location.hash.slice(1));
+    } catch (error) {
+      console.warn('Invalid section link:', error);
+      announce('This section link is not valid.');
+      return '';
+    }
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link) return;
+    let id;
+    try {
+      id = decodeURIComponent(link.getAttribute('href').slice(1));
+    } catch (error) {
+      console.warn('Invalid section link:', error);
+      announce('This section link is not valid.');
+      return;
+    }
+    if (id && document.getElementById(id)) {
+      event.preventDefault();
+      navigate(id, true, true);
+    }
+  });
+  const initialId = hashId();
+  if (initialId) requestAnimationFrame(() => { navigate(initialId, false, false); });
+  window.addEventListener('hashchange', () => {
+    const id = hashId();
+    if (id) navigate(id, false, false);
+  });
+
+  let scrollPending = false;
+  window.addEventListener('scroll', () => {
+    if (scrollPending) return;
+    scrollPending = true;
+    requestAnimationFrame(() => {
+      const stickyOffset = getComputedStyle(topbar).position === 'sticky' ? topbar.offsetHeight : 0;
+      let selected = null;
+      sections.forEach(section => {
+        if (section.getBoundingClientRect().top <= stickyOffset + 28) selected = section;
+      });
+      if (selected) setActive(selected.id);
+      scrollPending = false;
+    });
+  }, { passive: true });
+
+  function legacyCopy(value, button) {
+    const area = document.createElement('textarea');
+    area.value = value;
+    area.setAttribute('readonly', '');
+    area.setAttribute('aria-hidden', 'true');
+    area.style.position = 'fixed';
+    area.style.left = '-10000px';
+    document.body.appendChild(area);
+    area.select();
+    let copied = false;
+    try {
+      copied = document.execCommand('copy');
+    } catch (error) {
+      console.warn('Clipboard fallback failed:', error);
+    } finally {
+      area.remove();
+      button.focus({ preventScroll: true });
+    }
+    return copied;
+  }
+
+  document.querySelectorAll('.promptbox .copy, .savebox .copy').forEach(button => {
+    button.addEventListener('click', async () => {
+      const text = button.closest('.promptbox, .savebox').querySelector('pre').textContent;
+      let copied = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          copied = true;
+        } catch (error) {
+          console.warn('Clipboard API failed; trying the browser fallback:', error);
+        }
+      }
+      if (!copied) copied = legacyCopy(text, button);
+      if (!copied) {
+        button.textContent = 'Select text to copy';
+        announce('Copy was blocked. Select the text in the box and copy it manually.');
+      } else {
+        button.textContent = 'Copied';
+        button.classList.add('done');
+        announce('Copied to clipboard.');
+      }
+      setTimeout(() => {
+        button.textContent = 'Copy';
+        button.classList.remove('done');
+      }, 2200);
+    });
+  });
+
+  let printState = null;
+  window.addEventListener('beforeprint', () => {
+    if (!printState) printState = panels.map(panel => ({ panel, open: panel.open }));
+    panels.forEach(panel => { panel.open = true; });
+  });
+  window.addEventListener('afterprint', () => {
+    if (!printState) return;
+    printState.forEach(saved => { saved.panel.open = saved.open; });
+    printState = null;
+  });
+})();
 </script></body></html>
