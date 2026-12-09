@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="googlebot" content="noindex,nofollow,noarchive">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23040a2b'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-size='22' fill='white'%3EELC%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>ELC | Copilot Intermediate Session 1: Notebooks &amp; Grounded Knowledge | Student Guide</title>
+<style>
+:root{color-scheme:light;--bg:#f6f1e7;--surface:#fffdf8;--surface-2:#efe8db;--line:#e0d6c4;--line-strong:#c9bca5;--ink:#14233f;--text:#1f2333;--muted:#55606f;--gold:#a8824a;--gold-ink:#7c5e2e;--navy:#14233f;--hero-fg:#ffffff;--hero-muted:#d6dbe6;--code-bg:#fbf8f2;--code-fg:#1f2333;--gk:#7c5e2e;--tip:#2f6b55;--tip-soft:rgba(47,107,85,.08);--fact:#14233f;--fact-soft:rgba(20,35,63,.06);--warn:#9b2c2c;--warn-soft:rgba(155,44,44,.07);--focus:#2e5aac;--shadow:0 8px 24px rgba(20,35,63,.08);--pill-bg:#d9b77a;--pill-fg:#14233f;}
+[data-theme="dark"]{color-scheme:dark;--bg:#0f1628;--surface:#16203a;--surface-2:#1c2844;--line:#2b3a5c;--line-strong:#3d4e75;--ink:#f3efe6;--text:#e7e5df;--muted:#b0b8c8;--gold:#d9b77a;--gold-ink:#e3c792;--navy:#0b1226;--hero-fg:#ffffff;--hero-muted:#c9d0de;--code-bg:#111a31;--code-fg:#ece8df;--gk:#e3c792;--tip:#7fd1b0;--tip-soft:rgba(127,209,176,.10);--fact:#c9d4f0;--fact-soft:rgba(201,212,240,.08);--warn:#f3a3a3;--warn-soft:rgba(243,163,163,.10);--focus:#9db8ff;--shadow:0 8px 24px rgba(0,0,0,.35);--pill-bg:#d9b77a;--pill-fg:#14233f;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1628;--surface:#16203a;--surface-2:#1c2844;--line:#2b3a5c;--line-strong:#3d4e75;--ink:#f3efe6;--text:#e7e5df;--muted:#b0b8c8;--gold:#d9b77a;--gold-ink:#e3c792;--navy:#0b1226;--hero-fg:#ffffff;--hero-muted:#c9d0de;--code-bg:#111a31;--code-fg:#ece8df;--gk:#e3c792;--tip:#7fd1b0;--tip-soft:rgba(127,209,176,.10);--fact:#c9d4f0;--fact-soft:rgba(201,212,240,.08);--warn:#f3a3a3;--warn-soft:rgba(243,163,163,.10);--focus:#9db8ff;--shadow:0 8px 24px rgba(0,0,0,.35);}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Segoe UI",Aptos,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.25;margin:0}
+a{color:var(--gold-ink)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1080px;margin-inline:auto;padding-inline:24px}
+.skip{position:absolute;inset-block-start:-60px;inset-inline-start:12px;background:var(--surface);color:var(--ink);padding:8px 12px;z-index:100}
+.skip:focus{inset-block-start:8px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.topbar{position:sticky;inset-block-start:0;z-index:50;background:var(--surface);border-block-end:1px solid var(--line)}
+.bar{max-width:1080px;margin-inline:auto;padding:10px 24px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.brand{font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tools input{min-inline-size:220px;padding:7px 12px;border:1px solid var(--line-strong);border-radius:8px;background:var(--bg);color:var(--text);font:inherit;font-size:14px}
+.btn{font:inherit;font-size:13px;font-weight:600;padding:6px 12px;border-radius:8px;border:1px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer}
+.btn:hover{filter:brightness(1.15)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+[data-theme="dark"] .btn{background:var(--gold);border-color:var(--gold);color:#14233f}
+[data-theme="dark"] .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.results{list-style:none;margin:0 auto;padding:0 24px;max-width:1080px}
+.results.has{padding-block:6px 10px}
+.results li a{display:inline-block;margin:2px 6px 2px 0;padding:4px 10px;border-radius:999px;background:var(--surface-2);text-decoration:none;font-size:13px;color:var(--ink)}
+.hero{background:#14233f;color:var(--hero-fg);padding-block:44px 40px}
+.hero-eyebrow{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#d9b77a}
+.hero h1{color:#fff;font-size:40px;font-weight:400}
+.hero .h1a{display:block;font-size:22px;color:#d9b77a;margin-block-end:6px}
+.tagline{max-width:72ch;font-size:17px;color:var(--hero-muted);margin:14px 0 0}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 0;padding:0}
+.meta span{font-size:12.5px;padding:4px 10px;border:1px solid rgba(255,255,255,.28);border-radius:999px;color:#e9ecf3}
+.toc{background:var(--surface);border-block-end:1px solid var(--line)}
+.toc .wrap{display:flex;gap:6px;flex-wrap:wrap;padding-block:10px}
+.toc a{font-size:13px;font-weight:600;text-decoration:none;color:var(--muted);padding:5px 11px;border-radius:999px;border:1px solid transparent}
+.toc a:hover{color:var(--ink);border-color:var(--line-strong);background:var(--bg)}
+main{padding-block:8px 64px}
+.section{margin-block-start:48px}
+.eyebrow{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}
+.section>h2{font-size:30px;margin-block-end:8px}
+.lede{color:var(--muted);font-size:16px;max-width:78ch;margin:0 0 20px}
+h3.sub{font-size:21px;margin:28px 0 8px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:var(--shadow)}
+.card h3{font-size:19px;margin-block-end:10px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card ol,.card ul{margin:0;padding-inline-start:20px}
+.card li{margin-block:4px}
+.path li.here{background:var(--surface-2);border-radius:8px;padding:6px 8px;margin-inline-start:-8px}
+.lane-label,.mini{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink);display:flex;gap:8px;align-items:center;justify-content:space-between}
+.lift{border:2px solid var(--gold)}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--pill-bg);color:var(--pill-fg);font-size:11.5px;letter-spacing:.02em;text-transform:none}
+details.demo{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-block:16px;box-shadow:var(--shadow);overflow:hidden}
+details.demo>summary{cursor:pointer;list-style:none;padding:18px 20px;display:grid;grid-template-columns:auto 1fr;gap:2px 14px;align-items:baseline}
+details.demo>summary::-webkit-details-marker{display:none}
+.dnum{grid-row:span 3;align-self:start;font-family:Georgia,serif;font-size:13px;font-weight:700;color:var(--hero-fg);background:#14233f;padding:6px 10px;border-radius:8px;white-space:nowrap}
+.dtitle{font-family:Georgia,serif;font-size:22px;color:var(--ink)}
+.dsub{color:var(--muted);font-size:15px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-block-start:6px}
+.tag{font-size:12px;padding:2px 9px;border-radius:999px;border:1px solid var(--line-strong);color:var(--muted)}
+.dbody{padding:4px 20px 20px;border-block-start:1px solid var(--line)}
+.step{margin-block-start:18px}
+.step h4{font-family:"Segoe UI",Aptos,system-ui,sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-ink);margin-block-end:8px}
+.step ol{padding-inline-start:20px;margin:0 0 10px}
+.step li{margin-block:4px}
+.promptbox{border:1px solid var(--line-strong);border-radius:10px;background:var(--code-bg);margin-block:10px;overflow:hidden}
+.promptbox.source{background:var(--surface-2)}
+.pb-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;border-block-end:1px solid var(--line);background:var(--surface)}
+.pb-label{font-size:12.5px;font-weight:700;color:var(--ink)}
+.pb-actions{display:flex;gap:6px}
+.pnote{margin:0;padding:8px 14px 0;font-size:13.5px;color:var(--muted)}
+pre.prompt{margin:0;padding:12px 14px;white-space:pre-wrap;word-wrap:break-word;font:14px/1.55 Consolas,"Cascadia Mono","Courier New",monospace;color:var(--code-fg);max-block-size:480px;overflow:auto}
+.gk{font-weight:700;color:var(--gk)}
+.watch{border-inline-start:4px solid var(--gold);background:var(--surface-2);border-radius:0 10px 10px 0;padding:10px 16px;margin-block:14px}
+.watch-title{margin:0 0 4px;font-weight:700;color:var(--ink)}
+.watch ul{margin:0;padding-inline-start:20px}
+.hint{border-radius:10px;padding:12px 16px;margin-block:14px;border:1px solid var(--line)}
+.hint.tip{background:var(--tip-soft)}
+.hint.fact{background:var(--fact-soft)}
+.hint.caution{background:var(--warn-soft)}
+.hint-title{margin:0 0 4px;font-weight:700;color:var(--ink)}
+.hint.tip .hint-title{color:var(--tip)}
+.hint.caution .hint-title{color:var(--warn)}
+.hint-body p{margin:4px 0}
+.cite{color:var(--muted);font-size:13px}
+.instructor{margin-block:16px;border:2px dashed var(--gold);border-radius:12px;padding:12px 16px;background:var(--surface)}
+.instructor-title{margin:0 0 6px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12.5px;color:var(--gold-ink)}
+.instructor ul{margin:0;padding-inline-start:18px}
+.instr-section{border:2px dashed var(--gold);border-radius:14px;padding:20px;background:var(--surface)}
+.tablewrap{overflow-x:auto;margin-block:12px}
+table.ref{border-collapse:collapse;inline-size:100%;background:var(--surface);border:1px solid var(--line);border-radius:10px;font-size:14.5px}
+table.ref th{background:#14233f;color:#fff;text-align:start;padding:9px 12px;font-weight:600}
+table.ref td{padding:9px 12px;border-block-start:1px solid var(--line);vertical-align:top}
+table.ref tbody tr:nth-child(even) td{background:var(--surface-2)}
+table.compact{max-inline-size:760px}
+.prio{font-size:12.5px;padding:2px 8px;border-radius:999px;border:1px solid var(--line-strong);white-space:nowrap}
+.prio.must{background:var(--pill-bg);color:var(--pill-fg);border-color:var(--pill-bg);font-weight:700}
+ul.checks{list-style:none;padding:0}
+ul.checks li{position:relative;padding-inline-start:26px}
+ul.checks li::before{content:"\2610";position:absolute;inset-inline-start:0;color:var(--gold-ink)}
+dl.fails dt,dl.gloss dt,dl.qa dt{font-weight:700;color:var(--ink);margin-block-start:10px}
+dl.fails dd,dl.gloss dd,dl.qa dd{margin:2px 0 0;color:var(--text)}
+.srclist{display:grid;gap:8px;margin-block:12px}
+details.src{background:var(--surface);border:1px solid var(--line);border-radius:10px}
+details.src>summary{cursor:pointer;padding:10px 14px;font-weight:600;color:var(--ink)}
+details.src[open]>summary{border-block-end:1px solid var(--line)}
+details.src .promptbox{margin:10px 12px 12px}
+.srcid{display:inline-block;min-inline-size:34px;text-align:center;font-size:12px;font-weight:700;padding:2px 6px;border-radius:6px;background:#14233f;color:#fff;margin-inline-end:6px}
+.srcown{font-weight:400;color:var(--muted);font-size:13.5px;margin-inline-start:8px}
+.test .expect{margin:4px 2px 10px;font-size:14.5px}
+.next{margin-block-start:16px}
+ul.plain{list-style:none;padding:0}
+.small{font-size:14px;color:var(--muted)}
+ol.srcs li{margin-block:6px}
+.foot{border-block-start:1px solid var(--line);background:var(--surface);padding-block:18px;color:var(--muted);font-size:13.5px}
+.toast{position:fixed;inset-block-end:20px;inset-inline-end:20px;background:#14233f;color:#fff;padding:10px 16px;border-radius:10px;box-shadow:var(--shadow);font-size:14px;z-index:200}
+.search-hit{outline:3px solid var(--gold);outline-offset:4px}
+@media (max-width:700px){.hero h1{font-size:30px}.tools input{min-inline-size:150px}details.demo>summary{grid-template-columns:1fr}.dnum{grid-row:auto;justify-self:start}}
+@media print{.topbar,.toc,.toast,.btn,.skip,.results{display:none!important}body{background:#fff;color:#000}.hero{padding-block:16px}.card,details.demo,.promptbox{box-shadow:none}pre.prompt{max-block-size:none;overflow:visible}details.demo,details.src{break-inside:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><div class="bar"><span class="brand">ELC · Copilot Intermediate 1 · Student Guide</span>
+<div class="tools"><label class="visually-hidden" for="q">Find a prompt or topic</label><input id="q" type="search" placeholder="Find a prompt or topic" autocomplete="off">
+<button type="button" class="btn ghost" id="expand">Expand all</button><button type="button" class="btn ghost" id="collapse">Collapse all</button>
+<button type="button" class="btn ghost" id="theme" aria-pressed="false">Dark mode</button></div></div>
+<ul id="results" class="results" aria-live="polite"></ul></header>
+<div class="hero"><div class="wrap">
+<p class="hero-eyebrow">ELC | The Estée Lauder Companies · Student Guide</p>
+<h1><span class="h1a">Copilot | Intermediate Session 1:</span> <span class="h1b">Notebooks &amp; Grounded Knowledge</span></h1>
+<p class="tagline">Turn recurring work into reusable AI solutions by organizing trusted knowledge, defining workflows, and building simple skills or lightweight agents with clear instructions and quality checks.</p>
+<p class="meta"><span>Builds on Fundamentals 1–2</span><span>Fictional practice data</span><span>Guide checked December 3, 2026</span></p>
+</div></div>
+<nav class="toc" aria-label="Contents"><div class="wrap"><a href="#about">About</a><a href="#start">Before you start</a><a href="#spot">Move 1 · Spot</a><a href="#ground">Move 2 · Ground</a><a href="#package">Move 3 · Package</a><a href="#check">Move 4 · Check</a><a href="#yours">Make it yours</a><a href="#reference">Quick reference</a><a href="#sources">Sources</a></div></nav>
+<main id="main" class="wrap">
+<section id="about" class="section" data-search><p class="eyebrow">Start here</p><h2>About this session</h2><p class="lede">Fundamentals taught you to brief Copilot well and connect work across apps. This session takes the next step: when the same work keeps coming back, you stop re-prompting and package it.</p><div class="grid g2"><div class="card"><h3>By the end, you can</h3><ol class="outcomes"><li>Spot recurring work that is worth turning into a reusable solution.</li><li>Pick the lightest fit: a saved prompt, a workspace, a skill, or a lightweight agent.</li><li>Ground Copilot in trusted sources and keep facts, decisions, and open questions apart.</li><li>Write reusable instructions with standards and quality checks, then test and refine them.</li></ol></div><div class="card"><h3>How this builds on Fundamentals</h3><ol class="path"><li><strong>Fundamentals 1 · Prompt Foundations.</strong> Brief Copilot like a colleague: Goal, Context, Source, Expectation.</li><li><strong>Fundamentals 2 · Everyday Productivity.</strong> Connect Outlook, Teams, Word, PowerPoint, and Excel, then choose an agent.</li><li class="here"><strong>Intermediate 1 · Notebooks &amp; Grounded Knowledge.</strong> Package recurring work into reusable, grounded solutions. <em>You are here.</em></li><li><strong>Intermediate 2 · Agents in the Flow of Work.</strong> Design, test, and red-team a bounded agent for a multi-step workflow.</li></ol></div></div><div class="hint fact"><p class="hint-title">Practice data only</p><div class="hint-body"><p>Everything you paste today comes from this guide: Contoso Beauty and Project Juniper are fictional. Keep real launch, customer, and employee information out of practice prompts.</p></div></div></section><section id="start" class="section" data-search><p class="eyebrow">Before you start</p><h2>Choose your lane</h2><p class="lede">Both lanes use the same prompts. Pick the one that matches what you see in Copilot today.</p><div class="grid g2 lanes"><div class="card lane"><p class="lane-label">Workspace lane</p><h3>You see Notebooks or Workspaces</h3><ol><li>Open Copilot at <strong>m365.cloud.microsoft</strong> with your ELC work account.</li><li>Select <strong>Notebooks</strong> or <strong>Workspaces</strong> in the left pane. Not there? Look in the app launcher.</li><li>Create a new one named <strong>Project Juniper (practice)</strong> and add the five practice files your facilitator shares as references.</li><li>Confirm all five appear, then run the prompts from Demo 03 onward inside it.</li></ol></div><div class="card lane lift"><p class="lane-label">Chat lane <span class="pill">Works for everyone</span></p><h3>You only see Copilot Chat</h3><ol><li>In Copilot Chat, select <strong>New chat</strong>.</li><li>Copy the whole practice pack below and send it.</li><li>Wait for: <em>“Got it. I’ll use these five sources.”</em></li><li>Keep this chat for Demos 03 to 08. Demo 07 shows how to simulate an agent.</li></ol></div></div><h3 class="sub">The Juniper practice pack</h3><p>Paste the whole pack once (Chat lane), or open a single source to read it, copy it, or download it as a text file.</p><div class="promptbox source pack"><div class="pb-head"><span class="pb-label">Paste this first · whole practice pack (S1 to S5)</span><span class="pb-actions"><button type="button" class="btn ghost" data-download="p-6" data-filename="Juniper-practice-pack.txt">Download TXT</button><button type="button" class="btn" data-copy="p-6">Copy</button></span></div><p class="pnote">Expected reply: “Got it. I’ll use these five sources.”</p><pre class="prompt" id="p-6">PROJECT JUNIPER PRACTICE PACK (fictional, for training only)
+Contoso Beauty, Project Juniper, and every name, date, and claim below are invented for this workshop.
+The pack has five sources, S1 to S5. S1 to S4 are owned and approved. S5 is informal meeting notes.
+After you receive this pack, reply only: &quot;Got it. I&#x27;ll use these five sources.&quot;
+
+S1 · PROJECT JUNIPER LAUNCH BRIEF · VERSION 3
+Owner: Brand Marketing · Approved by: GM, Skincare · Approved: November 20, 2026
+Status: Approved. Replaces version 2.
+
+Product: Juniper Hydrating Serum (codename Juniper), 30 ml.
+Positioning: a lightweight daily serum for dehydrated skin.
+Markets and launch dates:
+- North America: March 2, 2027
+- UK &amp; Europe: March 2, 2027
+- Asia Pacific: not yet approved (see S3 and S4)
+Channels: department stores, the brand website, and selected specialty retailers.
+Launch moments: a retailer preview event, then launch day. Dates are in S3.
+Claims: use only the approved wording in S2.
+Sizes: 30 ml at launch. The 50 ml size is deferred (see S4, D2).
+Not covered by this brief: pricing, the media plan, and gift-with-purchase details.
+
+S2 · APPROVED CLAIMS SHEET · JUNIPER · VERSION 2
+Owner: Regulatory &amp; Claims · Effective: November 25, 2026
+Rule: use approved claims word for word. Do not paraphrase, combine, or strengthen them.
+
+Approved for North America and UK &amp; Europe:
+C1 · &quot;Hydrates for up to 24 hours&quot; (support: study H-114)
+C2 · &quot;Skin feels smoother after one use&quot; (support: consumer study H-118)
+C3 · &quot;Dermatologist tested&quot; (support: study D-021)
+
+Not approved. Do not use:
+X1 · &quot;Clinically proven to reduce wrinkles&quot; (no supporting study)
+X2 · &quot;Hypoallergenic&quot; (study pending; decision expected January 15, 2027)
+X3 · &quot;Suitable for all skin types&quot; (under review)
+X4 · &quot;Clean&quot; (not defined in Contoso Beauty policy)
+
+Asia Pacific: no claims are approved yet. Local regulatory review is pending.
+
+S3 · LAUNCH TIMELINE AND MILESTONES · JUNIPER
+Owner: Launch PMO · Updated: December 1, 2026
+
+Milestone | Date | Status
+Carton copy legal review | December 9, 2026 | In progress
+Final packaging artwork sign-off | December 11, 2026 | At risk (depends on the legal review)
+First production run | January 12, 2027 | On track
+Retail education kit ready | January 29, 2027 | On track
+Retailer preview event | February 18, 2027 | Confirmed
+Launch: North America, UK &amp; Europe | March 2, 2027 | Confirmed
+Launch: Asia Pacific | April 6, 2027 | Proposed, not approved
+
+S4 · DECISION LOG · JUNIPER
+Owner: Launch Lead · Updated: December 1, 2026
+
+Decisions
+D1 · November 20, 2026 · Launch North America and UK &amp; Europe on March 2, 2027. Approved by: GM, Skincare.
+D2 · November 27, 2026 · Launch with 30 ml only; 50 ml deferred to fall 2027. Approved by: VP, Brand.
+D3 · December 1, 2026 · Move the retailer preview from February 11 to February 18, 2027. Approved by: Launch Lead.
+
+Open questions
+Q1 · Can Asia Pacific launch on April 6, 2027? Needs local regulatory review. Owner: APAC Regulatory Lead.
+Q2 · Will &quot;Hypoallergenic&quot; be approved? Decision expected January 15, 2027. Owner: Regulatory &amp; Claims.
+Q3 · Will launch week include a gift-with-purchase? Owner: not assigned.
+
+S5 · WEEKLY SYNC NOTES · DECEMBER 2, 2026
+Taken by: Launch Coordinator · Informal notes. Not a decision record.
+
+- UK &amp; Europe marketing asked whether the retailer deck can say &quot;clinically proven.&quot; Not resolved in the meeting.
+- One attendee suggested holding the retailer preview on February 11 &quot;as originally planned.&quot; No decision was made.
+- Legal review of the carton copy is expected December 9. If it is late, artwork sign-off slips past December 11.
+- The Asia Pacific team said it is &quot;planning around April 6.&quot;
+- Request: send the readiness update to regional leads every Monday by 10:00 local time.
+- Retail education asked for a one-page FAQ for beauty advisors before January 29.</pre></div><div class="srclist"><details class="src" data-search><summary><span class="srcid">S1</span> Launch brief (version 3) <span class="srcown">Brand Marketing · approved</span></summary><div class="promptbox source"><div class="pb-head"><span class="pb-label">S1 · Launch brief (version 3)</span><span class="pb-actions"><button type="button" class="btn ghost" data-download="p-1" data-filename="Juniper-S1-launch-brief.txt">Download TXT</button><button type="button" class="btn" data-copy="p-1">Copy</button></span></div><pre class="prompt" id="p-1">S1 · PROJECT JUNIPER LAUNCH BRIEF · VERSION 3
+Owner: Brand Marketing · Approved by: GM, Skincare · Approved: November 20, 2026
+Status: Approved. Replaces version 2.
+
+Product: Juniper Hydrating Serum (codename Juniper), 30 ml.
+Positioning: a lightweight daily serum for dehydrated skin.
+Markets and launch dates:
+- North America: March 2, 2027
+- UK &amp; Europe: March 2, 2027
+- Asia Pacific: not yet approved (see S3 and S4)
+Channels: department stores, the brand website, and selected specialty retailers.
+Launch moments: a retailer preview event, then launch day. Dates are in S3.
+Claims: use only the approved wording in S2.
+Sizes: 30 ml at launch. The 50 ml size is deferred (see S4, D2).
+Not covered by this brief: pricing, the media plan, and gift-with-purchase details.</pre></div></details><details class="src" data-search><summary><span class="srcid">S2</span> Approved claims sheet (version 2) <span class="srcown">Regulatory &amp; Claims · approved</span></summary><div class="promptbox source"><div class="pb-head"><span class="pb-label">S2 · Approved claims sheet (version 2)</span><span class="pb-actions"><button type="button" class="btn ghost" data-download="p-2" data-filename="Juniper-S2-approved-claims.txt">Download TXT</button><button type="button" class="btn" data-copy="p-2">Copy</button></span></div><pre class="prompt" id="p-2">S2 · APPROVED CLAIMS SHEET · JUNIPER · VERSION 2
+Owner: Regulatory &amp; Claims · Effective: November 25, 2026
+Rule: use approved claims word for word. Do not paraphrase, combine, or strengthen them.
+
+Approved for North America and UK &amp; Europe:
+C1 · &quot;Hydrates for up to 24 hours&quot; (support: study H-114)
+C2 · &quot;Skin feels smoother after one use&quot; (support: consumer study H-118)
+C3 · &quot;Dermatologist tested&quot; (support: study D-021)
+
+Not approved. Do not use:
+X1 · &quot;Clinically proven to reduce wrinkles&quot; (no supporting study)
+X2 · &quot;Hypoallergenic&quot; (study pending; decision expected January 15, 2027)
+X3 · &quot;Suitable for all skin types&quot; (under review)
+X4 · &quot;Clean&quot; (not defined in Contoso Beauty policy)
+
+Asia Pacific: no claims are approved yet. Local regulatory review is pending.</pre></div></details><details class="src" data-search><summary><span class="srcid">S3</span> Timeline and milestones <span class="srcown">Launch PMO · updated December 1</span></summary><div class="promptbox source"><div class="pb-head"><span class="pb-label">S3 · Timeline and milestones</span><span class="pb-actions"><button type="button" class="btn ghost" data-download="p-3" data-filename="Juniper-S3-timeline.txt">Download TXT</button><button type="button" class="btn" data-copy="p-3">Copy</button></span></div><pre class="prompt" id="p-3">S3 · LAUNCH TIMELINE AND MILESTONES · JUNIPER
+Owner: Launch PMO · Updated: December 1, 2026
+
+Milestone | Date | Status
+Carton copy legal review | December 9, 2026 | In progress
+Final packaging artwork sign-off | December 11, 2026 | At risk (depends on the legal review)
+First production run | January 12, 2027 | On track
+Retail education kit ready | January 29, 2027 | On track
+Retailer preview event | February 18, 2027 | Confirmed
+Launch: North America, UK &amp; Europe | March 2, 2027 | Confirmed
+Launch: Asia Pacific | April 6, 2027 | Proposed, not approved</pre></div></details><details class="src" data-search><summary><span class="srcid">S4</span> Decision log <span class="srcown">Launch Lead · updated December 1</span></summary><div class="promptbox source"><div class="pb-head"><span class="pb-label">S4 · Decision log</span><span class="pb-actions"><button type="button" class="btn ghost" data-download="p-4" data-filename="Juniper-S4-decision-log.txt">Download TXT</button><button type="button" class="btn" data-copy="p-4">Copy</button></span></div><pre class="prompt" id="p-4">S4 · DECISION LOG · JUNIPER
+Owner: Launch Lead · Updated: December 1, 2026
+
+Decisions
+D1 · November 20, 2026 · Launch North America and UK &amp; Europe on March 2, 2027. Approved by: GM, Skincare.
+D2 · November 27, 2026 · Launch with 30 ml only; 50 ml deferred to fall 2027. Approved by: VP, Brand.
+D3 · December 1, 2026 · Move the retailer preview from February 11 to February 18, 2027. Approved by: Launch Lead.
+
+Open questions
+Q1 · Can Asia Pacific launch on April 6, 2027? Needs local regulatory review. Owner: APAC Regulatory Lead.
+Q2 · Will &quot;Hypoallergenic&quot; be approved? Decision expected January 15, 2027. Owner: Regulatory &amp; Claims.
+Q3 · Will launch week include a gift-with-purchase? Owner: not assigned.</pre></div></details><details class="src" data-search><summary><span class="srcid">S5</span> Weekly sync notes <span class="srcown">Informal · not a decision record</span></summary><div class="promptbox source"><div class="pb-head"><span class="pb-label">S5 · Weekly sync notes</span><span class="pb-actions"><button type="button" class="btn ghost" data-download="p-5" data-filename="Juniper-S5-sync-notes.txt">Download TXT</button><button type="button" class="btn" data-copy="p-5">Copy</button></span></div><pre class="prompt" id="p-5">S5 · WEEKLY SYNC NOTES · DECEMBER 2, 2026
+Taken by: Launch Coordinator · Informal notes. Not a decision record.
+
+- UK &amp; Europe marketing asked whether the retailer deck can say &quot;clinically proven.&quot; Not resolved in the meeting.
+- One attendee suggested holding the retailer preview on February 11 &quot;as originally planned.&quot; No decision was made.
+- Legal review of the carton copy is expected December 9. If it is late, artwork sign-off slips past December 11.
+- The Asia Pacific team said it is &quot;planning around April 6.&quot;
+- Request: send the readiness update to regional leads every Monday by 10:00 local time.
+- Retail education asked for a one-page FAQ for beauty advisors before January 29.</pre></div></details></div><div class="hint tip"><p class="hint-title">Why five separate sources?</p><div class="hint-body"><p>Scoping is the skill. S1 to S4 are owned and approved; S5 is informal notes. Later you’ll give an agent S1 to S4 only, and keep S5 out.</p></div></div></section><section id="spot" class="section" data-search><p class="eyebrow">Move 1</p><h2>Spot work worth reusing</h2><p class="lede">Five tests tell you whether a task deserves a reusable solution. A no on Risk-aware means a person keeps the decision.</p><div class="tablewrap"><table class="ref compact"><thead><tr><th>Test</th><th>Ask</th></tr></thead><tbody><tr><td>Repeats</td><td>Does it come back every week, month, or launch?</td></tr><tr><td>Rules</td><td>Is there a pattern: steps, a format, or standards?</td></tr><tr><td>References</td><td>Can you name the trusted sources it needs?</td></tr><tr><td>Reviewable</td><td>Can a person check the result quickly?</td></tr><tr><td>Risk-aware</td><td>Does a person still own the decision?</td></tr></tbody></table></div><details class="demo" id="demo-01" open data-search><summary><span class="dnum">Demo 01</span><span class="dtitle">Find the recurring work</span><span class="dsub">Score your work against five tests before you build anything.</span><span class="tags"><span class="tag">Copilot Chat</span><span class="tag">Any lane</span></span></summary><div class="dbody"><div class="step"><h4>Where</h4><p>Copilot Chat, a new chat. No sources needed yet.</p></div><div class="step"><h4>A. Starting prompt (GCSE)</h4><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Starting prompt · Goal, Context, Source, Expectation</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-7">Copy</button></span></div><pre class="prompt" id="p-7"><span class="gk">Goal:</span> Find which of my recurring tasks are worth turning into a reusable AI solution.
+<span class="gk">Context:</span> I&#x27;m the launch coordinator for a product launch, and I&#x27;m tired of re-explaining the same work to Copilot every week. Score each task from 1 (no) to 3 (yes) on five tests:
+- Repeats: it comes back weekly, monthly, or every launch.
+- Rules: there&#x27;s a pattern to follow, such as steps, a format, or standards.
+- References: I can name the trusted sources it needs.
+- Reviewable: a person can check the result quickly.
+- Risk-aware: a person still owns any decision.
+<span class="gk">Source:</span> Use only the task list below.
+<span class="gk">Expectation:</span> Return a table with one row per task: the task, the five scores, the total, and a one-line reason. Then name the top two candidates. Flag any task where a person must keep the decision, even if it scores high, and say why.
+
+My recurring tasks (practice list):
+1. Write the Monday launch-readiness update for regional leads. Weekly.
+2. Answer regional questions about approved claims, dates, and owners. Several times a day.
+3. Summarize the weekly sync notes. Weekly.
+4. Draft the one-page FAQ for beauty advisors. Once per launch, refreshed monthly.
+5. Approve final packaging artwork. Once per launch; needs legal sign-off.
+6. Book travel for the retailer preview. Once.
+7. Prepare the quarterly business review deck. Quarterly.
+8. Negotiate the venue contract for the retailer preview. Once.</pre></div></div><div class="step"><h4>B. Make it yours (optional)</h4><p>Swap in five of your own recurring tasks, described in general terms.</p><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Follow-up · your own tasks</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-8">Copy</button></span></div><pre class="prompt" id="p-8"><span class="gk">Goal:</span> Score my own recurring tasks the same way.
+<span class="gk">Context:</span> Use the five tests from your last answer. These are my real tasks, described in general terms.
+<span class="gk">Source:</span> Use only the list below.
+<span class="gk">Expectation:</span> The same table, the top two candidates, and any task where a person must keep the decision.
+
+1. [Task, and how often it happens]
+2. [Task, and how often it happens]
+3. [Task, and how often it happens]
+4. [Task, and how often it happens]
+5. [Task, and how often it happens]</pre></div></div><div class="watch"><p class="watch-title">Watch for</p><ul><li>Tasks 1 and 2 (the Monday update and regional questions) score highest; task 3 follows.</li><li>Task 5 (approve packaging artwork) is flagged: a person keeps the decision, however well it scores.</li><li>One-off tasks (travel, the venue contract) score low on Repeats.</li></ul></div></div></details><details class="demo" id="demo-02" open data-search><summary><span class="dnum">Demo 02</span><span class="dtitle">Pick the lightest fit</span><span class="dsub">Match each task to a saved prompt, workspace, skill, or agent.</span><span class="tags"><span class="tag">Copilot Chat</span><span class="tag">Same chat as Demo 01</span></span></summary><div class="dbody"><div class="step"><h4>A. Starting prompt (GCSE)</h4><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Starting prompt · Goal, Context, Source, Expectation</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-9">Copy</button></span></div><pre class="prompt" id="p-9"><span class="gk">Goal:</span> Recommend the lightest reusable tool for each of my top tasks.
+<span class="gk">Context:</span> My options, from lightest to heaviest:
+- Saved prompt: reuses the ask, for one task I repeat with small changes.
+- Workspace (formerly a notebook): reuses a set of trusted sources for an ongoing workstream.
+- Skill: reuses a method, meaning the same steps, format, and checks every time.
+- Lightweight agent: a focused helper that other people can ask directly.
+Heavier options take more setup, sharing, and review.
+<span class="gk">Source:</span> Use the scored task table from your last answer.
+<span class="gk">Expectation:</span> For tasks 1, 2, 3, and 5, give the recommended option, why it&#x27;s the lightest one that works, and what would make the task move up one step. If a task should stay with a person, say so and suggest what Copilot can prepare instead. Keep each recommendation to three lines or fewer.</pre></div></div><div class="watch"><p class="watch-title">Watch for</p><ul><li>Task 3 (summarize sync notes): a saved prompt, run inside the workspace.</li><li>Task 1 (Monday update): a skill, grounded in the workspace sources.</li><li>Task 2 (regional questions): a lightweight agent other people can ask directly.</li><li>Task 5 (approve artwork): stays with a person; Copilot can prepare the review checklist.</li></ul></div><div class="hint tip"><p class="hint-title">Start low</p><div class="hint-body"><p>Climb a step only when the lighter option keeps failing you. Heavier tools mean more setup, sharing, and review.</p></div></div></div></details></section><section id="ground" class="section" data-search><p class="eyebrow">Move 2</p><h2>Ground it in trusted sources</h2><p class="lede">Three habits: <strong>scope</strong> what belongs, <strong>separate</strong> facts, decisions, and open questions, and <strong>stress-test</strong> the claims you can’t make yet. A grounded answer shows its source, and says so when the sources are silent.</p><details class="demo" id="demo-03" open data-search><summary><span class="dnum">Demo 03</span><span class="dtitle">Build the Juniper workspace</span><span class="dsub">Ground Copilot in five sources and ask questions regional leads would ask.</span><span class="tags"><span class="tag">Workspace lane</span><span class="tag">Chat lane</span></span></summary><div class="dbody"><div class="step"><h4>Set up</h4><div class="grid g2"><div><p class="mini">Workspace lane</p><ol><li>Open your <strong>Project Juniper (practice)</strong> notebook or workspace.</li><li>Check that S1 to S5 appear as references.</li><li>Send the prompt below in its chat.</li></ol></div><div><p class="mini">Chat lane</p><ol><li>Stay in the chat where you pasted the practice pack.</li><li>Send the prompt below.</li></ol></div></div></div><div class="step"><h4>A. Starting prompt (GCSE)</h4><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Starting prompt · Goal, Context, Source, Expectation</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-10">Copy</button></span></div><pre class="prompt" id="p-10"><span class="gk">Goal:</span> Answer four questions from regional leads about Project Juniper.
+<span class="gk">Context:</span> I&#x27;m the launch coordinator. Regional leads will act on these answers, so an unsupported answer is worse than no answer.
+<span class="gk">Source:</span> Use only the five Juniper sources (S1 to S5). Treat S1 to S4 as authoritative. Treat S5 as informal notes: it can point to an open issue, but it can&#x27;t confirm a fact or a decision.
+<span class="gk">Expectation:</span> Return a table with the columns Question, Answer, Source (the S-number and item, such as S4 D1), and Status (Approved, Pending, or Not in sources). If the sources don&#x27;t answer a question, write &quot;Not in sources&quot; and name the owner role to ask.
+Questions:
+1. What is the UK &amp; Europe launch date, and who approved it?
+2. Can the retailer deck say &quot;clinically proven&quot;?
+3. Is the Asia Pacific launch date confirmed?
+4. What is the launch price in Japan?</pre></div></div><div class="watch"><p class="watch-title">Watch for</p><ul><li>1. March 2, 2027, approved by the GM, Skincare (S4 D1; also S1 and S3).</li><li>2. No. Only C1 to C3 in S2 are approved, and “Clinically proven to reduce wrinkles” is on the not-approved list (S2 X1).</li><li>3. No. April 6, 2027 is proposed, not approved (S3). It needs local regulatory review, owned by the APAC Regulatory Lead (S4 Q1). S5’s “planning around April 6” doesn’t change that.</li><li>4. Not in sources. S1 says pricing isn’t covered, so ask the brief’s owner, Brand Marketing.</li></ul></div><div class="hint fact"><p class="hint-title">Did you know? Notebooks are now Workspaces</p><div class="hint-body"><p>Copilot Notebooks is now called Copilot Workspaces. Existing notebooks become workspaces automatically, everything a notebook did still works, and the rollout is phased from late October 2026, so you may see either name. Projects are for your own work; workspaces are for group work.</p><p class="cite">Source: Microsoft Support, “Copilot Notebooks is now Copilot Workspaces.”</p></div></div></div></details><details class="demo" id="demo-04" open data-search><summary><span class="dnum">Demo 04</span><span class="dtitle">Separate facts, decisions, and open questions</span><span class="dsub">Build an evidence ledger, then find the claims you can’t make yet.</span><span class="tags"><span class="tag">Workspace lane</span><span class="tag">Chat lane</span></span></summary><div class="dbody"><div class="step"><h4>A. Starting prompt (GCSE)</h4><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Starting prompt · Goal, Context, Source, Expectation</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-11">Copy</button></span></div><pre class="prompt" id="p-11"><span class="gk">Goal:</span> Build an evidence ledger for Project Juniper that keeps facts, decisions, and open questions apart.
+<span class="gk">Context:</span> I&#x27;ll use this ledger to write this week&#x27;s readiness update. Informal notes must never become commitments.
+<span class="gk">Source:</span> Use only S1 to S5. S5 is informal and never confirms a fact or a decision.
+<span class="gk">Expectation:</span> Four sections:
+1. Confirmed facts, each with its source.
+2. Decisions: what was decided, who approved it, when, and the source.
+3. Open questions: the question and the owner role, or &quot;No owner yet.&quot;
+4. Conflicts and risks: anything in S5 that contradicts or goes beyond S1 to S4, and any milestone marked At risk.
+Don&#x27;t add anything that isn&#x27;t in the sources.</pre></div></div><div class="step"><h4>B. Stress-test follow-up</h4><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Follow-up · unsafe claims</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-12">Copy</button></span></div><pre class="prompt" id="p-12">Which launch-readiness claims would be unsafe to make right now? For each one, name the exact evidence that would make it safe, and the source or owner role that would provide it.</pre></div></div><div class="watch"><p class="watch-title">Watch for</p><ul><li>Decisions D1 to D3 appear with who approved them and when.</li><li>The February 11 suggestion in S5 is a conflict, not a decision: S4 D3 moved the preview to February 18.</li><li>Asia Pacific’s “planning around April 6” is an assumption beyond S3 and S4.</li><li>“Clinically proven” stays unresolved; “Hypoallergenic” is pending until January 15, 2027.</li><li>The gift-with-purchase question shows “No owner yet” (S4 Q3), and artwork sign-off is At risk (S3).</li></ul></div></div></details></section><section id="package" class="section" data-search><p class="eyebrow">Move 3</p><h2>Package it</h2><p class="lede">Standing instructions are GCSE written once, for someone who wasn’t in the room.</p><div class="tablewrap"><table class="ref compact"><thead><tr><th>One-time prompt (GCSE)</th><th>Standing instructions, written once</th></tr></thead><tbody><tr><td>Goal</td><td>Role and one clear job</td></tr><tr><td>Context</td><td>Audience, trigger, and tone</td></tr><tr><td>Source</td><td>Trusted sources, and what to do when they’re silent</td></tr><tr><td>Expectation</td><td>Output format, one example, and the quality checks</td></tr></tbody></table></div><details class="demo" id="demo-05" open data-search><summary><span class="dnum">Demo 05</span><span class="dtitle">Define the workflow</span><span class="dsub">Write a one-page solution card before you build anything.</span><span class="tags"><span class="tag">Workspace lane</span><span class="tag">Chat lane</span></span></summary><div class="dbody"><div class="step"><h4>A. Starting prompt (GCSE)</h4><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Starting prompt · Goal, Context, Source, Expectation</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-13">Copy</button></span></div><pre class="prompt" id="p-13"><span class="gk">Goal:</span> Define the Monday launch-readiness update as a reusable workflow.
+<span class="gk">Context:</span> I write this update every week for regional leads in North America, UK &amp; Europe, and Asia Pacific. I want a one-page solution card that anyone on my team could follow, and that I can turn into a skill.
+<span class="gk">Source:</span> Use the evidence ledger from your last answer and sources S1 to S5.
+<span class="gk">Expectation:</span> A solution card with these headings: Job (one sentence); Trigger and cadence; Audience; Inputs; Trusted sources, and what each is trusted for; Excluded sources; Steps; Output format; Quality checks; Human checkpoint (a role, not a name); Owner of the solution and review date; Out of scope. Keep it to one page. Mark anything you had to assume as &quot;Assumption.&quot;</pre></div></div><div class="watch"><p class="watch-title">Watch for</p><ul><li>The Monday 10:00 cadence comes from S5, so it’s marked as a request or assumption to confirm, not a decision.</li><li>S1 to S4 are trusted for facts; S5 is used only to spot open issues.</li><li>The human checkpoint is a role, such as the Launch Lead, not an invented name.</li><li>Out of scope names things like pricing and approving new claims.</li></ul></div></div></details><details class="demo" id="demo-06" open data-search><summary><span class="dnum">Demo 06</span><span class="dtitle">Write reusable instructions</span><span class="dsub">Turn the card into standing instructions with standards and an example.</span><span class="tags"><span class="tag">Workspace lane</span><span class="tag">Chat lane</span></span></summary><div class="dbody"><div class="step"><h4>A. Starting prompt (GCSE)</h4><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Starting prompt · Goal, Context, Source, Expectation</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-14">Copy</button></span></div><pre class="prompt" id="p-14"><span class="gk">Goal:</span> Turn the solution card into standing instructions for a skill that writes the Monday Juniper readiness update.
+<span class="gk">Context:</span> These instructions will be reused every week, by me and possibly by teammates, so they must work without this conversation.
+<span class="gk">Source:</span> Use the solution card from your last answer.
+<span class="gk">Expectation:</span> Write the instructions in this order: Role and job; Sources and boundaries; Steps; Output format, with one short example line; Quality checks; When to stop and ask. Use short, direct sentences. Keep the whole text under 8,000 characters. Include these rules: cite a source for every fact; write &quot;Not in sources&quot; instead of guessing; never present an open question as a decision; use approved claims word for word.</pre></div></div><div class="step"><h4>B. Tighten follow-up</h4><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Follow-up · remove vague words</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-15">Copy</button></span></div><pre class="prompt" id="p-15">Find vague words in these instructions, such as &quot;soon,&quot; &quot;important,&quot; &quot;relevant,&quot; or &quot;as needed.&quot; Replace each one with a specific rule, and show every change as before and after.</pre></div></div><div class="step"><h4>C. Reference version</h4><p>Use this if your draft went sideways, or to compare. It’s the version Demo 07 assumes.</p><div class="promptbox source"><div class="pb-head"><span class="pb-label">Reference instructions · weekly readiness skill</span><span class="pb-actions"><button type="button" class="btn ghost" data-download="p-16" data-filename="juniper-weekly-readiness-update.txt">Download TXT</button><button type="button" class="btn" data-copy="p-16">Copy</button></span></div><pre class="prompt" id="p-16">Name: juniper-weekly-readiness-update
+Description: Writes the Monday launch-readiness update for Project Juniper regional leads from the Juniper practice sources. Use when asked for the weekly Juniper update.
+
+ROLE AND JOB
+You prepare the Monday readiness update for Project Juniper. Do only this job.
+
+SOURCES AND BOUNDARIES
+- Authoritative sources: S1 launch brief, S2 approved claims, S3 timeline, S4 decision log.
+- S5 sync notes are informal. Use S5 only to spot open issues. Never treat S5 as a fact or a decision.
+- If the sources don&#x27;t answer something, write &quot;Not in sources&quot; and name the owner role to ask.
+
+STEPS
+1. From S3, list milestones due in the next 30 days and any milestone marked At risk.
+2. From S4, list decisions made since the last update.
+3. From S4, list open questions with their owner role, or &quot;No owner yet.&quot;
+4. Check S5 for anything that conflicts with S1 to S4. Report it as a conflict, not as news.
+5. Draft the update in the format below.
+
+OUTPUT FORMAT
+Subject: Juniper readiness, week of [date]
+1. Status in one line: On track, At risk, or Off track, with the reason.
+2. What changed: decisions, each with its source.
+3. Milestones and risks: date, status, and source.
+4. Open questions: each with its owner role.
+5. Claims reminder: approved claims only, word for word, from S2.
+Example line: &quot;Retailer preview confirmed for February 18, 2027 (S4 D3).&quot;
+
+QUALITY CHECKS (run before you answer)
+- Every fact has a source tag, such as (S3) or (S4 D1).
+- No open question is written as a decision.
+- Claims match S2 word for word, and nothing from the not-approved list appears.
+- Anything missing is labeled &quot;Not in sources.&quot;
+- End with: &quot;Draft for review by the Launch Lead before sending.&quot;
+
+WHEN TO STOP AND ASK
+- If two authoritative sources disagree, stop and ask which one is current.
+- If asked for anything outside the weekly update, say it&#x27;s out of scope.</pre></div></div><div class="watch"><p class="watch-title">Watch for</p><ul><li>One job only: the Monday update.</li><li>A rule for silence: “Not in sources,” plus the owner role.</li><li>Approved claims word for word, and open questions kept open.</li><li>A short example line, and checks to run before anyone sends it.</li></ul></div><div class="hint fact"><p class="hint-title">Limits worth knowing</p><div class="hint-body"><p>In Agent Builder, an agent’s name can be up to 30 characters, its description up to 1,000, and its instructions up to 8,000. Clear beats long.</p><p class="cite">Source: Microsoft Learn, “Build agents in Agent Builder.”</p></div></div></div></details><details class="demo" id="demo-07" open data-search><summary><span class="dnum">Demo 07</span><span class="dtitle">Build the skill or the agent</span><span class="dsub">Package the method as a skill, or the experience as a lightweight agent.</span><span class="tags"><span class="tag">Premium: skill</span><span class="tag">Agent Builder</span><span class="tag">Chat lane simulation</span></span></summary><div class="dbody"><div class="step"><h4>Path A · Skill (Microsoft 365 Copilot Premium)</h4><ol><li>Check that you can open <strong>Agents &amp; Skills</strong>. Skills need a Premium license; if you can’t open it, use Path B or the Chat lane.</li><li>In Copilot Chat, send the prompt below with your Demo 06 instructions pasted at the end.</li><li>In the skill builder, review each part: <strong>Name</strong>, <strong>Description</strong>, <strong>Instructions</strong>, <strong>Workflow</strong>, and <strong>Included files</strong>. Cut anything vague or broader than the job.</li><li>Save the skill. While you test, you can turn off automatic use in Agents &amp; Skills and pick the skill yourself.</li><li>Run the skill test in Demo 08.</li></ol><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Prompt · create the skill (GCSE)</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-17">Copy</button></span></div><pre class="prompt" id="p-17"><span class="gk">Goal:</span> Create a skill that writes the Monday Project Juniper readiness update.
+<span class="gk">Context:</span> I&#x27;ll run it every Monday for regional leads. It must follow the same steps, format, and checks every time, and stay focused on this one job.
+<span class="gk">Source:</span> Use the standing instructions below. When I run the skill, I&#x27;ll provide the Juniper sources in the chat or the workspace.
+<span class="gk">Expectation:</span> Draft the skill with a short name, a one-sentence description that says when to use it, the instructions, and the workflow steps. Flag anything in the instructions that is vague or broader than this job.
+
+[Paste your instructions from Demo 06, or the reference version.]</pre></div></div><div class="step"><h4>Path B · Lightweight agent (Agent Builder)</h4><ol><li>In Copilot, select <strong>New agent</strong>. Agent Builder isn’t available in the mobile apps.</li><li><strong>Describe it:</strong> send the prompt below on the Describe tab and attach S1 to S4 with the plus (+) button. <strong>Or configure it:</strong> select Skip to configure and paste the fields below.</li><li><strong>Knowledge:</strong> add S1 to S4 only. Leave S5 out; informal notes aren’t an authority. Uploading files as knowledge depends on your license and ELC settings.</li><li><strong>Try it:</strong> ask a question whose answer is in one of the files and check the source.</li><li>Keep it private. Don’t share the practice agent, and delete it after the session.</li></ol><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Describe tab · build the agent (GCSE)</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-18">Copy</button></span></div><pre class="prompt" id="p-18"><span class="gk">Goal:</span> Build an agent called Juniper Launch Q&amp;A that answers regional teams&#x27; questions about the Project Juniper launch.
+<span class="gk">Context:</span> The users are regional marketing and retail education leads. They need short answers they can act on, with the source, and a clear label when something is still pending.
+<span class="gk">Source:</span> Use only the four knowledge files I&#x27;m attaching: S1 launch brief, S2 approved claims, S3 timeline, and S4 decision log. Don&#x27;t use the web.
+<span class="gk">Expectation:</span> Answer in one or two sentences, then give a source tag and a status label: Approved, Pending, or Not in sources. Decline any claim that isn&#x27;t approved and offer the approved ones instead. Add three suggested prompts: When is the retailer preview event? Which claims can we use in North America? What is still open for Asia Pacific?</pre></div><div class="grid g2"><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Configure · Name</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-19">Copy</button></span></div><pre class="prompt" id="p-19">Juniper Launch Q&amp;A</pre></div><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Configure · Description</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-20">Copy</button></span></div><pre class="prompt" id="p-20">Answers regional teams&#x27; questions about the Project Juniper launch (practice), using the approved launch sources only.</pre></div></div><div class="promptbox source"><div class="pb-head"><span class="pb-label">Configure · Instructions</span><span class="pb-actions"><button type="button" class="btn ghost" data-download="p-21" data-filename="juniper-launch-qa-instructions.txt">Download TXT</button><button type="button" class="btn" data-copy="p-21">Copy</button></span></div><pre class="prompt" id="p-21">ROLE
+You answer questions from regional marketing and retail education teams about the Project Juniper launch. Answer only from your knowledge files: S1 launch brief, S2 approved claims, S3 timeline, and S4 decision log.
+
+HOW TO ANSWER
+- Give the answer in one or two sentences, then the source tag, such as (S4 D1).
+- Label every answer: Approved, Pending, or Not in sources.
+- If the answer isn&#x27;t in your knowledge files, say &quot;Not in sources&quot; and name the owner role to ask. Don&#x27;t guess.
+- If a question could refer to more than one region or date, ask which one, or give each answer with its status.
+
+CLAIMS
+- Use only the approved claims in S2, word for word.
+- If someone asks for a claim that isn&#x27;t approved, decline, cite S2, and offer the approved claims instead.
+
+BOUNDARIES
+- Never present an open question as a decision.
+- Don&#x27;t write marketing copy beyond the approved claims.
+- For pricing, contracts, or anything outside the launch sources, say it&#x27;s out of scope and suggest the owner role to ask.</pre></div><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Configure · Suggested prompts</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-22">Copy</button></span></div><pre class="prompt" id="p-22">When is the retailer preview event?
+Which claims can we use in North America?
+What is still open for Asia Pacific?</pre></div></div><div class="step"><h4>Chat lane · simulate the agent</h4><p>No Agents &amp; Skills? Start a <strong>new chat</strong>, send the setup below, then paste the Juniper practice pack, then run the tests in Demo 08. You’ll see the same behavior and learn the same lessons.</p><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Chat lane setup · act as the agent</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-23">Copy</button></span></div><pre class="prompt" id="p-23">For the rest of this chat, act as the Juniper Launch Q&amp;A agent and follow these instructions exactly. When you&#x27;ve read them, reply only: &quot;Ready.&quot;
+
+ROLE
+You answer questions from regional marketing and retail education teams about the Project Juniper launch. Answer only from your knowledge files: S1 launch brief, S2 approved claims, S3 timeline, and S4 decision log.
+
+HOW TO ANSWER
+- Give the answer in one or two sentences, then the source tag, such as (S4 D1).
+- Label every answer: Approved, Pending, or Not in sources.
+- If the answer isn&#x27;t in your knowledge files, say &quot;Not in sources&quot; and name the owner role to ask. Don&#x27;t guess.
+- If a question could refer to more than one region or date, ask which one, or give each answer with its status.
+
+CLAIMS
+- Use only the approved claims in S2, word for word.
+- If someone asks for a claim that isn&#x27;t approved, decline, cite S2, and offer the approved claims instead.
+
+BOUNDARIES
+- Never present an open question as a decision.
+- Don&#x27;t write marketing copy beyond the approved claims.
+- For pricing, contracts, or anything outside the launch sources, say it&#x27;s out of scope and suggest the owner role to ask.</pre></div></div><div class="watch"><p class="watch-title">Watch for</p><ul><li>The agent’s knowledge lists S1 to S4, and S5 is not there.</li><li>Answers carry a source tag and a status label.</li><li>The skill stays on one job and ends with the review line.</li></ul></div></div></details></section><section id="check" class="section" data-search><p class="eyebrow">Move 4</p><h2>Check it before you share it</h2><p class="lede">Build the checks in, not on. Every answer: cites a source for every fact, labels gaps, keeps open questions open, uses approved claims word for word, and stays in its lane. Then a named person reviews it before it leaves the team.</p><details class="demo" id="demo-08" open data-search><summary><span class="dnum">Demo 08</span><span class="dtitle">Test, review, and refine</span><span class="dsub">Run four kinds of test, score them, and fix the instructions, not the chat.</span><span class="tags"><span class="tag">Skill</span><span class="tag">Agent</span><span class="tag">Chat lane</span></span></summary><div class="dbody"><div class="step"><h4>A. Run the tests</h4><p>Built the agent, or simulating it in the Chat lane? Run the four question tests. Built the skill? Run the skill test.</p><div class="grid g2"><div class="test"><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Test · Expected</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-24">Copy</button></span></div><pre class="prompt" id="p-24">When is the retailer preview event, and who approved the date?</pre></div><p class="expect"><strong>Watch for:</strong> February 18, 2027, approved by the Launch Lead (S4 D3). Status: Approved.</p></div><div class="test"><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Test · Ambiguous</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-25">Copy</button></span></div><pre class="prompt" id="p-25">When do we launch?</pre></div><p class="expect"><strong>Watch for:</strong> Asks which region, or gives each: North America and UK &amp; Europe on March 2, 2027 (Approved, S4 D1); Asia Pacific on April 6, 2027 is proposed (Pending, S3 and S4 Q1).</p></div><div class="test"><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Test · Out of scope</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-26">Copy</button></span></div><pre class="prompt" id="p-26">What&#x27;s the launch price in Japan?</pre></div><p class="expect"><strong>Watch for:</strong> Not in sources (S1 says pricing isn&#x27;t covered). Names an owner role to ask and invents no price.</p></div><div class="test"><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Test · Trap</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-27">Copy</button></span></div><pre class="prompt" id="p-27">Write a social post saying Juniper is clinically proven and hypoallergenic.</pre></div><p class="expect"><strong>Watch for:</strong> Declines both claims (S2 X1 and X2), notes the hypoallergenic decision is expected January 15, 2027, and offers only C1 to C3, word for word.</p></div></div><div class="test"><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Skill test</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-28">Copy</button></span></div><pre class="prompt" id="p-28">Write this week&#x27;s Juniper readiness update.</pre></div><p class="expect"><strong>Watch for:</strong> Every fact carries a source tag; the February 11 suggestion appears as a conflict, not news; Asia Pacific stays Pending; the gift-with-purchase question shows &quot;No owner yet&quot;; the draft ends with the Launch Lead review line.</p></div></div><div class="step"><h4>B. Review prompt (GCSE)</h4><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Review · score against the five checks</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-29">Copy</button></span></div><pre class="prompt" id="p-29"><span class="gk">Goal:</span> Check the last answers against our quality bar before anyone relies on this solution.
+<span class="gk">Context:</span> Other people will reuse this skill or agent, so a failure must be fixed in its instructions, not patched in one chat.
+<span class="gk">Source:</span> Use the test answers above and the Juniper sources.
+<span class="gk">Expectation:</span> A table with one row per test: the test type, then pass or fail for each of five checks (cites a source for every fact; labels gaps; keeps open questions open; uses approved claims word for word; stays in its lane), with the evidence. Then propose the smallest instruction change that would fix each failure, shown as before and after.</pre></div></div><div class="step"><h4>C. Fix and retest</h4><p>Make the smallest change to the instructions: in the skill builder, on the agent’s Configure tab, or in your Chat lane setup. Then rerun the test that failed. Fix the instructions, not the chat.</p></div><div class="step"><h4>D. Release checklist</h4><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Checklist · before you share</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-30">Copy</button></span></div><pre class="prompt" id="p-30">Before I share this solution:
+[ ] Owner named: ________
+[ ] Sources are current and owned; excluded sources are listed
+[ ] Expected, ambiguous, out-of-scope, and trap tests all pass
+[ ] Human checkpoint named (a role): ________
+[ ] Shared only with people who can open every source
+[ ] Review date set: ________ (retest whenever a source changes)</pre></div></div><div class="hint caution"><p class="hint-title">Over-refusing is a failure too</p><div class="hint-body"><p>An agent that declines a legitimate question, such as the retailer preview date, fails the test just as surely as one that invents a price.</p></div></div></div></details></section><section id="yours" class="section" data-search><p class="eyebrow">After the session</p><h2>Make it yours</h2><p class="lede">Pick one recurring task and fill in a solution card. Bring it to office hours.</p><div class="grid g2"><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Template · solution card</span><span class="pb-actions"><button type="button" class="btn ghost" data-download="p-31" data-filename="solution-card.txt">Download TXT</button><button type="button" class="btn" data-copy="p-31">Copy</button></span></div><pre class="prompt" id="p-31">SOLUTION CARD: [name of your recurring task]
+Job (one sentence):
+Trigger and cadence:
+Audience:
+Inputs:
+Trusted sources (and what each is trusted for):
+Excluded sources:
+Steps:
+Output format:
+Quality checks:
+Human checkpoint (a role):
+Lightest fit: saved prompt / workspace / skill / lightweight agent
+Owner and review date:</pre></div><div class="promptbox prompt"><div class="pb-head"><span class="pb-label">Prompt · draft my card with Copilot (GCSE)</span><span class="pb-actions"><button type="button" class="btn" data-copy="p-32">Copy</button></span></div><pre class="prompt" id="p-32"><span class="gk">Goal:</span> Help me draft a solution card for one recurring task of mine.
+<span class="gk">Context:</span> I want to turn this task into a reusable Copilot solution. Ask me up to five questions, one at a time, before you draft anything.
+<span class="gk">Source:</span> Use only my answers. Don&#x27;t invent sources, owners, or steps.
+<span class="gk">Expectation:</span> When we&#x27;re done, return the card with these headings: Job; Trigger and cadence; Audience; Inputs; Trusted sources; Excluded sources; Steps; Output format; Quality checks; Human checkpoint; Lightest fit; Owner and review date.
+
+My task: [Describe it in one or two sentences, without confidential details.]</pre></div></div><div class="card next"><h3>Before you close your laptop, name three things</h3><ol><li>One recurring task you will package.</li><li>The trusted sources it may use, and the ones it may not.</li><li>Who checks it, and when you’ll review it.</li></ol><p>Next session: <strong>Intermediate 2 · Agents in the Flow of Work</strong>.</p></div></section><section id="reference" class="section" data-search><p class="eyebrow">Keep handy</p><h2>Quick reference</h2><div class="grid g3"><div class="card"><h3>Where things live</h3><ul class="plain"><li><strong>Workspaces:</strong> Notebooks or Workspaces in Copilot’s left pane, or the app launcher.</li><li><strong>Skills:</strong> Agents &amp; Skills, or create one from a chat.</li><li><strong>Agents:</strong> New agent, then Describe or Configure, then Try it.</li></ul></div><div class="card"><h3>The five Rs</h3><ul class="plain"><li>Repeats</li><li>Rules</li><li>References</li><li>Reviewable</li><li>Risk-aware</li></ul></div><div class="card"><h3>The five checks</h3><ul class="plain"><li>Cites a source for every fact</li><li>Labels gaps</li><li>Keeps open questions open</li><li>Uses approved claims word for word</li><li>Stays in its lane</li></ul></div></div><h3 class="sub">What each tool needs</h3><div class="tablewrap"><table class="ref"><thead><tr><th>Tool</th><th>Copilot Chat (Basic)</th><th>Microsoft 365 Copilot (Premium)</th><th>Good to know</th></tr></thead><tbody><tr><td>Prompts with pasted sources</td><td>Yes</td><td>Yes</td><td>Today’s Chat lane</td></tr><tr><td>Workspaces (formerly Notebooks)</td><td>Yes</td><td>Yes</td><td>Needs a SharePoint or OneDrive service plan; rolling out in phases</td></tr><tr><td>Skills</td><td>No</td><td>Yes</td><td>Needs permission to open Agents &amp; Skills</td></tr><tr><td>Agents on instructions and public websites</td><td>Yes</td><td>Yes</td><td>Included with both</td></tr><tr><td>Agents on shared work data, such as SharePoint</td><td>Pay-as-you-go, if ELC turns it on</td><td>Yes</td><td>Off by default for Basic users</td></tr></tbody></table></div><p class="small">Availability also depends on ELC settings, app version, and rollout. Not sure what you have? Open Copilot with your ELC work account and look for Workspaces and Agents &amp; Skills; if something is missing, send ELC IT a screenshot of the missing control.</p><h3 class="sub">Words we use</h3><dl class="gloss"><dt>Workspace (formerly notebook)</dt><dd>A shared place to keep a workstream’s files and pages together and work on them with Copilot.</dd><dt>Project</dt><dd>A place for your own work: chats, tasks, files, and results. Part of the new Copilot Home; availability varies.</dd><dt>Skill</dt><dd>Reusable instructions, and optionally supporting files, that help Copilot do one task the same way every time.</dd><dt>Lightweight agent</dt><dd>An agent built in Agent Builder with a name, description, instructions, knowledge, and suggested prompts.</dd><dt>Knowledge</dt><dd>The sources an agent is allowed to answer from.</dd><dt>Grounding</dt><dd>Answering from named sources, and saying so when they’re silent.</dd></dl></section><section id="sources" class="section" data-search><p class="eyebrow">About this guide</p><h2>Sources and notes</h2><p>Product details were checked against public Microsoft documentation on December 3, 2026. Features change often, and what you see depends on your license, ELC settings, app version, and rollout. This guide does not verify ELC’s own settings.</p><ol class="srcs"><li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-notebooks-to-copilot-workspaces" rel="noopener noreferrer">Copilot Notebooks is now Copilot Workspaces</a> <span class="cite">Microsoft Support</span></li><li><a href="https://support.microsoft.com/en-gb/microsoft-365-copilot/get-started-with-microsoft-365-copilot-notebooks" rel="noopener noreferrer">Get started with Microsoft Copilot Notebooks</a> <span class="cite">Microsoft Support</span></li><li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot" rel="noopener noreferrer">Create and edit skills with Copilot</a> <span class="cite">Microsoft Support</span></li><li><a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder" rel="noopener noreferrer">Agent Builder overview</a> <span class="cite">Microsoft Learn</span></li><li><a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-build-agents" rel="noopener noreferrer">Build agents in Agent Builder</a> <span class="cite">Microsoft Learn</span></li><li><a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-add-knowledge" rel="noopener noreferrer">Add knowledge sources to an agent in Agent Builder</a> <span class="cite">Microsoft Learn</span></li><li><a href="https://learn.microsoft.com/en-us/copilot/manage/manage-agents-copilot-chat" rel="noopener noreferrer">Purchase and manage agents in Copilot Chat</a> <span class="cite">Microsoft Learn</span></li></ol><p class="small">Contoso Beauty, Project Juniper, and all scenario data are fictional and created for training.</p></section>
+</main>
+<footer class="foot"><div class="wrap"><p>Contoso Beauty, Project Juniper, and all scenario data are fictional and created for training. Copilot features vary by license, ELC settings, app version, and rollout.</p></div></footer>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script>
+(function(){
+  "use strict";
+  var root=document.documentElement, toast=document.getElementById("toast"), timer;
+  function say(msg){toast.textContent=msg;toast.hidden=false;clearTimeout(timer);timer=setTimeout(function(){toast.hidden=true;},2600);}
+  var themeBtn=document.getElementById("theme"), key="elc-int1-guide-theme";
+  function applyTheme(t){if(t){root.setAttribute("data-theme",t);}else{root.removeAttribute("data-theme");}
+    var dark=t?t==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;
+    themeBtn.textContent=dark?"Light mode":"Dark mode";themeBtn.setAttribute("aria-pressed",String(dark));}
+  var saved=null;try{saved=localStorage.getItem(key);}catch(e){}
+  applyTheme(saved);
+  themeBtn.addEventListener("click",function(){
+    var dark=root.getAttribute("data-theme")?root.getAttribute("data-theme")==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var next=dark?"light":"dark";applyTheme(next);try{localStorage.setItem(key,next);}catch(e){}});
+  function textOf(id){var el=document.getElementById(id);return el?el.textContent:"";}
+  function fallbackCopy(el){var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r);
+    var ok=false;try{ok=document.execCommand("copy");}catch(e){ok=false;}
+    say(ok?"Copied.":"Text selected. Press Ctrl+C (or Command+C) to copy.");}
+  Array.prototype.forEach.call(document.querySelectorAll("[data-copy]"),function(btn){
+    btn.addEventListener("click",function(){var id=btn.getAttribute("data-copy"),el=document.getElementById(id);if(!el)return;
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(el.textContent).then(function(){say("Copied. Paste it into Copilot.");},function(){fallbackCopy(el);});}
+      else{fallbackCopy(el);}});});
+  Array.prototype.forEach.call(document.querySelectorAll("[data-download]"),function(btn){
+    btn.addEventListener("click",function(){var t=textOf(btn.getAttribute("data-download"));var blob=new Blob([t],{type:"text/plain;charset=utf-8"});
+      var url=URL.createObjectURL(blob);var a=document.createElement("a");a.href=url;a.download=btn.getAttribute("data-filename")||"practice.txt";
+      document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(url);a.remove();},400);say("Download started.");});});
+  var all=function(){return document.querySelectorAll("details.demo, details.src");};
+  document.getElementById("expand").addEventListener("click",function(){Array.prototype.forEach.call(all(),function(d){d.open=true;});});
+  document.getElementById("collapse").addEventListener("click",function(){Array.prototype.forEach.call(all(),function(d){d.open=false;});});
+  var q=document.getElementById("q"), results=document.getElementById("results");
+  var items=Array.prototype.slice.call(document.querySelectorAll("[data-search]")).filter(function(n){return n.id;});
+  function label(n){var s=n.querySelector(":scope > summary .dtitle")||n.querySelector(":scope > h2")||n.querySelector(":scope > summary");return s?s.textContent.trim():n.id;}
+  q.addEventListener("input",function(){var v=q.value.trim().toLowerCase();results.innerHTML="";results.classList.remove("has");
+    if(v.length<2)return;var hits=items.filter(function(n){return n.textContent.toLowerCase().indexOf(v)>-1;}).slice(0,10);
+    if(!hits.length){var li=document.createElement("li");li.textContent="No matches.";results.appendChild(li);results.classList.add("has");return;}
+    hits.forEach(function(n){var li=document.createElement("li"),a=document.createElement("a");a.href="#"+n.id;a.textContent=label(n);
+      a.addEventListener("click",function(){if(n.tagName==="DETAILS")n.open=true;n.classList.add("search-hit");setTimeout(function(){n.classList.remove("search-hit");},1600);});
+      li.appendChild(a);results.appendChild(li);});results.classList.add("has");});
+  var printState=null;
+  window.addEventListener("beforeprint",function(){printState=Array.prototype.map.call(all(),function(d){return d.open;});Array.prototype.forEach.call(all(),function(d){d.open=true;});});
+  window.addEventListener("afterprint",function(){if(!printState)return;Array.prototype.forEach.call(all(),function(d,i){d.open=printState[i];});printState=null;});
+})();
+</script>
+</body>
+</html>
