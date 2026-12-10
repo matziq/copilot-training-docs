@@ -1,0 +1,16 @@
+SOLUTION CARD
+Job:
+Trigger/cadence (confirmed or proposed):
+Audience:
+Required inputs (including as-of date and prior-update cutoff):
+Trusted source names, versions, and scope:
+Excluded sources:
+Steps:
+Output format:
+Evidence and quality checks:
+Human checkpoint (confirmed or proposed role):
+Lightest fit: reusable prompt/method, Workspace, or Agent Builder helper
+Solution owner (not assigned if unknown):
+Review date (not set if unknown):
+Tenant prerequisites / unavailable-feature action:
+Test record: actual input, actual response, citation, verdict, retest
